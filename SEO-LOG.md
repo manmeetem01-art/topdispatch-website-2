@@ -48,3 +48,6 @@
   - Sitemap lastmod is now per page and only changes when that page's content changes (compared with the last commit).
 - Backlinks (Ahrefs): DR 0; ~20 referring domains, all spammy numbered .xyz / link-shop domains first seen 31 Oct to 6 Nov. No manual action, so no disavow for now. Real links needed: directories, GBP, trade associations.
 - Next: request indexing for changed pages; new guide "best answering service for HVAC companies"; deepen roofing/contractor/pest pages to 1,500 words.
+- Deployed fd3aacf (Vercel success) and verified live: all changed pages 200, new titles, FAQ schema present, cost table renders.
+- Indexing requested in GSC for: /guides/answering-service-cost, /answering-service, /industries/roofing-answering-service, /industries/contractor-answering-service, /industries/pest-control-answering-service, /industries/hvac-answering-service, /industries/locksmith-answering-service.
+- Re-check GSC positions for these pages around 2027-01-07.
