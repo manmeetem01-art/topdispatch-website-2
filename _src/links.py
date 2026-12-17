@@ -125,7 +125,7 @@ def autolink(html_str, self_path, max_links=9):
                 break
             if target in used_targets:
                 continue
-            rx = re.compile(r"(?<![\w/-])(" + re.escape(phrase) + r")(?![\w-])", re.I)
+            rx = re.compile(r"(?<![\w/-])(?<!Top )(" + re.escape(phrase) + r")(?![\w-])", re.I)
             # search only outside anchors already inserted into this text node
             pieces = re.split(r"(<a [^>]+>.*?</a>)", text)
             for k, pc in enumerate(pieces):

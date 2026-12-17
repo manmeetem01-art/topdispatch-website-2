@@ -4,6 +4,9 @@ import json, os, html, datetime, shutil
 from content import *
 from deep_services import SD
 from deep_industries import ID
+from deep_extra import IND_EXTRA, SVC_EXTRA
+from eeat import wants_byline, byline, webpage_ld, EDITORIAL_SECTIONS
+from kwmap import KW, BLURB, check as kw_check, markdown as kw_markdown
 from links import autolink, sources_box, SERVICE_SOURCES, INDUSTRY_SOURCES, PAGE_SOURCES
 
 import pathlib
@@ -81,9 +84,29 @@ def _trim(d):
     if len(d)<=158: return d
     cut=d[:155].rsplit(' ',1)[0].rstrip(',;:')
     return cut+'…'
+def _apply_kw(path, title, desc, body):
+    k = KW.get(path, {})
+    title = k.get("title", title)
+    desc = k.get("meta", desc)
+    if k.get("h1"):
+        a, b = k["h1"]
+        body = re.sub(r'<h1>(.*?) <span class="(grad[^"]*)">(.*?)</span></h1>',
+                      lambda m: f'<h1>{E(a)} <span class="{m.group(2)}">{E(b)}</span></h1>', body, count=1, flags=re.S)
+    return title, desc, body
+
 def page(path, title, desc, body, active=None, ld=None, crumbs=None, ogtype="website"):
+    title, desc, body = _apply_kw(path, title, desc, body)
     url = DOMAIN + path
     desc = _trim(desc)
+    if BLURB.get(path):
+        j = body.find("</section>")
+        if j != -1:
+            body = body[:j+10] + f'<section class="section-tight" style="padding:28px 0 0"><div class="wrap narrow prose"><p class="lead-in">{BLURB[path]}</p></div></section>' + body[j+10:]
+    if wants_byline(path):
+        i = body.find("</section>")
+        if i != -1:
+            body = body[:i+10] + byline(path) + body[i+10:]
+    ld = (ld or []) + ([webpage_ld(DOMAIN, path, title, desc)] if wants_byline(path) or path.startswith("/guides/") else [])
     if path not in ("/privacy/", "/terms/", "/contact/", "/404/"):
         body = autolink(body, path)
         src = PAGE_SOURCES.get(path)
@@ -169,7 +192,7 @@ def footer():
    <div><img src="/assets/logo-96.png" alt="Top Dispatch logo" width="44" height="44" loading="lazy"><p>Professional virtual secretaries, receptionists and dispatchers for US home service businesses. Founded 2023.</p></div>
    <div><h2>Services</h2><ul><li><a href="/call-center-services/">Call center services</a></li><li><a href="/answering-service/">24/7 answering service</a></li>{svc}</ul></div>
    <div><h2>Industries</h2><ul>{ind}<li><a href="/industries/">All industries</a></li></ul></div>
-   <div><h2>Company</h2><ul><li><a href="/about/">About us</a></li><li><a href="/how-it-works/">How it works</a></li><li><a href="/why-the-philippines/">Why the Philippines</a></li><li><a href="/pricing/">Pricing</a></li><li><a href="/reviews/">Client reviews</a></li><li><a href="/guides/">Guides</a></li><li><a href="/faq/">FAQ</a></li><li><a href="/contact/">Leave details</a></li></ul></div>
+   <div><h2>Company</h2><ul><li><a href="/about/">About us</a></li><li><a href="/how-it-works/">How it works</a></li><li><a href="/why-the-philippines/">Why the Philippines</a></li><li><a href="/pricing/">Pricing</a></li><li><a href="/reviews/">Client reviews</a></li><li><a href="/guides/">Guides</a></li><li><a href="/faq/">FAQ</a></li><li><a href="/editorial-policy/">Editorial policy</a></li><li><a href="/contact/">Leave details</a></li></ul></div>
    <div><h2>Contact</h2><ul>
     <li class="contact-li">{I("mail")}<a href="mailto:{EMAIL}">{EMAIL}</a></li>
     <li class="contact-li">{I("phone")}<a href="tel:{PHONE_E164}">{PHONE}</a></li>
@@ -266,9 +289,9 @@ def home():
     body = f'''
 <section class="hero"><div class="wrap">
  <span class="badge">{I("star")}Trusted by 153+ businesses across the US</span>
- <h1><span class="line">Scale Your</span><span class="line grad">Remote Team</span></h1>
+ <p class="hero-title"><span class="line">Scale Your</span><span class="line grad">Remote Team</span></p>
  <p class="lead">Dedicated receptionists and dispatchers, trained in the Philippines for US home service companies. They pick up your calls, run your schedule and clear your admin while you stay on the job.</p>
- <p class="tag">Dedicated remote receptionists &amp; dispatchers for US home service businesses</p>
+ <h1 class="tag">Virtual receptionists &amp; dispatchers for US home service businesses</h1>
  <div class="actions">{btn(cls="btn-lg")}<span class="phone">or call <a href="tel:{PHONE_E164}">{PHONE}</a></span></div>
 </div></section>
 {stats([("users","153+","Active Clients"),("target","5&#9733;","Client Satisfaction"),("award","2-5 yrs","Avg. Experience"),("clock","24/7","Support Available")])}
@@ -381,6 +404,7 @@ def service_page(s):
 </div></section>
 <section class="section bg-2"><div class="wrap"><div class="head"><h2>How {s["name"]} Works</h2><p>From sign-up to first shift in 48 to 72 hours for most clients.</p></div><div class="grid g3 steps">{hw}</div></div></section>
 {svc_deep(s)}
+{svc_extra(s)}
 <section class="section"><div class="wrap"><div class="head"><h2>Built for Your Trade</h2><p>{s["name"]} for the home service industries we know best.</p></div>
  <div class="links">{"".join(f'<a href="/industries/{i["slug"]}/">{i["name"]}</a>' for i in INDUSTRIES)}</div></div></section>
 <section class="section bg-2"><div class="wrap"><div class="head"><h2>{s["name"]} FAQ</h2><p>Straight answers to the questions owners ask most.</p></div>{faq_block(s["faqs"]+SD[s["slug"]]["extra_faqs"])}</div></section>
@@ -446,6 +470,22 @@ IND_KIND = {"roofing-answering-service":"sales","contractor-answering-service":"
 def ind_services(slug):
     keys = IND_SVC[IND_KIND.get(slug,"emergency")]
     return [x for k in keys for x in SERVICES if x["slug"]==k]
+def svc_extra(s):
+    secs = SVC_EXTRA.get(s["slug"])
+    if not secs: return ""
+    return '<section class="section"><div class="wrap narrow prose">' + "".join(f"<h2>{h}</h2>{c}" for h,c in secs) + '</div></section>'
+
+def ind_extra(i, label):
+    x = IND_EXTRA.get(i["slug"])
+    if not x: return ""
+    lines = "".join(f'<div class="log-item {i["tint"]}"><div><div class="k">{E(w)}</div></div><div><p>{E(t)}</p></div></div>' for w,t in x["script"])
+    return (f'<section class="section"><div class="wrap split" style="align-items:start">'
+            f'<div><h2>A Real {label} Call, Start to Finish</h2><p>An example of how a trained {lc(label)} receptionist handles a typical call. Names are illustrative; your script uses your company name, prices and rules.</p>'
+            f'<div class="log mt-s">{lines}</div><p class="mt-s"><strong>Result:</strong> {E(x["outcome"])}</p></div>'
+            f'<div class="prose"><h2>How to Choose a {label} Answering Service</h2><p>Before you sign with any provider, check that they can do these things for a {lc(label)} business:</p>{checks(x["choose"])}'
+            f'<p>Compare costs in our <a href="/guides/answering-service-cost/">answering service cost guide</a>.</p></div>'
+            f'</div></section>')
+
 def cost_faq(label):
     return (f"How much does {art(label)} {lc(label)} answering service cost?",
             f"Shared answering services usually bill per minute or per call, and a busy {lc(label)} season can push that bill up quickly. Top Dispatch charges one flat monthly fee for a dedicated receptionist trained on {lc(label)} calls, with no setup fee and no per-minute meter. See our answering service cost guide for typical market prices and worked examples.")
@@ -467,6 +507,7 @@ def industry_page(i):
   <p class="muted mt-s" style="font-size:.78rem;margin-bottom:0">Works inside the software you already run, including {i["software"]}.</p></div>
 </div></section>
 {ind_deep(i,label)}
+{ind_extra(i,label)}
 <section class="section bg-2"><div class="wrap"><div class="head"><h2>What Your {label} Secretary Takes Off Your Plate</h2><p>Start with the phones. Add dispatch, follow-ups and admin as you grow.</p></div><div class="svc-grid">{"".join(svc_card(s) for s in ind_services(i["slug"]))}</div><p class="center mt-l"><a class="more" href="/services/">All 8 services {I("arrow")}</a></p></div></section>
 <section class="section"><div class="wrap"><div class="head"><h2>How It Works</h2><p>Live in 48 to 72 hours with a secretary who has worked in {lc(label)}.</p></div>{steps_block()}</div></section>
 <section class="section bg-2"><div class="wrap"><div class="head"><h2>{label} Answering Service FAQ</h2><p>What {lc(label)} owners ask before they sign up.</p></div>{faq_block(i["faqs"]+ID[i["slug"]]["extra_faqs"]+[cost_faq(label)])}</div></section>
@@ -796,6 +837,15 @@ def build_legal():
      ("Limitation of liability","To the extent permitted by law, Top Dispatch is not liable for indirect or consequential losses arising from use of this website."),
      ("Governing law","These terms are governed by the laws of the State of California.")])
 
+def editorial():
+    cr=[("Home","/"),("Editorial Policy","/editorial-policy/")]
+    secs="".join(f"<h2>{h}</h2>{c}" for h,c in EDITORIAL_SECTIONS)
+    body = hero_sub("book","How We Write","Editorial","Policy","How Top Dispatch writes, checks and updates the pages on this site, and where our facts come from.",cr,
+                    extra='<p class="meta">Last updated <time datetime="2026-12-17">December 17, 2026</time></p>') + \
+           f'<article class="article"><div class="narrow prose">{secs}</div></article>'
+    ld=[{"@type":"WebPage","url":DOMAIN+"/editorial-policy/","name":"Editorial Policy","publisher":{"@id":DOMAIN+"/#org"},"dateModified":"2026-12-17"}]
+    page("/editorial-policy/","Editorial Policy | Top Dispatch","How Top Dispatch writes, reviews and updates its pages, the sources we use and what we will never publish.",body,None,ld,cr)
+
 def not_found():
     body=f'<section class="hero" style="padding:120px 0"><div class="wrap"><span class="badge">404</span><h1 style="font-size:clamp(2.4rem,5vw,3.6rem)">This page isn\'t on the schedule</h1><p class="lead">The link may be old or mistyped. Try one of these instead.</p><div class="links mt-m"><a href="/">Home</a><a href="/services/">Services</a><a href="/industries/">Industries</a><a href="/pricing/">Pricing</a><a href="/contact/">Leave details</a></div></div></section>'
     page("/404/","Page not found | Top Dispatch","The page you were looking for could not be found.",body)
@@ -982,9 +1032,11 @@ def answering():
 
 
 if __name__=="__main__":
+    kw_check()
+    open(str(HERE.parent/"KEYWORD-MAP.md"),"w").write(kw_markdown())
     shutil.rmtree(OUT, ignore_errors=True); os.makedirs(OUT+"/assets"); [shutil.copy(str(HERE/"assets"/f), OUT+"/assets/") for f in os.listdir(HERE/"assets")]; shutil.copy(str(HERE/"assets"/"favicon.ico"), OUT+"/favicon.ico")
     home(); services_hub(); [service_page(s) for s in SERVICES]
     industries_hub(); [industry_page(i) for i in INDUSTRIES]
     about(); reviews(); faq_page(); contact(); pricing(); how(); why()
-    guides_hub(); [guide_page(g) for g in GUIDES]; call_center(); answering(); build_legal(); not_found(); extras()
+    guides_hub(); [guide_page(g) for g in GUIDES]; call_center(); answering(); build_legal(); editorial(); not_found(); extras()
     print(len(SITEMAP),"pages")

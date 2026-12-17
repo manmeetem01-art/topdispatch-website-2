@@ -26,6 +26,8 @@ answering service or receptionist. Every page must be SEO, AEO and GEO optimised
 ## How the site is built
 - `_src/content.py`: services, industries, reviews, contact details.
 - `_src/deep_services.py`, `_src/deep_industries.py`: long-form sections per service / industry.
+- `_src/kwmap.py`: keyword map (primary/secondary, title/meta/H1 overrides, intro BLURB per page). One primary per page; build fails on duplicates. Check it before targeting a keyword.
+- `_src/eeat.py`: bylines, review dates, editorial policy. `_src/deep_extra.py`: per-trade call scripts + choose checklists, extra service sections.
 - `_src/build.py`: page templates, FAQs, guides (`GUIDES` list), landing pages, schema, sitemap, llms.txt.
 - `_src/flatten.py`: writes flat files to the repo root (`services-dispatch.html` etc.) and the
   `vercel.json` rewrites that map `/services/dispatch` to them. The flat layout exists because

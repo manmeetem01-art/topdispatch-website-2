@@ -51,3 +51,12 @@
 - Deployed fd3aacf (Vercel success) and verified live: all changed pages 200, new titles, FAQ schema present, cost table renders.
 - Indexing requested in GSC for: /guides/answering-service-cost, /answering-service, /industries/roofing-answering-service, /industries/contractor-answering-service, /industries/pest-control-answering-service, /industries/hvac-answering-service, /industries/locksmith-answering-service.
 - Re-check GSC positions for these pages around 2027-01-07.
+
+## 2026-12-17 (round 2): keyword map + EEAT + content depth, all pages
+- **Keyword map:** `_src/kwmap.py` (one primary per page, build fails on duplicates) -> `KEYWORD-MAP.md`. Research: GSC queries + Ahrefs US volumes.
+- **Titles/H1/meta re-targeted:** home (H1 now "Virtual receptionists & dispatchers for US home service businesses"; visual hero unchanged), pricing ("virtual receptionist cost"), services hub, industries hub, how-it-works ("outsource receptionist"), why-philippines, virtual receptionist ("for small business"), dispatch ("outsourced dispatch services", HVAC/plumbing dispatcher), after-hours ("after hours answering service"), appointment setting, cold calling, back office, customer support ("customer support outsourcing"), contractor ("contractor & construction"), electrician, cleaning, security, chimney, air duct, med spa, HVAC, plumbing, pest.
+- **Keyword coverage:** per-page intro paragraph (`BLURB`) so every primary + secondary appears in copy; verified 41/41 pages.
+- **EEAT:** new /editorial-policy page (sources, review process, what we won't publish, corrections); byline "Written by the Top Dispatch team · Reviewed by Top Dispatch operations · Updated <date>" on all service/industry/landing pages; WebPage schema with reviewedBy + lastReviewed; footer link.
+- **New content:** each of 14 industry pages has a unique sample call script + "How to choose a [trade] answering service" checklist; services got after-hours comparison table + rules template, VR call flow, dispatcher HVAC vs plumbing, appointment setter scripts, cold-calling compliance (DNC/TSR/TCPA, linked), back office weekly checklist, complaint handling, sample KPI report.
+- **Bug fixed:** autolink was turning the brand name "Top Dispatch" into a link to /services/dispatch site-wide.
+- Next: industry pages are 1,080-1,475 words; take top-impression ones (roofing, contractor, pest) past 1,500 next. Re-check GSC positions ~2027-01-07.
