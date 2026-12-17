@@ -1,3 +1,4 @@
+import re
 # -*- coding: utf-8 -*-
 import json, os, html, datetime, shutil
 from content import *
@@ -8,7 +9,9 @@ from links import autolink, sources_box, SERVICE_SOURCES, INDUSTRY_SOURCES, PAGE
 import pathlib
 HERE = pathlib.Path(__file__).resolve().parent
 OUT = str(HERE / "_site")
-TODAY = "2026-10-29"
+TODAY = "2026-12-17"
+TODAY_TXT = "December 17, 2026"
+UPDATED_PAGES = {"/answering-service/", "/guides/answering-service-cost/"}
 E = html.escape
 
 # ---------- icons (lucide-style strokes) ----------
@@ -89,7 +92,7 @@ def page(path, title, desc, body, active=None, ld=None, crumbs=None, ogtype="web
         if path.startswith("/industries/") and path.count("/") == 3:
             src = INDUSTRY_SOURCES.get(path.split("/")[2])
         if src:
-            box = sources_box(src)
+            box = sources_box(src, TODAY_TXT if (path.startswith("/industries/") and path.count("/")==3) or path in UPDATED_PAGES else "October 29, 2026")
             i = body.rfind('<section class="cta')
             body = body[:i] + box + body[i:] if i != -1 else body + box
     graph = [ORG, {"@type":"WebSite","@id":DOMAIN+"/#web","url":DOMAIN+"/","name":BRAND,"publisher":{"@id":DOMAIN+"/#org"},"inLanguage":"en-US"}]
@@ -443,6 +446,9 @@ IND_KIND = {"roofing-answering-service":"sales","contractor-answering-service":"
 def ind_services(slug):
     keys = IND_SVC[IND_KIND.get(slug,"emergency")]
     return [x for k in keys for x in SERVICES if x["slug"]==k]
+def cost_faq(label):
+    return (f"How much does {art(label)} {lc(label)} answering service cost?",
+            f"Shared answering services usually bill per minute or per call, and a busy {lc(label)} season can push that bill up quickly. Top Dispatch charges one flat monthly fee for a dedicated receptionist trained on {lc(label)} calls, with no setup fee and no per-minute meter. See our answering service cost guide for typical market prices and worked examples.")
 def industry_page(i):
     path = f'/industries/{i["slug"]}/'
     nm = i["name"]
@@ -463,12 +469,12 @@ def industry_page(i):
 {ind_deep(i,label)}
 <section class="section bg-2"><div class="wrap"><div class="head"><h2>What Your {label} Secretary Takes Off Your Plate</h2><p>Start with the phones. Add dispatch, follow-ups and admin as you grow.</p></div><div class="svc-grid">{"".join(svc_card(s) for s in ind_services(i["slug"]))}</div><p class="center mt-l"><a class="more" href="/services/">All 8 services {I("arrow")}</a></p></div></section>
 <section class="section"><div class="wrap"><div class="head"><h2>How It Works</h2><p>Live in 48 to 72 hours with a secretary who has worked in {lc(label)}.</p></div>{steps_block()}</div></section>
-<section class="section bg-2"><div class="wrap"><div class="head"><h2>{label} Answering Service FAQ</h2><p>What {lc(label)} owners ask before they sign up.</p></div>{faq_block(i["faqs"]+ID[i["slug"]]["extra_faqs"])}</div></section>
+<section class="section bg-2"><div class="wrap"><div class="head"><h2>{label} Answering Service FAQ</h2><p>What {lc(label)} owners ask before they sign up.</p></div>{faq_block(i["faqs"]+ID[i["slug"]]["extra_faqs"]+[cost_faq(label)])}</div></section>
 <section class="section-tight"><div class="wrap"><div class="head" style="margin-bottom:24px"><h2 style="font-size:1.6rem">Other Trades We Support</h2></div><div class="links">{"".join(f'<a href="/industries/{x["slug"]}/">{x["name"]}</a>' for x in rel)}<a href="/industries/">All industries</a></div></div></section>
 ''' + cta(f"Hand Over Your {label} Phones","We match you with a secretary who has worked in your trade. You interview them first.")
     ld = [{"@type":"Service","name":f"{label} answering service","serviceType":"Answering service and remote dispatch","description":i["answer"],"url":DOMAIN+path,
            "provider":{"@id":DOMAIN+"/#org"},"areaServed":{"@type":"Country","name":"United States"},
-           "audience":{"@type":"BusinessAudience","audienceType":f"{label} businesses"}}, faq_ld(i["faqs"]+ID[i["slug"]]["extra_faqs"])]
+           "audience":{"@type":"BusinessAudience","audienceType":f"{label} businesses"}}, faq_ld(i["faqs"]+ID[i["slug"]]["extra_faqs"]+[cost_faq(label)])]
     page(path, i["title"], i["meta"], body, "Industries", ld, cr)
 
 # ================= ABOUT =================
@@ -585,12 +591,12 @@ def contact():
          "Leave your details and get matched with a dedicated virtual receptionist or dispatcher for your home service business. Call (833) 505-4136.",body,None,ld,cr)
 
 # ================= PRICING =================
-MARKET_TABLE = """<div class="table-wrap"><table style="min-width:640px"><caption>Typical US phone-coverage costs, reviewed October 2026</caption><thead><tr><th scope="col">Option</th><th scope="col">How it is priced</th><th scope="col">Typical cost</th></tr></thead><tbody>
+MARKET_TABLE = """<div class="table-wrap"><table style="min-width:640px"><caption>Typical US phone-coverage costs, reviewed late 2026</caption><thead><tr><th scope="col">Option</th><th scope="col">How it is priced</th><th scope="col">Typical cost</th></tr></thead><tbody>
 <tr><th scope="row">In-house receptionist</th><td>Hourly wage plus payroll taxes, benefits, training and sick/holiday cover</td><td>Median wage $18.27/hour, about $38,010/year before employer costs (<a href="https://www.bls.gov/ooh/office-and-administrative-support/receptionists.htm" rel="noopener" target="_blank">BLS, May 2025</a>)</td></tr>
 <tr><th scope="row">Shared answering service</th><td>Per minute or per call, usually with a monthly minimum and overage</td><td>Published rates commonly around $0.70 to $2.00 per minute</td></tr>
 <tr><th scope="row">AI receptionist</th><td>Monthly plan sized by minutes or calls</td><td>Published plans commonly $25 to $300 per month</td></tr>
 <tr class="us"><th scope="row" class="us">Top Dispatch dedicated receptionist</th><td class="us">Flat monthly fee for a dedicated person's hours, no per-minute charges</td><td class="us"><a href="/contact/">Quote</a> based on hours and tasks</td></tr>
-</tbody></table></div><p class="muted mt-s" style="font-size:.78rem">Market ranges reflect published provider pricing we reviewed in October 2026 and change often. Check current pricing with each provider.</p>"""
+</tbody></table></div><p class="muted mt-s" style="font-size:.78rem">Market ranges reflect published provider pricing we reviewed in late 2026 and change often. Check current pricing with each provider.</p>"""
 
 def pricing():
     cr=[("Home","/"),("Pricing","/pricing/")]
@@ -677,14 +683,31 @@ def why():
 
 # ================= GUIDES =================
 GUIDES = [
- dict(slug="answering-service-cost", title="How Much Does an Answering Service Cost in 2026?",
-  h1a="How Much Does an", h1b="Answering Service Cost?",
-  meta="Answering service pricing explained for contractors: per-minute, per-call and flat-rate models, hidden fees, and when a dedicated receptionist costs less.",
-  lead="Per minute, per call or a flat monthly fee. Here's how answering service pricing works for home service companies and how to compare options fairly.",
-  answer="Answering service cost depends on the pricing model. Shared answering services usually charge per minute or per call with a monthly minimum, plus overage, holiday or after-hours fees. AI receptionists charge a monthly plan sized by call volume. A dedicated remote receptionist, like Top Dispatch, charges a flat monthly fee for a set number of hours, so the cost doesn't rise with call volume.",
+ dict(slug="answering-service-cost", title="Answering Service Cost in 2026: Pricing Per Month & Minute",
+  updated="2026-12-17", updated_txt="December 17, 2026",
+  h1a="Answering Service Cost", h1b="& Pricing in 2026",
+  meta="How much does an answering service cost? Per-minute, per-call and flat monthly pricing, cost per month by call volume, hidden fees and how to compare.",
+  lead="What an answering service costs per month, per minute and per call, worked examples by call volume, the fees that inflate the bill, and how to compare quotes on cost per booked job.",
+  answer="Most US answering services cost $50 to $300 a month for a basic message-taking plan, billed at roughly $0.70 to $2.00 a minute or a set price per call. Virtual receptionist services that book and qualify callers usually run $250 to $1,700+ a month. A dedicated remote receptionist is billed as a flat monthly fee for set hours, so the cost does not rise with call volume.",
+  faqs=[
+   ("How much does an answering service cost per month?","For a small business, basic live answering plans commonly run about $50 to $300 a month, and services that book appointments and qualify callers commonly run $250 to $1,700 or more. The real number depends on your call volume, average call length and the hours covered."),
+   ("How much do answering services charge per minute?","Published per-minute rates for live answering services commonly fall between about $0.70 and $2.00 a minute, with lower rates on larger minute bundles and higher overage rates once you pass your plan."),
+   ("How much does an answering service cost per call?","Per-call plans charge a fixed amount for each answered call, often with a small monthly allowance and a higher price for calls over it. Short calls, spam and wrong numbers can still count, so ask how a billable call is defined."),
+   ("How much does a 24/7 answering service cost?","Round-the-clock coverage costs more than business-hours-only plans, either through after-hours surcharges on per-minute plans or more paid hours on a flat-fee plan. Price the nights and weekends you actually need rather than defaulting to 24/7."),
+   ("Are there setup fees or hidden charges?","Some providers charge setup or onboarding fees, monthly minimums, overage rates, holiday surcharges and extra for appointment booking or CRM integration. Ask for every fee in writing before you sign."),
+   ("Is an answering service cheaper than hiring a receptionist?","Usually. The median US receptionist earns $18.27 an hour, about $38,010 a year, before payroll taxes, benefits and cover for sick days (BLS, May 2025). An answering service or remote receptionist typically costs a fraction of that, but compare what each one actually does on the call."),
+   ("What is the cheapest type of answering service?","AI answering and low-volume per-call plans have the lowest entry prices, often under $100 a month. They suit simple questions and message-taking. If calls need judgment, quoting or dispatch, a cheap plan that loses jobs can cost more than it saves."),
+   ("How much does Top Dispatch cost?","Top Dispatch charges one flat monthly fee for a dedicated receptionist, sized by the hours and tasks you need. There are no per-minute charges, no setup fee and no long-term contract. Leave your details for a quote, usually the same day."),
+  ],
+  sources=[("Trillet: How much does an answering service cost (2026)","https://trillet.ai/blogs/how-much-does-an-answering-service-cost"),
+           ("OnceHub: Answering service cost in 2026","https://www.oncehub.com/blog/answering-service-cost"),
+           ("CloudTalk: How much does a virtual receptionist cost","https://www.cloudtalk.io/blog/how-much-does-a-virtual-receptionist-cost-in-2025/"),
+           ("U.S. Bureau of Labor Statistics: Receptionists (pay and outlook)","https://www.bls.gov/ooh/office-and-administrative-support/receptionists.htm")],
   sections=[
+   ("How much does an answering service cost per month?","<p>For most small businesses the monthly bill lands in one of three bands, depending on what the service does on the call:</p><ul><li><strong>Basic live answering and message-taking:</strong> about $50 to $300 a month at low volume.</li><li><strong>Virtual receptionist services that book, qualify and transfer:</strong> about $250 to $1,700+ a month.</li><li><strong>AI answering:</strong> about $25 to $300 a month, priced by minutes or calls.</li></ul><p>These are published ranges we reviewed across providers in late 2026. Your quote will depend on four things: how many calls you get, how long they last, which hours you need covered and how much work happens on each call.</p>"),
+   ("Answering service cost by call volume: worked examples","<p>Per-minute plans are the most common pricing model, so the easiest way to estimate your bill is calls &times; average minutes &times; rate. Home service intake calls are rarely short; the examples below assume 3 minutes a call.</p><div class=\"table-wrap\"><table style=\"min-width:560px\"><caption>Example monthly cost on a per-minute plan (3-minute average call)</caption><thead><tr><th scope=\"col\">Calls a month</th><th scope=\"col\">Minutes</th><th scope=\"col\">At $0.70/min</th><th scope=\"col\">At $1.25/min</th><th scope=\"col\">At $2.00/min</th></tr></thead><tbody><tr><th scope=\"row\">100 (owner-operator)</th><td>300</td><td>$210</td><td>$375</td><td>$600</td></tr><tr><th scope=\"row\">300 (2 to 4 trucks)</th><td>900</td><td>$630</td><td>$1,125</td><td>$1,800</td></tr><tr><th scope=\"row\">600 (busy season or larger shop)</th><td>1,800</td><td>$1,260</td><td>$2,250</td><td>$3,600</td></tr></tbody></table></div><p class=\"muted\" style=\"font-size:.8rem\">Illustrative arithmetic, not a quote. Bundles, rounding rules and overage rates change the real figure.</p><p>Notice how fast the bill climbs in a peak month. That is the main reason steady-volume shops look at a flat monthly fee instead: the price stays the same in July as in March.</p>"),
    ("Typical 2026 price ranges", MARKET_TABLE + "<p>The in-house figure is only the wage. Employer payroll taxes, benefits, recruiting, training and cover for sick days and holidays sit on top, and one person still only covers one shift. That is why owners compare a flat monthly fee for a dedicated remote receptionist against the fully loaded cost of a local hire, not just the hourly rate.</p>"),
-   ("The three pricing models","<p><strong>Per minute.</strong> The most common model for shared answering services. You buy a bundle of minutes each month and pay overage when you go over. Watch how minutes are counted: some providers round each call up, or count hold and transfer time.</p><p><strong>Per call.</strong> A set price per answered call. Simple to budget at low volume, but expensive in a busy season and it often doesn't include booking or dispatch.</p><p><strong>Flat monthly.</strong> You pay for a person's time, regardless of how many calls come in. This is how Top Dispatch prices a dedicated receptionist.</p>"),
+   ("Answering service pricing models explained","<p><strong>Per minute.</strong> The most common model for shared answering services. You buy a bundle of minutes each month and pay overage when you go over. Watch how minutes are counted: some providers round each call up, or count hold and transfer time.</p><p><strong>Per call.</strong> A set price per answered call. Simple to budget at low volume, but expensive in a busy season and it often doesn't include booking or dispatch.</p><p><strong>Flat monthly.</strong> You pay for a person's time, regardless of how many calls come in. This is how Top Dispatch prices a dedicated receptionist.</p>"),
    ("Fees to ask about","<ul><li>Setup or onboarding fees</li><li>Monthly minimums</li><li>Overage rates</li><li>After-hours, weekend or holiday surcharges</li><li>Charges for appointment booking, warm transfers or software integration</li><li>Long-term contract and cancellation terms</li></ul><p>Top Dispatch has no setup fees and no long-term contract. Service is month to month.</p>"),
    ("When per-minute gets expensive","<p>Home service calls are rarely short. A good intake call for a no-heat emergency or a water heater quote takes several minutes, and busy seasons multiply volume. At steady daily volume, the per-minute bill can match or exceed the cost of a dedicated person who also books, dispatches and follows up.</p>"),
    ("How to compare fairly","<p>Estimate your monthly call count and average call length, then price each option against the same month. Add the value of what happens after the call: a message taken versus a job booked and dispatched. Our <a href=\"/pricing/\">missed-call calculator</a> helps put a number on calls that currently go to voicemail.</p>"),
@@ -736,20 +759,23 @@ def guide_page(g):
     toc="".join(f'<li><a href="#{ids[k]}">{h}</a></li>' for k,(h,_) in enumerate(g["sections"]))
     secs="".join(f'<h2 id="{ids[k]}">{h}</h2>{c}' for k,(h,c) in enumerate(g["sections"]))
     others="".join(f'<a href="/guides/{x["slug"]}/">{x["h1a"]} {x["h1b"]}</a>' for x in GUIDES if x["slug"]!=g["slug"])
-    body = hero_sub("book","Guide",g["h1a"],g["h1b"],g["lead"],cr,extra=f'<p class="meta">By the Top Dispatch team · Updated <time datetime="{TODAY}">October 29, 2026</time></p>') + \
+    body = hero_sub("book","Guide",g["h1a"],g["h1b"],g["lead"],cr,extra=f'<p class="meta">By the Top Dispatch team · Updated <time datetime="{g.get('updated','2026-10-29')}">{g.get('updated_txt','October 29, 2026')}</time></p>') + \
       answer_box("The short answer", g["answer"]) + \
-      f'<article class="article"><div class="narrow prose"><nav class="toc" aria-label="Contents"><b>In this guide</b><ol>{toc}</ol></nav>{secs}<div class="mt-l">{btn("Get matched with a receptionist")}</div></div></article>' + \
+      f'<article class="article"><div class="narrow prose"><nav class="toc" aria-label="Contents"><b>In this guide</b><ol>{toc}</ol></nav>{secs}{('<h2 id="faq">Frequently asked questions</h2>'+faq_block(g["faqs"])) if g.get("faqs") else ""}<div class="mt-l">{btn("Get matched with a receptionist")}</div></div></article>' + \
       f'<section class="section-tight bg-2"><div class="wrap"><div class="head" style="margin-bottom:24px"><h2 style="font-size:1.6rem">More Guides</h2></div><div class="links">{others}</div></div></section>' + \
       cta("Stop Sending Calls to Voicemail","A dedicated receptionist who knows your trade. Month to month, live in 48 to 72 hours.")
-    ld=[{"@type":"Article","headline":g["title"],"description":g["meta"],"url":DOMAIN+path,"mainEntityOfPage":DOMAIN+path,"datePublished":TODAY,"dateModified":TODAY,
+    ld=[{"@type":"Article","headline":g["title"],"description":g["meta"],"url":DOMAIN+path,"mainEntityOfPage":DOMAIN+path,"datePublished":"2026-10-20","dateModified":g.get("updated","2026-10-29"),
          "author":{"@type":"Organization","name":BRAND,"url":DOMAIN+"/"},"publisher":{"@id":DOMAIN+"/#org"},"image":DOMAIN+"/assets/og.png"}]
-    page(path,(g["title"] if len(g["title"])<=60 else g["h1a"]+" "+g["h1b"])+" | Top Dispatch",g["meta"],body,"Guides",ld,cr,"article")
+    if g.get("faqs"): ld.append(faq_ld([(q,re.sub(r"<[^>]+>","",a)) for q,a in g["faqs"]]))
+    if g.get("sources"): PAGE_SOURCES[path]=g["sources"]
+    _t=g["title"] if len(g["title"])<=60 else g["h1a"]+" "+g["h1b"]
+    page(path,_t+(" | Top Dispatch" if len(_t)<=48 else ""),g["meta"],body,"Guides",ld,cr,"article")
 
 # ================= LEGAL =================
 def legal(path, name, intro, sections):
     cr=[("Home","/"),(name,path)]
     secs="".join(f"<h2>{h}</h2><p>{p}</p>" for h,p in sections)
-    body = hero_sub("shield","Legal",name.split()[0],(" ".join(name.split()[1:])),intro,cr,extra=f'<p class="meta">Last updated <time datetime="{TODAY}">October 29, 2026</time></p>') + f'<article class="article"><div class="narrow prose">{secs}<p>Questions? Email <a href="mailto:{EMAIL}">{EMAIL}</a>.</p></div></article>'
+    body = hero_sub("shield","Legal",name.split()[0],(" ".join(name.split()[1:])),intro,cr,extra=f'<p class="meta">Last updated <time datetime="2026-10-29">October 29, 2026</time></p>') + f'<article class="article"><div class="narrow prose">{secs}<p>Questions? Email <a href="mailto:{EMAIL}">{EMAIL}</a>.</p></div></article>'
     page(path,f"{name} | Top Dispatch",f"{name} for the Top Dispatch website and services.",body,None,None,cr)
 
 def build_legal():
@@ -917,7 +943,7 @@ def answering():
     landing("/answering-service/","Answering Service","phone","Live Answering, 24/7",
      "24/7 Answering Service","for Small Businesses",
      "Every call answered live by a trained person in your company's name, day, night and weekend. Jobs booked, emergencies dispatched and messages that actually get acted on.",
-     "24/7 Answering Service for Small Business | Top Dispatch",
+     "24/7 & Emergency Answering Service | Top Dispatch",
      "A live 24/7 answering service for US small and home service businesses. A dedicated person answers in your name, books jobs and dispatches emergencies. Flat monthly fee.",
      "What is a 24/7 answering service?",
      "A 24/7 answering service answers your business phone live at any hour, so callers reach a person instead of voicemail. Top Dispatch provides a dedicated, trained receptionist who answers in your company name, books appointments into your software, follows your emergency rules after hours and sends you a summary of every call.",
@@ -932,11 +958,19 @@ def answering():
        "<p><strong>After hours:</strong> nights and weekends are covered with triage based on your rules. Emergencies reach your on-call tech, and everything else is booked for the morning.</p>"
        "<p><strong>Overflow:</strong> when your office line is busy, calls roll to your receptionist instead of voicemail.</p>"
        "<p>You can choose any combination. See <a href=\"/services/after-hours-answering/\">after-hours answering</a> for how night calls are handled.</p>"),
+      ("Emergency answering service for after-hours calls",
+       "<p>An emergency answering service picks up urgent calls at night, on weekends and on holidays, sorts real emergencies from calls that can wait, and reaches your on-call person fast. For trades, that means a burst pipe, a no-heat call or a lockout gets a live voice and a technician on the way instead of a voicemail beep.</p>"
+       "<p>Your receptionist works from emergency rules you set: what counts as urgent, the after-hours fee to quote, who is on call and who to try next if they don't answer. Routine requests are booked for the morning, so you are only woken for work that pays.</p>"
+       "<p>See how this works trade by trade on the <a href=\"/industries/plumbing-answering-service/\">plumbing</a>, <a href=\"/industries/hvac-answering-service/\">HVAC</a> and <a href=\"/industries/locksmith-answering-service/\">locksmith</a> pages.</p>"),
+      ("How much a 24/7 answering service costs",
+       "<p>Shared services usually charge per minute or per call, with surcharges for nights, weekends and holidays. A dedicated receptionist is a flat monthly fee for the hours you choose. Our <a href=\"/guides/answering-service-cost/\">answering service cost guide</a> has typical market prices and worked examples by call volume.</p>"),
       ("What to look for in an answering service",
        "<ul><li>A live person, not an automated menu</li><li>Your company name in the greeting</li><li>Ability to book appointments, not just take messages</li><li>Clear emergency rules and on-call paging</li><li>Flat, predictable pricing</li><li>No long-term contract</li></ul>"
        "<p>For a detailed comparison of pricing models, read <a href=\"/guides/answering-service-cost/\">how much an answering service costs</a>.</p>")],
      ("Answering Service Options Compared","Shared services, AI and in-house staff against a dedicated receptionist."),
-     [("Is the answering service really 24/7?","Coverage is built around the hours you choose, up to 24 hours a day, 7 days a week, including holidays."),
+     [("What is an emergency answering service?","A live answering service that handles urgent after-hours calls: it decides what is a real emergency using your rules, quotes your emergency fee and pages your on-call technician, while booking routine requests for the next day."),
+      ("How much does a 24/7 answering service cost?","Shared services usually bill per minute or per call with after-hours surcharges. Top Dispatch charges a flat monthly fee for the hours you choose, with no per-minute meter."),
+      ("Is the answering service really 24/7?","Coverage is built around the hours you choose, up to 24 hours a day, 7 days a week, including holidays."),
       ("Will callers hear my business name?","Yes. Your receptionist answers with your exact greeting."),
       ("Can the answering service book appointments?","Yes. Your receptionist books directly into your calendar or field-service software."),
       ("How are emergencies handled at night?","Your receptionist follows the emergency rules you set and pages your on-call technician only for genuine emergencies."),

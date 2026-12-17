@@ -10,7 +10,10 @@ answering service or receptionist. Every page must be SEO, AEO and GEO optimised
 
 - Live domain: https://www.topdispatchusa.com (canonical host; Vercel auto-deploys every push to `main`)
 - topdispatch-website-2.vercel.app 301-redirects to the domain (vercel.json). topdispatchcrm.com is the separate Base44 CRM, not this site.
-- Search Console: property lives in the revealrank Google account.
+- Search Console: URL-prefix property https://www.topdispatchusa.com/ . In the owner's Chrome it opens with authuser=1
+  (https://search.google.com/u/1/search-console?resource_id=https%3A%2F%2Fwww.topdispatchusa.com%2F).
+  The revealrankus@ and manmeetem01@ accounts do NOT have access.
+- Lead form: FormSubmit -> manmeetsingh0177@gmail.com (activated 2026-12-02). Don't change the endpoint without re-activating.
 - Phone (833) 505-4136 · support@topdispatchcrm.com · Beverly Hills, CA 90212
 
 ## Golden rules
@@ -42,7 +45,8 @@ answering service or receptionist. Every page must be SEO, AEO and GEO optimised
 - Never invent reviews, client names or results. Pricing stays "flat monthly fee, get a quote".
 
 ## Daily SEO task
-1. Read `SEO-LOG.md` to see what was done last.
+1. Read `SEO-LOG.md` to see what was done last. Check Search Console Performance (Pages + Queries, last 3 months)
+   and work on the pages with the most impressions and a position worse than 20 first.
 2. Do one main task, rotating through:
    - a new 1,500+ word guide targeting a buyer keyword (e.g. "virtual receptionist cost",
      "answering service for HVAC", "call center vs virtual receptionist", "best answering service for plumbers")

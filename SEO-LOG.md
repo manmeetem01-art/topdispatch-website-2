@@ -33,3 +33,18 @@
 - sitemap.xml submitted: success, 40 pages discovered.
 - Indexing requested (priority crawl queue): /, /call-center-services, /answering-service, /services/virtual-receptionist, /services/dispatch, /industries/hvac-answering-service, /industries/plumbing-answering-service, /pricing.
 - Next indexing batch (daily quota ~10): remaining services, industries, guides, about, why-the-philippines.
+
+## 2026-12-17: Search Console review + optimisation of highest-impression pages
+- GSC (28 Oct to 15 Dec): 40 pages indexed, 1 not indexed (/pricing/ trailing-slash variant; it 301s to /pricing, which is indexed). No manual actions.
+- Performance: 13 clicks, 7.38k impressions, avg position 75.6, 359 queries. Brand query "top dispatch" is position 2.6.
+- Pages by impressions: /guides/answering-service-cost 2,694 (pos 81) · roofing 847 (80) · contractor 684 (91) · /answering-service 602 (63) · pest control 439 (77) · HVAC 438 (70) · locksmith 287 (74) · AI vs human guide 255 (74).
+- Top queries: answering service cost 611, roofing answering service 488, answering service for contractors 426, how much does an answering service cost 304, answering service pricing 245, answering service cost per month 215, answering service for pest control 214, emergency answering service 144 (pos 46), 24/7 answering service 83 (pos 49).
+- Changes:
+  - Cost guide rewritten around the cost/pricing/per-month queries: new title + H1, direct answer with market ranges, "cost per month" section, worked per-minute examples table, 8 FAQs with FAQPage schema, cited sources (Trillet, OnceHub, CloudTalk, BLS). ~1,720 words.
+  - Guide template now supports faqs, sources and a per-guide updated date.
+  - All 14 industry pages: new FAQ "How much does a [trade] answering service cost?".
+  - Roofing and contractor pages: titles/meta matched to "roofing answering service for roofing companies" and "answering service for contractors".
+  - /answering-service: title "24/7 & Emergency Answering Service", new emergency-answering and 24/7 cost sections, 2 new FAQs.
+  - Sitemap lastmod is now per page and only changes when that page's content changes (compared with the last commit).
+- Backlinks (Ahrefs): DR 0; ~20 referring domains, all spammy numbered .xyz / link-shop domains first seen 31 Oct to 6 Nov. No manual action, so no disavow for now. Real links needed: directories, GBP, trade associations.
+- Next: request indexing for changed pages; new guide "best answering service for HVAC companies"; deepen roofing/contractor/pest pages to 1,500 words.
