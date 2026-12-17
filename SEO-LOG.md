@@ -68,3 +68,4 @@
 - Pest control (1,500+): selling recurring plans, termite/real-estate inspections, route density, calls you don't take.
 - Locksmith (1,500): up-front pricing (FTC consumer advice linked), verification and licensing, commercial accounts.
 - HVAC (1,668): maintenance agreements, peak-season surge plan.
+- Live check OK for all 5. Indexing requested: /pricing, /services/virtual-receptionist. Quota exceeded after that. Tomorrow request: /services/customer-support, plumbing, electrician, /why-the-philippines, /editorial-policy, then re-request roofing, contractor, pest, locksmith, hvac (content grew after today's first request).
