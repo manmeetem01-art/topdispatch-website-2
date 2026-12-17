@@ -296,3 +296,68 @@ SVC_EXTRA = {
   '</tbody></table></div><p class="muted" style="font-size:.8rem">Template. Your report is built from your own phone system and field-service data.</p>'),
 ],
 }
+
+
+# Extra long-form sections for the highest-impression industry pages (GSC, Dec 2026).
+IND_MORE = {
+"roofing-answering-service": [
+ ("The first 72 hours after a storm",
+  "<p>Storm days decide a roofing company's quarter. Calls arrive faster than any office can return them, and homeowners book whoever answers first. Here is how your receptionist handles the surge:</p>"
+  "<ol><li><strong>Triage every call in under a minute.</strong> Active leaks into the home go to the top of the list for a tarp or emergency visit under your rules. Everything else is booked as an inspection.</li>"
+  "<li><strong>Fill estimator calendars by area.</strong> Inspections are grouped by neighborhood so your estimators drive less and see more roofs each day.</li>"
+  "<li><strong>Capture photos before the visit.</strong> Homeowners are asked to text photos of visible damage, which helps your team prioritise.</li>"
+  "<li><strong>Log every lead, even the ones you can't reach this week.</strong> Callers outside your service area or with non-urgent requests are recorded and called back when the surge eases, so nothing is lost.</li>"
+  "<li><strong>Send each homeowner a confirmation.</strong> A clear text with the inspection window and your company name builds trust when several contractors are knocking on doors.</li></ol>"),
+ ("Insurance claim calls: what gets recorded",
+  "<p>Many storm jobs run through insurance, and missing details slow everyone down. On every claim-related call your receptionist records the carrier, claim number if one exists, adjuster name and appointment date, and whether the homeowner wants your estimator at the adjuster meeting. They do not give advice on coverage or what a policy will pay; those questions go to your team or the homeowner's insurer.</p>"),
+ ("Tracking a roofing lead from call to contract",
+  '<div class="table-wrap"><table style="min-width:560px"><thead><tr><th scope="col">Stage</th><th scope="col">What your receptionist does</th></tr></thead><tbody>'
+  '<tr><th scope="row">New call</th><td>Qualifies, records lead source, books the inspection</td></tr>'
+  '<tr><th scope="row">Inspection done</th><td>Confirms the estimate was sent and the homeowner received it</td></tr>'
+  '<tr><th scope="row">Waiting on insurance</th><td>Checks in after the adjuster visit and logs the outcome</td></tr>'
+  '<tr><th scope="row">Estimate open</th><td>Follows up on your schedule, answers scheduling questions, flags objections to sales</td></tr>'
+  '<tr><th scope="row">Signed</th><td>Coordinates material delivery and crew dates with the homeowner</td></tr>'
+  '<tr><th scope="row">Complete</th><td>Check-in call and review request</td></tr></tbody></table></div>'
+  "<p>Because every stage is logged in your CRM, you can see where roofing leads stall and which marketing brings jobs that actually sign.</p>"),
+],
+"contractor-answering-service": [
+ ("A simple lead qualification scorecard",
+  "<p>Site visits cost hours. Your receptionist scores every new enquiry on the same four questions before booking one, using thresholds you set:</p>"
+  '<div class="table-wrap"><table style="min-width:520px"><thead><tr><th scope="col">Question</th><th scope="col">Good fit</th><th scope="col">Needs review</th></tr></thead><tbody>'
+  '<tr><th scope="row">Project type</th><td>Work you want more of</td><td>Small repairs or work you don\'t do</td></tr>'
+  '<tr><th scope="row">Budget</th><td>Inside your stated range</td><td>Unknown or well below range</td></tr>'
+  '<tr><th scope="row">Timeline</th><td>Matches your availability</td><td>Urgent start you can\'t meet</td></tr>'
+  '<tr><th scope="row">Decision-maker</th><td>Owner on the call</td><td>Tenant or third party</td></tr></tbody></table></div>'
+  "<p>Good-fit leads get a site visit straight away. Leads that need review go to you with a short summary, and leads that don't fit are thanked and, if you like, referred elsewhere.</p>"),
+ ("Keeping clients informed during a build",
+  "<p>Most complaints on remodels come from silence, not from the work. Your coordinator sends updates on the rhythm you choose, often weekly, using your project manager's notes: what was done, what happens next, and any decisions the client needs to make. When an inspection moves or a delivery slips, the client hears it from you before they notice it on site.</p>"),
+ ("Coordinating subcontractors, inspections and suppliers",
+  "<p>A general contractor answering service is also a scheduling desk. Your coordinator confirms subcontractor start dates the day before, books city or county inspections through the process your jurisdiction uses, chases supplier delivery windows, and tells your project lead immediately when something changes. Everything is written into your project management tool, such as Buildertrend, JobTread or Procore, so the field team sees the same schedule as the office.</p>"),
+ ("After-hours calls for contractors",
+  "<p>Most remodel enquiries arrive in the evening, when homeowners finally have time to research. Your receptionist answers those calls live, qualifies the project and offers site-visit times for the next few days. Genuine emergencies on active jobs, such as water coming through an open roof or a site left unsecured, go to your on-call project lead by the rules you set. Everything else waits in a short morning summary.</p>"),
+],
+"pest-control-answering-service": [
+ ("Selling recurring plans on the phone, without pressure",
+  "<p>Recurring service is where a pest control business makes its margin, and the first call is the best moment to explain it. Your receptionist uses your approved wording: what the plan covers, how often the technician visits, what happens if pests come back between visits, and the price. If the caller wants a single treatment, that is booked without argument. Plan sign-ups and one-time bookings are tagged separately so you can see the conversion rate each week.</p>"),
+ ("Termite and real-estate inspection requests",
+  "<p>Termite calls need care. Your receptionist asks about mud tubes, damaged wood and swarmers, books an inspection rather than quoting a treatment, and records whether the request is tied to a home sale. For real-estate inspections, they collect the closing date and the agent's contact details so your inspector can meet the deadline. Questions about reports and treatment methods go to your licensed staff.</p>"),
+ ("Keeping routes dense",
+  "<p>Pest control profit depends on route density: more stops in fewer miles. Your receptionist books new customers onto days when a technician is already in that area, moves re-services onto existing routes where your guarantee allows, and fills cancellations from a waitlist. The result is fewer windshield hours and more treatments per technician.</p>"),
+ ("Calls you don't take",
+  "<p>Not every pest call fits every company. If you don't handle wildlife removal, bed bugs or commercial food facilities, your receptionist says so politely, refers the caller to a partner if you have one, and logs the request. Over a season those logs show which services your area is asking for, which helps you decide what to add next.</p>"),
+],
+"locksmith-answering-service": [
+ ("Clear prices on the phone",
+  "<p>Locksmith customers are wary of quotes that change on arrival, and the <a href=\"https://consumer.ftc.gov/articles/hiring-locksmith\" rel=\"noopener\" target=\"_blank\">FTC advises consumers</a> to ask for a price up front. Your receptionist quotes your service call, lockout, mileage and after-hours charges from your price list, explains what could change the final price, and texts the quote so the customer has it in writing. Transparent quoting wins the job and prevents disputes at the door.</p>"),
+ ("Verification and licensing",
+  "<p>Some US states license locksmiths, and most reputable companies verify ownership before opening a home or car. Your receptionist explains your verification policy during the call, such as photo ID matching the address or vehicle registration, so the customer has the documents ready. If a caller can't or won't verify, the call follows your rules, which may mean declining the job. Your license number can be quoted on request where your state requires one.</p>"),
+ ("Commercial and property management accounts",
+  "<p>Commercial work is steadier than lockouts: rekeys after staff changes, master key systems, access control and scheduled maintenance. Your receptionist manages these accounts separately, checks who is authorised to request work for each property, and books jobs around business hours. Property managers get one consistent contact who knows their buildings.</p>"),
+],
+"hvac-answering-service": [
+ ("Maintenance agreements: booking and renewals",
+  "<p>Maintenance agreements smooth out HVAC revenue between heat waves and cold snaps. Your receptionist books members' spring cooling and fall heating tune-ups, offers the agreement on every repair call using your approved wording, and calls members whose agreement is about to lapse. Members are flagged in your software so they get the priority service your agreement promises.</p>"),
+ ("Peak-season surge plan",
+  "<p>When the first hot week arrives, an HVAC company's call volume can jump overnight. Before peak season we agree a plan with you: which calls jump the queue, which can wait for the next open slot, which callers get a callback window, and when to pause tune-up bookings. That way every caller hears a clear answer, even on the busiest day of the year.</p>"),
+],
+}

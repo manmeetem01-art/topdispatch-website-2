@@ -4,7 +4,7 @@ import json, os, html, datetime, shutil
 from content import *
 from deep_services import SD
 from deep_industries import ID
-from deep_extra import IND_EXTRA, SVC_EXTRA
+from deep_extra import IND_EXTRA, SVC_EXTRA, IND_MORE
 from eeat import wants_byline, byline, webpage_ld, EDITORIAL_SECTIONS
 from kwmap import KW, BLURB, check as kw_check, markdown as kw_markdown
 from links import autolink, sources_box, SERVICE_SOURCES, INDUSTRY_SOURCES, PAGE_SOURCES
@@ -484,7 +484,7 @@ def ind_extra(i, label):
             f'<div class="log mt-s">{lines}</div><p class="mt-s"><strong>Result:</strong> {E(x["outcome"])}</p></div>'
             f'<div class="prose"><h2>How to Choose a {label} Answering Service</h2><p>Before you sign with any provider, check that they can do these things for a {lc(label)} business:</p>{checks(x["choose"])}'
             f'<p>Compare costs in our <a href="/guides/answering-service-cost/">answering service cost guide</a>.</p></div>'
-            f'</div></section>')
+            f'</div></section>') + (('<section class="section bg-2"><div class="wrap narrow prose">' + "".join(f"<h2>{h}</h2>{c}" for h,c in IND_MORE[i["slug"]]) + '</div></section>') if i["slug"] in IND_MORE else "")
 
 def cost_faq(label):
     return (f"How much does {art(label)} {lc(label)} answering service cost?",

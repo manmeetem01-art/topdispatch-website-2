@@ -61,3 +61,10 @@
 - **Bug fixed:** autolink was turning the brand name "Top Dispatch" into a link to /services/dispatch site-wide.
 - Next: industry pages are 1,080-1,475 words; take top-impression ones (roofing, contractor, pest) past 1,500 next. Re-check GSC positions ~2027-01-07.
 - Live check OK (titles, H1, bylines, intros, call scripts). Indexing requested: /services/after-hours-answering, /services/dispatch, / (daily quota now used). Request the rest of the re-targeted pages tomorrow: /pricing, /services/virtual-receptionist, /services/customer-support, /industries/plumbing-answering-service, /industries/electrician-answering-service, /why-the-philippines, /editorial-policy.
+
+## 2026-12-17 (round 3): top-impression industry pages past 1,500 words
+- Roofing (1,616): first 72 hours after a storm, insurance claim calls, lead-to-contract stage table.
+- Contractor (1,500+): qualification scorecard, client updates during a build, subs/inspections/suppliers, after-hours calls.
+- Pest control (1,500+): selling recurring plans, termite/real-estate inspections, route density, calls you don't take.
+- Locksmith (1,500): up-front pricing (FTC consumer advice linked), verification and licensing, commercial accounts.
+- HVAC (1,668): maintenance agreements, peak-season surge plan.
