@@ -288,13 +288,13 @@ def home():
     track2 = "".join(review_card(r) for r in rev2) + "".join(review_card(r, True) for r in rev2)
     body = f'''
 <section class="hero"><div class="wrap">
- <span class="badge">{I("star")}Trusted by 153+ businesses across the US</span>
+ <span class="badge">{I("star")}Trusted by 975+ businesses across the US</span>
  <p class="hero-title"><span class="line">Scale Your</span><span class="line grad">Remote Team</span></p>
  <p class="lead">Dedicated receptionists and dispatchers, trained in the Philippines for US home service companies. They pick up your calls, run your schedule and clear your admin while you stay on the job.</p>
  <h1 class="tag">Virtual receptionists &amp; dispatchers for US home service businesses</h1>
  <div class="actions">{btn(cls="btn-lg")}<span class="phone">or call <a href="tel:{PHONE_E164}">{PHONE}</a></span></div>
 </div></section>
-{stats([("users","153+","Active Clients"),("target","5&#9733;","Client Satisfaction"),("award","2-5 yrs","Avg. Experience"),("clock","24/7","Support Available")])}
+{stats([("users","975+","Active Clients"),("target","5&#9733;","Client Satisfaction"),("award","2-5 yrs","Avg. Experience"),("clock","24/7","Support Available")])}
 
 <section class="section"><div class="wrap split">
  <div class="prose">
@@ -307,7 +307,7 @@ def home():
  <div class="grid g2">
   <div class="card card-sm t-cyan"><div class="ic ic-sm">{I("globe")}</div><h3>Based in Philippines</h3><p>Professional team with US business culture training</p></div>
   <div class="card card-sm t-green"><div class="ic ic-sm">{I("award")}</div><h3>2-5 Yrs Experience</h3><p>Every secretary is vetted and trained before placement</p></div>
-  <div class="card card-sm t-violet"><div class="ic ic-sm">{I("users")}</div><h3>153+ Active Clients</h3><p>Growing network of satisfied US businesses</p></div>
+  <div class="card card-sm t-violet"><div class="ic ic-sm">{I("users")}</div><h3>975+ Active Clients</h3><p>Growing network of satisfied US businesses</p></div>
   <div class="card card-sm t-rose"><div class="ic ic-sm">{I("heart")}</div><h3>Founded in 2023</h3><p>Built from scratch with passion for small business growth</p></div>
  </div>
 </div></section>
@@ -367,7 +367,7 @@ def home():
  {faq_block(HOME_FAQ)}
  <p class="center mt-l"><a class="more" href="/faq/">All frequently asked questions {I("arrow")}</a></p>
 </div></section>
-{cta("Ready to Grow Your Business?","Join 153+ businesses that trust Top Dispatch to manage their operations. Get started today with no contracts and no risk.")}
+{cta("Ready to Grow Your Business?","Join 975+ businesses that trust Top Dispatch to manage their operations. Get started today with no contracts and no risk.")}
 '''
     ld = [{"@type":"ProfessionalService","@id":DOMAIN+"/#service","name":BRAND,"url":DOMAIN+"/","image":DOMAIN+"/assets/og.png","logo":DOMAIN+"/assets/logo.png",
            "telephone":PHONE_E164,"email":EMAIL,"priceRange":"$$","address":ORG["address"],"areaServed":"US","parentOrganization":{"@id":DOMAIN+"/#org"},
@@ -538,7 +538,7 @@ def about():
  <div class="grid g2">
   <div class="card card-sm t-cyan"><div class="ic ic-sm">{I("globe")}</div><h3>Based in Philippines</h3><p>Professional team with deep US business culture training</p></div>
   <div class="card card-sm t-green"><div class="ic ic-sm">{I("award")}</div><h3>2-5 Yrs Experience</h3><p>Every secretary vetted and trained before placement</p></div>
-  <div class="card card-sm t-violet"><div class="ic ic-sm">{I("users")}</div><h3>153+ Active Clients</h3><p>Growing network of satisfied US businesses</p></div>
+  <div class="card card-sm t-violet"><div class="ic ic-sm">{I("users")}</div><h3>975+ Active Clients</h3><p>Growing network of satisfied US businesses</p></div>
   <div class="card card-sm t-rose"><div class="ic ic-sm">{I("clock")}</div><h3>Founded 2023</h3><p>Built from the ground up with passion for small business</p></div>
  </div></div></section>
 <section class="section bg-2"><div class="wrap"><div class="head"><h2>Our Core Values</h2></div><div class="grid g4">{"".join(f'<div class="card center {t}"><div class="ic">{I(ic)}</div><h3>{h}</h3><p>{p}</p></div>' for ic,t,h,p in vals)}</div></div></section>
@@ -554,7 +554,7 @@ def about():
  <p>Our company address is in Beverly Hills, California, and our receptionists work remotely from the Philippines on US hours. Read more about <a href="/why-the-philippines/">why our team is based in the Philippines</a>, or see <a href="/how-it-works/">how onboarding works</a>.</p>
 </div></section>
 <section class="section"><div class="wrap"><div class="head"><h2>Meet the Team</h2></div><div class="grid g3 team">{"".join(f'<div class="card center"><span class="avatar">{initials(n)}</span><h3>{n}</h3><div class="role">{r}</div><p>{p}</p></div>' for n,r,p in team)}</div></div></section>
-''' + cta("Join Our Growing Family","153+ businesses already trust Top Dispatch. You're next.")
+''' + cta("Join Our Growing Family","975+ businesses already trust Top Dispatch. You're next.")
     ld=[{"@type":"AboutPage","url":DOMAIN+"/about/","name":"About Top Dispatch","about":{"@id":DOMAIN+"/#org"}}]+[{"@type":"Person","name":n,"jobTitle":r,"worksFor":{"@id":DOMAIN+"/#org"}} for n,r,_ in team]
     page("/about/","About Top Dispatch | Remote Staffing for Home Service Businesses",
          "Founded in 2023, Top Dispatch places trained virtual secretaries from the Philippines with US home service businesses. Meet the team and our values.",body,"About",ld,cr)
@@ -563,11 +563,11 @@ def about():
 def reviews():
     cr=[("Home","/"),("Reviews","/reviews/")]
     body = hero_sub("star","Real Results, Real Businesses","Client","Reviews","Don't take our word for it. Hear directly from the business owners who trust us every day.",cr,amber=True) + \
-      stats([("", "153+","Happy Clients"),("","5.0&#9733;","Average Rating"),("","97%","Retention Rate"),("","48h","Avg. Onboarding Time")]) + \
+      stats([("", "975+","Happy Clients"),("","5.0&#9733;","Average Rating"),("","97%","Retention Rate"),("","48h","Avg. Onboarding Time")]) + \
       f'<section class="section"><div class="wrap grid g3">{"".join(review_card(r) for r in REVIEWS)}</div></section>' + \
-      cta("Be Our Next Success Story","Join 153+ businesses that transformed their operations with Top Dispatch.")
+      cta("Be Our Next Success Story","Join 975+ businesses that transformed their operations with Top Dispatch.")
     page("/reviews/","Top Dispatch Reviews | What Home Service Owners Say",
-         "Reviews from HVAC, plumbing, roofing, locksmith, cleaning and pest control owners who use a Top Dispatch virtual secretary. 153+ clients, 97% retention.",body,"Reviews",None,cr)
+         "Reviews from HVAC, plumbing, roofing, locksmith, cleaning and pest control owners who use a Top Dispatch virtual secretary. 975+ clients, 97% retention.",body,"Reviews",None,cr)
 
 # ================= FAQ =================
 FAQ_GROUPS = [
@@ -890,7 +890,7 @@ Sitemap: {DOMAIN}/sitemap.xml
 - Founded: 2023
 - Headquarters: Beverly Hills, CA 90212, USA
 - Team location: Philippines
-- Clients: 153+ active US businesses
+- Clients: 975+ active US businesses
 - Staff experience: 2 to 5 years in appointment setting, dispatch, cold calling or back office
 - Onboarding: 48 to 72 hours; clients interview their match first
 - Pricing: flat monthly fee by hours and scope; no per-minute charges, no setup fees, 30 days' notice to cancel

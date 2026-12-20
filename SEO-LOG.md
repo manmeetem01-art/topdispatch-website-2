@@ -69,3 +69,9 @@
 - Locksmith (1,500): up-front pricing (FTC consumer advice linked), verification and licensing, commercial accounts.
 - HVAC (1,668): maintenance agreements, peak-season surge plan.
 - Live check OK for all 5. Indexing requested: /pricing, /services/virtual-receptionist. Quota exceeded after that. Tomorrow request: /services/customer-support, plumbing, electrician, /why-the-philippines, /editorial-policy, then re-request roofing, contractor, pest, locksmith, hvac (content grew after today's first request).
+
+## 2026-12-18: indexing requests
+- Indexing requested (GSC): /services/customer-support, plumbing, electrician, /why-the-philippines, /editorial-policy, roofing, contractor, pest-control, locksmith, hvac. No quota error.
+
+## 2026-12-20: client count updated
+- Owner asked: "Active Clients" 153+ -> 975+ everywhere (home stats + badge + CTA, about, reviews page + meta, llms.txt).
