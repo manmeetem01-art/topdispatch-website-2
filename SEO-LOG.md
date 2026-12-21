@@ -97,3 +97,4 @@
 ## 2026-12-21: fixes from audit
 - Vercel Web Analytics enabled (project topdispatch-website-2) with owner's go-ahead; script on all pages; custom events "Lead" (form success, with form + page) and "Call click" (tel: taps). Custom events may need a Vercel Pro plan to show; page views work on any plan.
 - LISTINGS.md: NAP, categories, short/long descriptions, 14 priority directories with links, GBP virtual-address warning, backlink ideas. Live listing URLs go into Organization sameAs.
+- Bing Webmaster Tools: site added under revealrankus@gmail.com, verified via msvalidate.01 meta tag. GSC: revealrankus@gmail.com added as (delegated) Owner.
