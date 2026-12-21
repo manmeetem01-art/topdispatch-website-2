@@ -12,7 +12,11 @@ answering service or receptionist. Every page must be SEO, AEO and GEO optimised
 - topdispatch-website-2.vercel.app 301-redirects to the domain (vercel.json). topdispatchcrm.com is the separate Base44 CRM, not this site.
 - Search Console: URL-prefix property https://www.topdispatchusa.com/ . In the owner's Chrome it opens with authuser=1
   (https://search.google.com/u/1/search-console?resource_id=https%3A%2F%2Fwww.topdispatchusa.com%2F).
-  The revealrankus@ and manmeetem01@ accounts do NOT have access.
+  Verified owner: manmeetsingh0177@gmail.com. revealrankus@gmail.com added as Owner on 2026-12-21 (use the Reveal Rank Chrome
+  profile, "Browser 2"). manmeetem01@ has no access.
+- Bing Webmaster Tools: under revealrankus@gmail.com (Reveal Rank Chrome), verified by the msvalidate.01 meta tag in build.py
+  (keep it), sitemap submitted 2026-12-21.
+- Analytics: Vercel Web Analytics (project topdispatch-website-2), events "Lead" and "Call click".
 - Lead form: FormSubmit -> manmeetsingh0177@gmail.com (activated 2026-12-02). Don't change the endpoint without re-activating.
 - Phone (833) 505-4136 · support@topdispatchcrm.com · Beverly Hills, CA 90212
 
