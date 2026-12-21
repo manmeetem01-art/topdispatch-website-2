@@ -24,6 +24,12 @@
     run();
   }
 
+  // Analytics: count phone-number taps as call leads (Vercel Web Analytics custom event).
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a[href^="tel:"]');
+    if (a && window.va) window.va('event', { name: 'Call click', data: { page: window.location.pathname } });
+  });
+
   // Lead form. Set data-endpoint on the form to a Formspree / Web3Forms / n8n webhook URL.
   // With no endpoint, the form opens the visitor's email app with the details filled in.
   document.querySelectorAll('form[data-lead]').forEach(function (form) {
@@ -61,6 +67,7 @@
         .then(function (res) {
           if (!res.ok || String(res.j && res.j.success) === 'false') { if (window.console) console.warn('Form endpoint:', res.j && res.j.message); throw new Error(); }
           form.reset();
+          if (window.va) window.va('event', { name: 'Lead', data: { form: String(payload.form || 'contact'), page: window.location.pathname } });
           status.className = 'form-status ok';
           status.textContent = 'Details sent. Our team will contact you within a few hours.';
         })

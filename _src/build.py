@@ -175,6 +175,8 @@ def page(path, title, desc, body, active=None, ld=None, crumbs=None, ogtype="web
 </main>
 {footer()}
 <div class="m-bar"><a href="tel:{PHONE_E164}">Call {PHONE}</a><a class="m-bar-cta" href="{'#quote' if is_money(path) else '/contact/'}">Get a Quote</a></div>
+<script>window.va=window.va||function(){{(window.vaq=window.vaq||[]).push(arguments)}};</script>
+<script defer src="/_vercel/insights/script.js"></script>
 <script src="/assets/main.js?v={ASSET_V}" defer></script>
 </body>
 </html>'''
