@@ -99,3 +99,4 @@
 - LISTINGS.md: NAP, categories, short/long descriptions, 14 priority directories with links, GBP virtual-address warning, backlink ideas. Live listing URLs go into Organization sameAs.
 - Bing Webmaster Tools: site added under revealrankus@gmail.com, verified via msvalidate.01 meta tag. GSC: revealrankus@gmail.com added as (delegated) Owner.
 - Bing sitemap submitted (Processing). CLAUDE.md updated with account setup.
+- Bing GSC import (revealrankus@, read-only scope): topdispatchusa.com not in list (already verified manually). Imported revealrank.com and alelitefinancing.com on owner's choice; submitted their www sitemaps. Other 5 sites not imported.
