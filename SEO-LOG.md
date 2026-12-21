@@ -81,3 +81,4 @@
 - Indexing from Dec 18 scheduled task: all 10 URLs requested OK.
 - NEW: /guides/best-answering-service-for-small-business (1,900 words). Primary "best answering service for small business" (Ahrefs US 2,100/mo, KD 18); secondary "answering service vs call center" (200, KD 0), "answering service for small business" (1,400), "how to choose an answering service". Five-type comparison table, 8-point scorecard, five test calls, questions, red flags (FCC AI-voice ruling linked), in-house vs outsourcing (BLS), 8 FAQs, Article + FAQPage schema.
 - Internal links in: cost guide, /answering-service, guides hub, other two guides (related links).
+- Live check OK (200, title, H1, table). Indexing requested: new guide, /guides/answering-service-cost, /guides.
