@@ -100,3 +100,4 @@
 - Bing Webmaster Tools: site added under revealrankus@gmail.com, verified via msvalidate.01 meta tag. GSC: revealrankus@gmail.com added as (delegated) Owner.
 - Bing sitemap submitted (Processing). CLAUDE.md updated with account setup.
 - Bing GSC import (revealrankus@, read-only scope): topdispatchusa.com not in list (already verified manually). Imported revealrank.com and alelitefinancing.com on owner's choice; submitted their www sitemaps. Other 5 sites not imported.
+- Form check (owner said form not working): both /contact and quick-quote forms deliver to manmeetsingh0177@gmail.com (tests 08:47 and 08:48 IST). Real issue: emails land in Gmail Updates tab and all had the same subject (threaded). Fixed: subject now 'New lead: <name> (<trade>) - <page> - <time>'. Updates-tab filter needs owner OK.
