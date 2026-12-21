@@ -101,3 +101,7 @@
 - Bing sitemap submitted (Processing). CLAUDE.md updated with account setup.
 - Bing GSC import (revealrankus@, read-only scope): topdispatchusa.com not in list (already verified manually). Imported revealrank.com and alelitefinancing.com on owner's choice; submitted their www sitemaps. Other 5 sites not imported.
 - Form check (owner said form not working): both /contact and quick-quote forms deliver to manmeetsingh0177@gmail.com (tests 08:47 and 08:48 IST). Real issue: emails land in Gmail Updates tab and all had the same subject (threaded). Fixed: subject now 'New lead: <name> (<trade>) - <page> - <time>'. Updates-tab filter needs owner OK.
+
+## 2026-12-22: new guide
+- NEW: /guides/what-is-a-virtual-receptionist (1,680 words). Primary "what is a virtual receptionist" (US 350/mo, KD 0); secondary "what does a virtual receptionist do" (100/mo), "virtual receptionist vs answering service", "shared vs dedicated virtual receptionist", "how much does a virtual receptionist cost". Sections: definition, daily duties, how it works with phone/software, comparison table (answering service / AI / virtual / in-house), shared vs dedicated, cost (BLS), who benefits, questions to ask, home service section. 8 FAQs.
+- Internal links in: /services/virtual-receptionist, what-is-an-answering-service guide, guides hub, related links on other guides.

@@ -91,6 +91,10 @@
    "destination": "/services-cold-calling"
   },
   {
+   "source": "/guides/what-is-a-virtual-receptionist",
+   "destination": "/guides-what-is-a-virtual-receptionist"
+  },
+  {
    "source": "/guides/answering-service-cost",
    "destination": "/guides-answering-service-cost"
   },

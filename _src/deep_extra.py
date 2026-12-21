@@ -238,7 +238,7 @@ SVC_EXTRA = {
   "<li><strong>Price you allow:</strong> diagnostic fee, trip charge or flat rate.</li>"
   "<li><strong>Booking:</strong> slot, address, access notes, best phone number.</li>"
   "<li><strong>Close:</strong> what happens next and when they'll hear from the technician.</li></ol>"
-  '<p>See what this costs on our <a href="/pricing/">virtual receptionist pricing</a> page.</p>'),
+  '<p>See what this costs on our <a href="/pricing/">virtual receptionist pricing</a> page. New to the idea? Read <a href="/guides/what-is-a-virtual-receptionist/">what a virtual receptionist is and how it works</a>.</p>'),
 ],
 "dispatch": [
  ("HVAC dispatcher vs. plumbing dispatcher: what changes",
