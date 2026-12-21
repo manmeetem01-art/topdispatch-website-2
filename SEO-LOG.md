@@ -93,3 +93,7 @@
 - Conversion gaps found: lead form only on /contact; no analytics at all (no GA4/Vercel Analytics) so leads can't be measured.
 - FIXED: quick quote form (name, phone, email, trade) on 40 pages, trade preselected on industry pages, same FormSubmit endpoint (hidden field form=quick quote). Mobile sticky bar: Call (833) 505-4136 + Get a Quote. Live check OK.
 - Needs owner: analytics (GA4 ID or OK to enable Vercel Web Analytics), Google Business Profile, directory listings, real backlinks.
+
+## 2026-12-21: fixes from audit
+- Vercel Web Analytics enabled (project topdispatch-website-2) with owner's go-ahead; script on all pages; custom events "Lead" (form success, with form + page) and "Call click" (tel: taps). Custom events may need a Vercel Pro plan to show; page views work on any plan.
+- LISTINGS.md: NAP, categories, short/long descriptions, 14 priority directories with links, GBP virtual-address warning, backlink ideas. Live listing URLs go into Organization sameAs.
