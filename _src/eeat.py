@@ -19,7 +19,8 @@ BYLINE_PAGES = {"/pricing/", "/answering-service/", "/call-center-services/", "/
 
 
 # New pages with their own publish/review date.
-NEW_PAGE_DATES = {"/answering-service/atlanta/": ("2026-12-22", "December 22, 2026")}
+NEW_PAGE_DATES = {"/answering-service/atlanta/": ("2026-12-22", "December 22, 2026"),
+                  "/answering-service/dallas/": ("2026-12-22", "December 22, 2026")}
 
 
 def review_date(path):

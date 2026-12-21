@@ -46,7 +46,7 @@ CITIES = [
     "<li><strong>We write your script together.</strong> Greeting, prices you allow us to quote, emergency rules and on-call order.</li>"
     "<li><strong>Forward your Atlanta number.</strong> Keep your 404, 770, 678, 470 or 943 number; most clients are live in 48 to 72 hours.</li>"
     "<li><strong>Review the first week.</strong> Read daily call summaries and adjust the script.</li></ol>"
-    "<p>Pricing is a flat monthly fee for the hours you need. See <a href=\"/pricing/\">pricing</a> or compare options in our <a href=\"/guides/answering-service-cost/\">answering service cost guide</a>.</p>"),
+    "<p>Pricing is a flat monthly fee for the hours you need. See <a href=\"/pricing/\">pricing</a> or compare options in our <a href=\"/guides/answering-service-cost/\">answering service cost guide</a>. Serving Texas too? See our <a href=\"/answering-service/dallas/\">Dallas answering service</a>.</p>"),
   ],
   faqs=[
    ("Do you have an answering service in Atlanta?","Yes. Top Dispatch answers calls for Atlanta home service businesses. Your receptionist works remotely, answers your existing Atlanta number in your company name and works on Eastern time."),
@@ -62,4 +62,59 @@ CITIES = [
            ("NWS Atlanta/Peachtree City: Georgia severe storm climatology","https://www.weather.gov/ffc/svrclimo"),
            ("Georgia Tech: Atlanta area climate and winter weather","https://prepare.gatech.edu/weather-info"),
            ("AT&T: Georgia area codes (404, 770, 678, 470, 943)","https://www.att.com/local/area-codes/georgia")]),
+ dict(slug="dallas", city="Dallas", state="TX", state_name="Texas",
+  title="Answering Service Dallas TX for Home Services | Top Dispatch",
+  meta="A live answering service for Dallas and DFW home service businesses: 214, 469, 972 and 945 calls answered in your name, jobs booked, hail and freeze surges handled.",
+  lead="Live answering and dispatch for HVAC, plumbing, electrical, roofing and other home service companies across Dallas and the eastern side of the Metroplex.",
+  answer="Top Dispatch is a live answering service for Dallas home service businesses. A dedicated receptionist answers your Dallas number in your company name on Central time, checks the caller is in your DFW service area, books the job in your software and pages your on-call tech for emergencies such as AC failures in summer heat, hail damage and frozen pipes.",
+  blurb="Need an answering service in Dallas? Top Dispatch gives Dallas HVAC, plumbing, electrical and roofing companies a dedicated receptionist who answers every call live. As a 24/7 answering service for Dallas, we're ready for summer heat, spring hail and the occasional hard freeze, and we work as an answering service for Dallas contractors that need jobs booked and techs dispatched, not just messages taken.",
+  sections=[
+   ("Why Dallas home service companies miss calls",
+    "<p>The Dallas side of the Metroplex is a wide service area. A single company might run jobs from Frisco and McKinney in the north to Waxahachie in the south and out to Rockwall and Forney in the east. Techs spend a lot of the day on the highway, and owners are on jobs themselves, so the phone rings when nobody can safely answer it.</p>"
+    "<p>Dallas homeowners also have plenty of companies to call. When yours goes to voicemail, they ring the next one. A live answering service keeps the caller: someone picks up, confirms you cover their city, quotes your service fee and books the visit before they hang up.</p>"),
+   ("214, 469, 972 and 945: one local market",
+    "<p>Dallas numbers can start with <strong>214</strong>, <strong>469</strong>, <strong>972</strong> or <strong>945</strong>. Since 1999 these codes have overlaid the same map rather than splitting it, and 945 numbers have been issued since January 2021. Calls between them are local, and ten-digit dialing is the norm.</p>"
+    "<p>The Fort Worth side of the Metroplex uses 817 and 682, so many DFW companies answer calls on both. You keep every number you already have and forward it to your receptionist, who answers in your company name whichever number the customer dialed.</p>"),
+   ("Checking the DFW service area on every call",
+    "<p>Dallas callers usually tell you their city, not their ZIP code: Plano, Garland, Mesquite, Irving, Carrollton, Allen. Your receptionist works from your own list of cities, ZIP codes and counties (Dallas, Collin, Denton, Rockwall, Ellis, Kaufman, Tarrant), so out-of-area calls are handled politely and in-area calls are booked straight away.</p>"
+    "<p>If you charge more for far-out suburbs or only take certain jobs on the Fort Worth side, that goes in the script too.</p>"),
+   ("Dallas weather and your phone lines",
+    "<p>North Texas weather drives call volume in waves, and each wave needs a different plan.</p>"
+    "<ul><li><strong>Summer heat.</strong> Long, hot summers bring AC breakdowns and no-cool calls, often from homes with elderly residents, small children or pets. Your receptionist asks about indoor temperature and vulnerable occupants and flags priority calls.</li>"
+    "<li><strong>Hail and spring storms.</strong> Hail is a regular part of North Texas spring storm season. The morning after a hailstorm, roofing companies need inspections booked by neighborhood, and HVAC companies get calls about damaged condensers.</li>"
+    "<li><strong>Hard freezes.</strong> Freezes are rare, but serious. The February 14 to 17, 2021 winter storm put the whole state under winter storm warnings and brought 5 inches of snow to DFW Airport, followed by days below freezing. Plumbers faced burst pipes and HVAC companies faced no-heat calls at the same time.</li></ul>"
+    "<p>Your script is ready before the weather turns: which calls jump the queue, what to tell callers about shutting off water, and when to start a waitlist so every caller gets a clear answer.</p>"),
+   ("Texas licensing questions on the phone",
+    "<p>In Texas, air conditioning and refrigeration contractors and electricians are licensed by the Texas Department of Licensing and Regulation (TDLR), and plumbers by the Texas State Board of Plumbing Examiners (TSBPE). Dallas homeowners sometimes ask for your license number before they book.</p>"
+    "<p>Your receptionist gives the license details you provide and can point callers to the state license lookups. They never guess or make claims about licensing, insurance or permits beyond what you've approved.</p>"),
+   ("Which Dallas trades we answer for",
+    "<ul><li><a href=\"/industries/hvac-answering-service/\">HVAC answering service</a>: no-cool triage, maintenance agreements, freeze-related no-heat calls.</li>"
+    "<li><a href=\"/industries/plumbing-answering-service/\">Plumbing answering service</a>: shutoff guidance, burst pipes, water heaters, slab leaks.</li>"
+    "<li><a href=\"/industries/roofing-answering-service/\">Roofing answering service</a>: hail inspections booked by area, insurance claim details.</li>"
+    "<li><a href=\"/industries/electrician-answering-service/\">Electrician answering service</a>: safety screening, storm damage, panel and EV charger quotes.</li>"
+    "<li><a href=\"/industries/garage-door-answering-service/\">Garage door</a>, <a href=\"/industries/pest-control-answering-service/\">pest control</a>, <a href=\"/industries/contractor-answering-service/\">contractors</a> and <a href=\"/industries/\">more</a>.</li></ul>"),
+   ("Central time, covered day and night",
+    "<p>Dallas runs on Central time. Your Top Dispatch receptionist works your Central-time business hours, and you can add evenings, weekends or overnight cover with our <a href=\"/services/after-hours-answering/\">after-hours answering service</a>. Our receptionists are based in the Philippines, where US working hours are standard customer service shifts, so night cover is a planned shift, not an afterthought.</p>"),
+   ("How it works for a Dallas business",
+    "<ol><li><strong>Tell us your hours, trades and service area</strong>, including the cities and counties you cover.</li>"
+    "<li><strong>Meet your receptionist</strong> and interview them before you commit.</li>"
+    "<li><strong>We write your script together</strong>: greeting, prices you allow us to quote, emergency rules and on-call order.</li>"
+    "<li><strong>Forward your Dallas numbers</strong>, whether 214, 469, 972, 945 or 817. Most clients are live in 48 to 72 hours.</li>"
+    "<li><strong>Review the first week</strong> using daily call summaries.</li></ol>"
+    "<p>Pricing is a flat monthly fee for your hours. See <a href=\"/pricing/\">pricing</a>, or compare options in our <a href=\"/guides/answering-service-cost/\">answering service cost guide</a>. Serving Georgia too? See our <a href=\"/answering-service/atlanta/\">Atlanta answering service</a>.</p>"),
+  ],
+  faqs=[
+   ("Do you have an answering service in Dallas?","Yes. Top Dispatch answers calls for Dallas and DFW home service businesses. Your receptionist works remotely, answers your existing Dallas number in your company name and works on Central time."),
+   ("Can I keep my 214 or 972 number?","Yes. You keep every number you have, whether it starts with 214, 469, 972, 945, 817 or 682, and forward calls to your receptionist. Customers keep dialing the same local number."),
+   ("Do you cover the whole Metroplex?","We follow your service area. Give us your cities, ZIP codes or counties, on the Dallas side, the Fort Worth side or both, and your receptionist books only jobs inside them."),
+   ("Can you handle hailstorm and freeze surges?","Yes. We plan with you in advance: which calls are urgent, who is on call, what to tell callers while they wait and when to start a waitlist, so nobody is left on hold or in voicemail."),
+   ("Is the receptionist based in Dallas?","No. Top Dispatch receptionists are based in the Philippines and work your Central-time hours. They're trained on your trade, prices and Dallas service area before going live."),
+   ("How much does an answering service cost in Dallas?","Top Dispatch charges a flat monthly fee for a dedicated receptionist on the hours you need, with no per-minute charges or setup fee. Market prices are in our answering service cost guide."),
+   ("Can you answer questions about Texas licenses?","Your receptionist can share the license details you provide and point callers to the TDLR or TSBPE license lookups. They don't make claims you haven't approved."),
+   ("What trades do you support in Dallas?","HVAC, plumbing, electrical, roofing, garage door, pest control, cleaning, landscaping, contractors and more, each with its own intake script."),
+  ],
+  sources=[("TDLR: Air Conditioning and Refrigeration contractor licensing","https://www.tdlr.texas.gov/acr/contractor-apply.htm"),
+           ("Texas State Board of Plumbing Examiners","https://tsbpe.texas.gov/"),
+           ("NWS Fort Worth/Dallas: February 14-17, 2021 winter storm","https://www.weather.gov/fwd/Feb-2021-WinterEvent"),
+           ("T-Mobile: 945 area code overlay for 214/469/972","https://www.t-mobile.com/customers/tx-area-code-overlay-sms")]),
 ]
