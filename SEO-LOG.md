@@ -84,3 +84,4 @@
 - Live check OK (200, title, H1, table). Indexing requested: new guide, /guides/answering-service-cost, /guides.
 - NEW: /guides/what-is-an-answering-service (1,500 words). Primary "what is an answering service" (US 300/mo, KD 0, TP 3,000); secondary "how does an answering service work", "types of answering services", "answering service vs voicemail", "how to set up an answering service". Step-by-step how it works, what it can do, types (links to best-for-small-business guide), vs voicemail, cost (BLS), signs you need one, setup steps, home service section. HIPAA business associate source (HHS). 8 FAQs. Linked from best-for-small-business guide, /answering-service, guides hub.
 - Next ideas: "what is a virtual receptionist" (350/mo, KD 0) guide; city pages later (Atlanta 200, Dallas 200, Phoenix 150).
+- Live check OK. Indexing requested: /guides/what-is-an-answering-service.
