@@ -98,6 +98,10 @@ def page(path, title, desc, body, active=None, ld=None, crumbs=None, ogtype="web
     title, desc, body = _apply_kw(path, title, desc, body)
     url = DOMAIN + path
     desc = _trim(desc)
+    if is_money(path) and 'data-lead' not in body:
+        k = body.rfind('<section class="cta bg-navy">')
+        qf = quick_form(path)
+        body = body[:k] + qf + body[k:] if k != -1 else body + qf
     if BLURB.get(path):
         j = body.find("</section>")
         if j != -1:
@@ -170,6 +174,7 @@ def page(path, title, desc, body, active=None, ld=None, crumbs=None, ogtype="web
 {body}
 </main>
 {footer()}
+<div class="m-bar"><a href="tel:{PHONE_E164}">Call {PHONE}</a><a class="m-bar-cta" href="{'#quote' if is_money(path) else '/contact/'}">Get a Quote</a></div>
 <script src="/assets/main.js?v={ASSET_V}" defer></script>
 </body>
 </html>'''
@@ -215,6 +220,29 @@ def hero_sub(badge_icon, badge, h1a, h1b, lead, crumbs, amber=False, extra=""):
 <h1>{h1a} <span class="{g}">{h1b}</span></h1>
 <p class="lead">{lead}</p>{extra}
 </div></section>'''
+def is_money(path):
+    return path not in ("/privacy/","/terms/","/editorial-policy/","/contact/","/404/")
+
+def quick_form(path):
+    trade = ""
+    for i in INDUSTRIES:
+        if path == f'/industries/{i["slug"]}/': trade = i["name"]
+    opts = "".join(f'<option{" selected" if i["name"]==trade else ""}>{i["name"]}</option>' for i in INDUSTRIES) + "<option>Other</option>"
+    return f'''<section class="section quote-sec" id="quote"><div class="wrap split" style="align-items:center">
+ <div class="prose"><span class="eyebrow">Free quote · reply within a few hours</span><h2>Get a Quote for Your Business</h2>
+  <p>Tell us your trade and the hours you need covered. We reply with a flat monthly price and a matched receptionist you can interview before you commit.</p>
+  <ul class="quote-points"><li>No setup fee, no long-term contract</li><li>Live in 48 to 72 hours</li><li>Prefer to talk? Call <a href="tel:{PHONE_E164}">{PHONE}</a></li></ul></div>
+ <form class="form-card" data-lead data-endpoint="https://formsubmit.co/ajax/manmeetsingh0177@gmail.com" novalidate>
+  <input type="hidden" name="_subject" value="New lead: Top Dispatch website (quick quote)"><input type="hidden" name="_template" value="table"><input type="hidden" name="_captcha" value="false"><input type="hidden" name="form" value="quick quote">
+  <div class="field"><label for="q-name">Full Name</label><input id="q-name" name="name" autocomplete="name" placeholder="John Doe" required></div>
+  <div class="form-row"><div class="field"><label for="q-phone">Phone</label><input id="q-phone" type="tel" name="phone" autocomplete="tel" placeholder="(555) 123-4567" required></div>
+  <div class="field"><label for="q-email">Email</label><input id="q-email" type="email" name="email" autocomplete="email" placeholder="john@example.com" required></div></div>
+  <div class="field"><label for="q-trade">Your Trade</label><select id="q-trade" name="trade"><option value="">Select your industry</option>{opts}</select></div>
+  <div class="sr"><label for="q-hp">Leave blank</label><input id="q-hp" name="company_website" tabindex="-1" autocomplete="off"></div>
+  <button class="btn" type="submit">Get My Quote {I("send")}</button>
+  <p class="form-status" role="status" aria-live="polite"></p>
+ </form></div></section>'''
+
 def cta(h, p, label="Leave Details"):
     return f'<section class="cta bg-navy"><div class="wrap"><h2>{h}</h2><p>{p}</p>{btn(label, cls="btn-lg")}</div></section>'
 def stats(items):
