@@ -62,6 +62,10 @@
       var payload = {};
       data.forEach(function (v, k) { if (k !== 'company_website') payload[k] = v; });
       payload.page = window.location.href;
+      // Unique subject per lead so Gmail doesn't stack every lead into one thread.
+      var when = new Date().toLocaleString('en-US', { month: 'short', day: 'numeric', hour: 'numeric', minute: '2-digit' });
+      payload._subject = 'New lead: ' + String(data.get('name') || '').trim() +
+        (data.get('trade') ? ' (' + data.get('trade') + ')' : '') + ' - ' + window.location.pathname + ' - ' + when;
       fetch(endpoint, { method: 'POST', body: JSON.stringify(payload), headers: { 'Content-Type': 'application/json', Accept: 'application/json' } })
         .then(function (r) { return r.json().catch(function () { return {}; }).then(function (j) { return { ok: r.ok, j: j }; }); })
         .then(function (res) {
