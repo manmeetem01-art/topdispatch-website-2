@@ -85,3 +85,11 @@
 - NEW: /guides/what-is-an-answering-service (1,500 words). Primary "what is an answering service" (US 300/mo, KD 0, TP 3,000); secondary "how does an answering service work", "types of answering services", "answering service vs voicemail", "how to set up an answering service". Step-by-step how it works, what it can do, types (links to best-for-small-business guide), vs voicemail, cost (BLS), signs you need one, setup steps, home service section. HIPAA business associate source (HHS). 8 FAQs. Linked from best-for-small-business guide, /answering-service, guides hub.
 - Next ideas: "what is a virtual receptionist" (350/mo, KD 0) guide; city pages later (Atlanta 200, Dallas 200, Phoenix 150).
 - Live check OK. Indexing requested: /guides/what-is-an-answering-service.
+
+## 2026-12-21: audit (leads + rankings)
+- Indexing: 41 indexed, 1 not (/pricing/ slash variant, redirects). Fine.
+- GSC queries: only brand + 3 long-tail queries in top 10 (pest control dispatching services 4.2, floor cleaning dispatch 8); everything else position 25-90.
+- Ahrefs: DR 0. Only referring domains are spam .xyz (nofollow). Authority is the main ranking blocker, not content.
+- Conversion gaps found: lead form only on /contact; no analytics at all (no GA4/Vercel Analytics) so leads can't be measured.
+- FIXED: quick quote form (name, phone, email, trade) on 40 pages, trade preselected on industry pages, same FormSubmit endpoint (hidden field form=quick quote). Mobile sticky bar: Call (833) 505-4136 + Get a Quote. Live check OK.
+- Needs owner: analytics (GA4 ID or OK to enable Vercel Web Analytics), Google Business Profile, directory listings, real backlinks.
