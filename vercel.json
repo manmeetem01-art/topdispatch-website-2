@@ -119,6 +119,10 @@
    "destination": "/answering-service-dallas"
   },
   {
+   "source": "/answering-service/phoenix",
+   "destination": "/answering-service-phoenix"
+  },
+  {
    "source": "/answering-service/atlanta",
    "destination": "/answering-service-atlanta"
   }

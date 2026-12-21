@@ -117,4 +117,59 @@ CITIES = [
            ("Texas State Board of Plumbing Examiners","https://tsbpe.texas.gov/"),
            ("NWS Fort Worth/Dallas: February 14-17, 2021 winter storm","https://www.weather.gov/fwd/Feb-2021-WinterEvent"),
            ("T-Mobile: 945 area code overlay for 214/469/972","https://www.t-mobile.com/customers/tx-area-code-overlay-sms")]),
+ dict(slug="phoenix", city="Phoenix", state="AZ", state_name="Arizona",
+  title="Answering Service Phoenix AZ for Home Services | Top Dispatch",
+  meta="A live answering service for Phoenix and Valley home service businesses: 602, 480 and 623 calls answered in your name, AC emergencies triaged, monsoon surges handled.",
+  lead="Live answering and dispatch for HVAC, plumbing, electrical, roofing and other home service companies across Phoenix and the Valley, East and West.",
+  answer="Top Dispatch is a live answering service for Phoenix home service businesses. A dedicated receptionist answers your Phoenix number in your company name on Arizona time, checks the caller is in your Valley service area, books the job in your software and pages your on-call tech for emergencies such as AC failures during 110-degree heat and monsoon storm damage.",
+  blurb="Searching for an answering service in Phoenix? Top Dispatch gives Phoenix HVAC, plumbing, electrical and roofing companies a dedicated receptionist who answers every call live. As a 24/7 answering service for Phoenix, we plan for extreme summer heat and monsoon storms, and we work as an answering service for Phoenix contractors that need AC emergencies triaged and jobs booked, not messages taken.",
+  sections=[
+   ("Why Phoenix home service companies miss calls",
+    "<p>The Valley is huge and spread out. A single company can cover jobs from Surprise and Peoria in the West Valley to Mesa, Gilbert and Queen Creek in the East Valley, with long drives on the I-10, Loop 101 and Loop 202 in between. Techs are in attics and on roofs in serious heat, and nobody can answer the phone safely from there.</p>"
+    "<p>In summer, a Phoenix homeowner with a broken AC won't wait for a callback. They call company after company until someone answers. A live answering service makes sure that someone is you: the call is picked up, the caller is checked against your service area and the job is booked before they try the next number.</p>"),
+   ("602, 480 and 623: one Valley-wide market",
+    "<p>Phoenix numbers start with <strong>602</strong>, <strong>480</strong> or <strong>623</strong>. These codes were split by area in 1999, with 480 for the East Valley and 623 for the West Valley, but in September 2023 the boundaries were removed and all three became overlays for the whole metro area. Ten-digit dialing is now standard across the Valley.</p>"
+    "<p>For your phones, that means a 602, 480 or 623 number can belong to a customer anywhere in the metro. You keep the numbers you have and forward them to your receptionist, who answers in your company name.</p>"),
+   ("Arizona time, all year",
+    "<p>Most of Arizona doesn't observe daylight saving time. Phoenix stays on Mountain Standard Time all year, so it matches Denver in winter and Los Angeles in summer. The main exception is the Navajo Nation, which does observe daylight saving time.</p>"
+    "<p>This trips up out-of-state vendors and shared answering services. Your Top Dispatch receptionist works to your Arizona business hours year-round, so your coverage doesn't shift by an hour twice a year.</p>"),
+   ("Phoenix heat and your phone lines",
+    "<p>Heat is the single biggest driver of home service calls in Phoenix, and it is getting more extreme. In summer 2023 Phoenix recorded 31 consecutive days at or above 110&deg;F, from June 30 to July 30, breaking the previous record of 18 days set in 1974. The city also had 16 straight nights when the temperature didn't fall below 90&deg;F.</p>"
+    "<ul><li><strong>No-cool calls are emergencies.</strong> Your receptionist asks about indoor temperature, elderly residents, babies, medical needs and pets, and flags those calls for priority dispatch under your rules.</li>"
+    "<li><strong>Peak-season triage.</strong> On the worst days, not every AC call can be same-day. Your script says which calls jump the queue, what to tell waiting customers, and when to start a callback list.</li>"
+    "<li><strong>Maintenance before summer.</strong> In spring, your receptionist runs tune-up bookings and maintenance-agreement renewals so systems are checked before the heat arrives.</li></ul>"),
+   ("Monsoon season",
+    "<p>The National Weather Service tracks the Arizona monsoon from June 15 to September 30. Monsoon storms bring strong winds, dust storms, heavy downpours and power outages, often on the same evening. That means roof damage, fallen trees, flooded yards and electrical problems, plus a surge of HVAC calls when power comes back.</p>"
+    "<p>Because storms usually hit in the late afternoon and evening, after-hours cover matters. Add evening and overnight cover with our <a href=\"/services/after-hours-answering/\">after-hours answering service</a> so storm calls are handled, not left on voicemail until morning.</p>"),
+   ("Arizona licensing questions on the phone",
+    "<p>In Arizona, contractors including plumbing, HVAC, electrical and roofing contractors are licensed by the Arizona Registrar of Contractors (ROC), which issues separate residential, commercial and dual licenses. Phoenix homeowners often check a contractor's ROC license before booking.</p>"
+    "<p>Your receptionist gives the ROC license number and details you provide and can point callers to the ROC's public license search. They never make claims about licensing, bonding or permits beyond what you've approved.</p>"),
+   ("Which Phoenix trades we answer for",
+    "<ul><li><a href=\"/industries/hvac-answering-service/\">HVAC answering service</a>: no-cool triage, maintenance agreements, peak-season waitlists.</li>"
+    "<li><a href=\"/industries/plumbing-answering-service/\">Plumbing answering service</a>: water heaters, leaks, slab leaks and water softener questions.</li>"
+    "<li><a href=\"/industries/roofing-answering-service/\">Roofing answering service</a>: monsoon damage inspections and repairs.</li>"
+    "<li><a href=\"/industries/electrician-answering-service/\">Electrician answering service</a>: storm outages, panels, EV chargers.</li>"
+    "<li><a href=\"/industries/pest-control-answering-service/\">Pest control</a>, <a href=\"/industries/garage-door-answering-service/\">garage door</a>, <a href=\"/industries/landscaping-answering-service/\">landscaping</a> and <a href=\"/industries/\">more</a>.</li></ul>"),
+   ("How it works for a Phoenix business",
+    "<ol><li><strong>Tell us your hours, trades and Valley service area</strong>: cities, ZIP codes, and any areas you don't cover.</li>"
+    "<li><strong>Meet your receptionist</strong> and interview them before you commit.</li>"
+    "<li><strong>We write your script together</strong>, including your heat and monsoon rules.</li>"
+    "<li><strong>Forward your 602, 480 or 623 numbers.</strong> Most clients are live in 48 to 72 hours.</li>"
+    "<li><strong>Review the first week</strong> using daily call summaries.</li></ol>"
+    "<p>Pricing is a flat monthly fee. See <a href=\"/pricing/\">pricing</a> or our <a href=\"/guides/answering-service-cost/\">answering service cost guide</a>. Other cities: <a href=\"/answering-service/dallas/\">Dallas</a> and <a href=\"/answering-service/atlanta/\">Atlanta</a>.</p>"),
+  ],
+  faqs=[
+   ("Do you have an answering service in Phoenix?","Yes. Top Dispatch answers calls for Phoenix and Valley home service businesses. Your receptionist works remotely, answers your existing Phoenix number in your company name and works on Arizona time."),
+   ("Can I keep my 602, 480 or 623 number?","Yes. You keep the numbers you have and forward them to your receptionist. Since 2023 all three codes cover the whole metro, and callers keep dialing the same local number."),
+   ("Do you adjust for Arizona not using daylight saving time?","Yes. Your coverage is set in Arizona time all year, so your hours don't shift when the rest of the country changes clocks."),
+   ("How do you handle AC emergencies in extreme heat?","Your receptionist asks about indoor temperature and vulnerable occupants, follows your priority rules and pages your on-call tech. On peak days, the script covers waitlists and what to tell customers while they wait."),
+   ("Can you cover monsoon storm evenings?","Yes. Add evening and overnight cover so storm calls about roof damage, outages and flooding are answered live and routed by your rules."),
+   ("Is the receptionist based in Phoenix?","No. Top Dispatch receptionists are based in the Philippines and work your Arizona hours. They're trained on your trade, prices and Valley service area before going live."),
+   ("Can you answer questions about ROC licenses?","Your receptionist can share the ROC license details you provide and point callers to the Arizona Registrar of Contractors license search. They don't make claims you haven't approved."),
+   ("How much does an answering service cost in Phoenix?","Top Dispatch charges a flat monthly fee for a dedicated receptionist on the hours you need, with no per-minute charges or setup fee. Market prices are in our answering service cost guide."),
+  ],
+  sources=[("Arizona Registrar of Contractors: license classifications","https://roc.az.gov/license-classifications-page"),
+           ("NWS Phoenix: 2023 monsoon season review","https://www.weather.gov/psr/2023MonsoonSeasonReview"),
+           ("NPR: Phoenix ends 31-day streak of highs at or above 110 degrees","https://www.npr.org/2023/08/01/1191238086/phoenix-ends-31-day-streak-of-highs-at-or-above-110-degrees-by-reaching-108"),
+           ("Arizona Corporation Commission: 480, 602 and 623 area codes","https://azcc.gov/utilities/telephone/all-about-area-codes")]),
 ]
