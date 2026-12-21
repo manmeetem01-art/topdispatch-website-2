@@ -113,6 +113,10 @@
   {
    "source": "/guides/what-is-an-answering-service",
    "destination": "/guides-what-is-an-answering-service"
+  },
+  {
+   "source": "/answering-service/atlanta",
+   "destination": "/answering-service-atlanta"
   }
  ],
  "redirects": [

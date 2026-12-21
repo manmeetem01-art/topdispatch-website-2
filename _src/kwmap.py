@@ -52,6 +52,8 @@ KW = {
    secondary=["how does an answering service work", "types of answering services", "answering service vs voicemail", "how to set up an answering service"]),
  "/guides/what-is-a-virtual-receptionist/": dict(primary="what is a virtual receptionist",
    secondary=["what does a virtual receptionist do", "virtual receptionist vs answering service", "shared vs dedicated virtual receptionist", "how much does a virtual receptionist cost"]),
+ "/answering-service/atlanta/": dict(primary="answering service in atlanta",
+   secondary=["24/7 answering service for atlanta", "answering service for atlanta contractors"]),
  "/guides/ai-receptionist-vs-human-receptionist/": dict(primary="ai receptionist vs human receptionist",
    secondary=["should i hire a receptionist or use ai", "ai receptionist"]),
  "/guides/how-to-hire-a-virtual-receptionist/": dict(primary="how to hire a virtual receptionist",
@@ -200,3 +202,8 @@ BLURB = {
  "/industries/air-duct-cleaning-answering-service/": "An air duct cleaning answering service has to explain the service, quote it and book it on one call. Ours also handles dryer vent cleaning scheduling and commercial duct jobs under your rules.",
  "/industries/medical-spa-answering-service/": "A medical spa answering service books consultations and treatments while clinical questions stay with your licensed providers. Clients use us as a med spa receptionist during busy hours and as a med spa virtual receptionist for evenings and weekends.",
 }
+
+
+from cities import CITIES as _C
+for _c in _C:
+    BLURB[f'/answering-service/{_c["slug"]}/'] = _c["blurb"]

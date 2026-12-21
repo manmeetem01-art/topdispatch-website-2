@@ -13,12 +13,18 @@ REVIEWED_NOW_PREFIXES = ("/services/", "/industries/")
 REVIEWED_NOW = {"/", "/pricing/", "/answering-service/", "/call-center-services/",
                 "/guides/answering-service-cost/", "/how-it-works/", "/why-the-philippines/", "/about/"}
 
-BYLINE_PREFIXES = ("/services/", "/industries/")
+BYLINE_PREFIXES = ("/services/", "/industries/", "/answering-service/")
 BYLINE_PAGES = {"/pricing/", "/answering-service/", "/call-center-services/", "/how-it-works/",
                 "/why-the-philippines/"}
 
 
+# New pages with their own publish/review date.
+NEW_PAGE_DATES = {"/answering-service/atlanta/": ("2026-12-22", "December 22, 2026")}
+
+
 def review_date(path):
+    if path in NEW_PAGE_DATES:
+        return NEW_PAGE_DATES[path]
     if path in REVIEWED_NOW or path.startswith(REVIEWED_NOW_PREFIXES):
         return REVIEW_DATE
     return PREV_DATE

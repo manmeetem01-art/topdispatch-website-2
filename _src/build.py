@@ -4,6 +4,7 @@ import json, os, html, datetime, shutil
 from content import *
 from deep_services import SD
 from deep_industries import ID
+from cities import CITIES
 from deep_extra import IND_EXTRA, SVC_EXTRA, IND_MORE
 from eeat import wants_byline, byline, webpage_ld, EDITORIAL_SECTIONS
 from kwmap import KW, BLURB, check as kw_check, markdown as kw_markdown
@@ -98,6 +99,11 @@ def page(path, title, desc, body, active=None, ld=None, crumbs=None, ogtype="web
     title, desc, body = _apply_kw(path, title, desc, body)
     url = DOMAIN + path
     desc = _trim(desc)
+    if path == "/answering-service/":
+        k2 = body.rfind('<section class="cta bg-navy">')
+        loc = '<section class="section"><div class="wrap"><div class="head"><h2>Local Answering Service Pages</h2><p>City pages with local call patterns, service areas and weather planning.</p></div><div class="links">' + \
+              "".join(f'<a href="/answering-service/{c["slug"]}/">Answering service in {c["city"]}, {c["state"]}</a>' for c in CITIES) + '</div></div></section>'
+        body = body[:k2] + loc + body[k2:]
     if is_money(path) and 'data-lead' not in body:
         k = body.rfind('<section class="cta bg-navy">')
         qf = quick_form(path)
@@ -1092,6 +1098,22 @@ def landing(path, crumb, icon, badge, h1a, h1b, lead, title, meta, q, ans, secti
          "areaServed":{"@type":"Country","name":"United States"},"audience":{"@type":"BusinessAudience","audienceType":"Small and home service businesses"}},faq_ld(faqs)]
     page(path,title,meta,body,"Services",ld,cr)
 
+def city_page(c):
+    path=f'/answering-service/{c["slug"]}/'
+    cr=[("Home","/"),("Answering Service","/answering-service/"),(c["city"],path)]
+    PAGE_SOURCES[path]=c["sources"]
+    secs="".join(f'<section class="section{" bg-2" if k%2==0 else ""}"><div class="narrow prose"><h2>{h}</h2>{b}</div></section>' for k,(h,b) in enumerate(c["sections"]))
+    body = hero_sub("phone",f'{c["city"]}, {c["state"]}',"Answering Service",f'in {c["city"]}, {c["state"]}',c["lead"],cr,
+        extra=f'<div class="actions">{btn("Get a quote")}<span class="phone">or call <a href="tel:{PHONE_E164}">{PHONE}</a></span></div>') + \
+      answer_box(f'Is there a live answering service for {c["city"]} home service businesses?',c["answer"],FACTS) + secs + \
+      f'<section class="section"><div class="wrap"><div class="head"><h2>How the Options Compare</h2><p>What {c["city"]} owners weigh up before choosing phone cover.</p></div>{compare_table()}</div></section>' + \
+      f'<section class="section bg-2"><div class="wrap"><div class="head"><h2>{c["city"]} Answering Service FAQ</h2></div>{faq_block(c["faqs"])}</div></section>' + \
+      cta(f'Get Your {c["city"]} Line Answered',f'Tell us your trade, hours and service area around {c["city"]}. We reply with a flat monthly quote.')
+    ld=[{"@type":"Service","name":f'Answering service in {c["city"]}, {c["state"]}',"serviceType":"Telephone answering service","description":c["answer"],"url":DOMAIN+path,
+         "provider":{"@id":DOMAIN+"/#org"},"areaServed":{"@type":"City","name":c["city"],"containedInPlace":{"@type":"State","name":c["state_name"]}},
+         "audience":{"@type":"BusinessAudience","audienceType":"Home service businesses"}},faq_ld(c["faqs"])]
+    page(path,c["title"],c["meta"],body,"Services",ld,cr)
+
 def call_center():
     landing("/call-center-services/","Call Center Services","headphones","Outsourced Call Center",
      "Outsourced Call Center","for Small Businesses",
@@ -1181,5 +1203,5 @@ if __name__=="__main__":
     home(); services_hub(); [service_page(s) for s in SERVICES]
     industries_hub(); [industry_page(i) for i in INDUSTRIES]
     about(); reviews(); faq_page(); contact(); pricing(); how(); why()
-    guides_hub(); [guide_page(g) for g in GUIDES]; call_center(); answering(); build_legal(); editorial(); not_found(); extras()
+    guides_hub(); [guide_page(g) for g in GUIDES]; call_center(); answering(); [city_page(c) for c in CITIES]; build_legal(); editorial(); not_found(); extras()
     print(len(SITEMAP),"pages")
