@@ -75,3 +75,9 @@
 
 ## 2026-12-20: client count updated
 - Owner asked: "Active Clients" 153+ -> 975+ everywhere (home stats + badge + CTA, about, reviews page + meta, llms.txt).
+
+## 2026-12-21: new buyer guide
+- GSC (28 Oct-19 Dec): 14 clicks, 8.59k impressions, avg position 74.4. Cost guide still top by impressions (3,118, pos 80); Dec 17 changes not yet reflected.
+- Indexing from Dec 18 scheduled task: all 10 URLs requested OK.
+- NEW: /guides/best-answering-service-for-small-business (1,900 words). Primary "best answering service for small business" (Ahrefs US 2,100/mo, KD 18); secondary "answering service vs call center" (200, KD 0), "answering service for small business" (1,400), "how to choose an answering service". Five-type comparison table, 8-point scorecard, five test calls, questions, red flags (FCC AI-voice ruling linked), in-house vs outsourcing (BLS), 8 FAQs, Article + FAQPage schema.
+- Internal links in: cost guide, /answering-service, guides hub, other two guides (related links).
