@@ -105,3 +105,4 @@
 ## 2026-12-22: new guide
 - NEW: /guides/what-is-a-virtual-receptionist (1,680 words). Primary "what is a virtual receptionist" (US 350/mo, KD 0); secondary "what does a virtual receptionist do" (100/mo), "virtual receptionist vs answering service", "shared vs dedicated virtual receptionist", "how much does a virtual receptionist cost". Sections: definition, daily duties, how it works with phone/software, comparison table (answering service / AI / virtual / in-house), shared vs dedicated, cost (BLS), who benefits, questions to ask, home service section. 8 FAQs.
 - Internal links in: /services/virtual-receptionist, what-is-an-answering-service guide, guides hub, related links on other guides.
+- Live check OK. Google indexing: quota exceeded (Pacific day not reset) -> one-shot scheduled task 2026-12-22 14:07 IST. Bing URL Submission: all 42 public pages submitted (quota 100/day).
