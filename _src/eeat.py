@@ -5,7 +5,7 @@ Never invent people, credentials, reviews or results here. Bylines credit the te
 operations review, which is how the content is actually produced and checked.
 """
 
-REVIEW_DATE = ("2026-12-17", "December 17, 2026")   # pages rewritten or re-checked in the Dec 2026 round
+REVIEW_DATE = ("2026-12-23", "December 23, 2026")   # pages rewritten or re-checked in the Dec 2026 round
 PREV_DATE = ("2026-10-29", "October 29, 2026")
 
 # Pages whose content was written or re-checked against current sources in the latest round.
