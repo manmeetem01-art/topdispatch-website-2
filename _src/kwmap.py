@@ -59,7 +59,7 @@ KW = {
  "/answering-service/atlanta/": dict(primary="answering service in atlanta",
    secondary=["24/7 answering service for atlanta", "answering service for atlanta contractors"]),
  "/guides/ai-receptionist-vs-human-receptionist/": dict(primary="ai receptionist vs human receptionist",
-   secondary=["should i hire a receptionist or use ai", "ai receptionist"]),
+   secondary=["should i hire a receptionist or use ai", "ai vs human receptionist", "ai receptionist cost"]),
  "/guides/how-to-hire-a-virtual-receptionist/": dict(primary="how to hire a virtual receptionist",
    secondary=["hire a virtual receptionist", "virtual receptionist checklist"]),
  # services

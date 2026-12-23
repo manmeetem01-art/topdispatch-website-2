@@ -156,3 +156,12 @@
 - Roofing (~2,020 words, 13 FAQs): new "Residential vs. commercial roofing calls" section; 4 FAQs (answering service for roofing companies, roofing call center after hail, after-hours for roofers, roofers who also do siding/remodels). Secondary keywords + "answering service for roofing contractors", "roofing after hours answering service". Links in: contractor page table, LINK_MAP phrase "roofing answering service".
 - Virtual receptionist (~2,300 words, 12 FAQs): "How to outsource your receptionist without losing control" (5 steps), "Remote receptionist service vs. hiring locally" (BLS); 3 FAQs (should I outsource, how to outsource, live remote receptionist). Secondary + "live remote receptionist", "outsourced receptionist".
 - Live check OK. Google indexing: quota exceeded after 9 requests today; roofing + /services/virtual-receptionist still to request (scheduled task was blocked by auto mode, needs owner OK or next session).
+
+## 2026-12-23: AI vs human receptionist guide (thin guide from audit)
+- GSC: page 319 impr, pos 74.8; queries "ai receptionist vs human receptionist" 139 impr (pos 79.6), "ai vs human receptionist" 85 (74.2).
+- /guides/ai-receptionist-vs-human-receptionist: 867 -> ~2,090 words, 0 -> 8 FAQs (FAQPage schema), updated 23 Dec. New title "AI Receptionist vs Human Receptionist: Cost, Calls & Fit", new meta.
+- New sections: what an AI receptionist is; cost comparison 2026 (OnceHub Dec 2026: AI $25-$300/mo, $0.07-$0.29/min, $0.70-$3.00/call; live $99-$395 for 50-100 min; VR from $130-$350; BLS $18.27/hr) with option table; hidden costs of AI; three hybrid setups (table); 30-day test plan.
+- Keywords: primary ai receptionist vs human receptionist; secondary should i hire a receptionist or use ai, ai vs human receptionist, ai receptionist cost.
+- Sources: OnceHub, BLS, FCC 24-17 declaratory ruling (AI voices under TCPA), FCC robocalls guide.
+- Internal links in: /services/virtual-receptionist (new in-text link); already linked from home, pricing and 5 guides.
+- Next: how-to-hire guide (~930 words, 0 FAQs) is the last thin guide; then garage door (1,345) and security alarm (1,242, pos 29 for "security answering service").

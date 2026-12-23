@@ -25,7 +25,7 @@ Sources: Google Search Console (28 Oct - 15 Dec 2026), Ahrefs US volumes (Dec 20
 | `/answering-service/phoenix/` | answering service in phoenix | 24/7 answering service for phoenix, answering service for phoenix contractors |
 | `/answering-service/dallas/` | answering service in dallas | 24/7 answering service for dallas, answering service for dallas contractors |
 | `/answering-service/atlanta/` | answering service in atlanta | 24/7 answering service for atlanta, answering service for atlanta contractors |
-| `/guides/ai-receptionist-vs-human-receptionist/` | ai receptionist vs human receptionist | should i hire a receptionist or use ai, ai receptionist |
+| `/guides/ai-receptionist-vs-human-receptionist/` | ai receptionist vs human receptionist | should i hire a receptionist or use ai, ai vs human receptionist, ai receptionist cost |
 | `/guides/how-to-hire-a-virtual-receptionist/` | how to hire a virtual receptionist | hire a virtual receptionist, virtual receptionist checklist |
 | `/services/virtual-receptionist/` | virtual receptionist for small business | virtual receptionist, outsource receptionist, remote receptionist service, live remote receptionist, outsourced receptionist |
 | `/services/dispatch/` | outsourced dispatch services | hvac dispatcher, plumbing dispatcher, technician dispatch service, remote dispatcher, dispatch answering service, after hours dispatch service, hvac dispatch service, plumbing dispatch service |
