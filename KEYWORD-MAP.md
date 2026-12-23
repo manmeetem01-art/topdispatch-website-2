@@ -17,7 +17,7 @@ Sources: Google Search Console (28 Oct - 15 Dec 2026), Ahrefs US volumes (Dec 20
 | `/why-the-philippines/` | virtual receptionists from the Philippines | filipino virtual receptionist, hire a virtual assistant in the philippines |
 | `/guides/` | guides |  |
 | `/call-center-services/` | outsourced call center | call center services for small business, outsourced call center services, home service call center |
-| `/answering-service/` | 24/7 answering service | emergency answering service, 24 hour answering service, live answering service |
+| `/answering-service/` | 24/7 answering service | emergency answering service, 24 hour answering service, live answering service, 24 hour phone answering service, temporary answering service |
 | `/guides/answering-service-cost/` | answering service cost | answering service pricing, how much does an answering service cost, answering service cost per month |
 | `/guides/best-answering-service-for-small-business/` | best answering service for small business | answering service vs call center, how to choose an answering service, answering service for small business |
 | `/guides/what-is-an-answering-service/` | what is an answering service | how does an answering service work, types of answering services, answering service vs voicemail, how to set up an answering service |

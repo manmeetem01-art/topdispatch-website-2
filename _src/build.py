@@ -1154,6 +1154,20 @@ def call_center():
       ("Is there a contract?","No long-term contract. Service is month to month with 30 days' notice.")],
      "Get Your Own Call Center Agent","Tell us what you need covered. Interview your match, and go live in 48 to 72 hours.")
 
+EMERG_TRADES = ["hvac-answering-service","plumbing-answering-service","electrician-answering-service","locksmith-answering-service",
+ "roofing-answering-service","garage-door-answering-service","contractor-answering-service","security-alarm-answering-service","chimney-answering-service"]
+def emergency_by_trade():
+    rows = ""
+    for slug in EMERG_TRADES:
+        ind = next(x for x in INDUSTRIES if x["slug"]==slug)
+        nm = "Construction" if slug=="contractor-answering-service" else (ind["name"] if ind["name"].isupper() else ind["name"][0]+ind["name"][1:].lower())
+        t, a = ID[slug]["emerg"][0]
+        rows += f'<tr><th scope="row" style="white-space:normal"><a href="/industries/{slug}/">{E(nm)} answering service</a></th><td>{E(t)}</td><td>{E(a)}</td></tr>'
+    return ("<p>What counts as an emergency depends on the trade. These are typical first rules, taken from the trade pages; you set your own during onboarding.</p>"
+            '<div class="table-wrap"><table style="min-width:620px"><thead><tr><th scope="col">Trade</th><th scope="col">Caller reports</th><th scope="col">Your receptionist</th></tr></thead><tbody>'
+            + rows + "</tbody></table></div>"
+            "<p>Calls that can wait, such as quotes, tune-ups and routine bookings, go into the next open slot without waking anyone.</p>")
+
 def answering():
     landing("/answering-service/","Answering Service","phone","Live Answering, 24/7",
      "24/7 Answering Service","for Small Businesses",
@@ -1177,6 +1191,22 @@ def answering():
        "<p>An emergency answering service picks up urgent calls at night, on weekends and on holidays, sorts real emergencies from calls that can wait, and reaches your on-call person fast. For trades, that means a burst pipe, a no-heat call or a lockout gets a live voice and a technician on the way instead of a voicemail beep.</p>"
        "<p>Your receptionist works from emergency rules you set: what counts as urgent, the after-hours fee to quote, who is on call and who to try next if they don't answer. Routine requests are booked for the morning, so you are only woken for work that pays.</p>"
        "<p>See how this works trade by trade on the <a href=\"/industries/plumbing-answering-service/\">plumbing</a>, <a href=\"/industries/hvac-answering-service/\">HVAC</a> and <a href=\"/industries/locksmith-answering-service/\">locksmith</a> pages.</p>"),
+      ("Emergency calls by trade", emergency_by_trade()),
+      ("A night on a 24 hour answering service",
+       "<p>Here is how a typical night runs for a home service company with full overnight cover. The times and rules are examples; yours are agreed during onboarding.</p>"
+       "<ol><li><strong>6:00 p.m. handover.</strong> The office closes and calls roll to your receptionist. They already have tonight's on-call technician, the backup and the after-hours fee.</li>"
+       "<li><strong>8:40 p.m. routine call.</strong> A homeowner wants a quote for a new water heater. It is not urgent, so the receptionist books an estimate for tomorrow and texts the confirmation.</li>"
+       "<li><strong>1:15 a.m. emergency.</strong> A caller reports water pouring through a ceiling. The receptionist walks them to the shutoff, quotes the after-hours fee and pages the on-call tech.</li>"
+       "<li><strong>1:25 a.m. no answer.</strong> The tech hasn't confirmed within the time you set, so the receptionist calls the backup, then the owner, and keeps the customer updated.</li>"
+       "<li><strong>7:00 a.m. morning summary.</strong> You get every call in one list: who called, what they needed, what was booked and what still needs you.</li></ol>"
+       "<p>That is the difference between a live answering service and a voicemail box: every caller gets a next step, and you are only woken for work that pays.</p>"),
+      ("Temporary, seasonal and overflow answering",
+       "<p>Not every business needs a 24/7 answering service all year. Common short-term setups:</p>"
+       "<ul><li><strong>Peak season:</strong> extra cover for the first heat wave, the first freeze or storm season, when call volume jumps.</li>"
+       "<li><strong>Staff gaps:</strong> while your office manager is on leave or you are hiring.</li>"
+       "<li><strong>Overflow only:</strong> your team answers first and busy or unanswered calls roll over.</li>"
+       "<li><strong>Nights and weekends only:</strong> your office covers the day and your receptionist covers the rest.</li></ul>"
+       "<p>Service is month to month with 30 days' notice, so you can scale up for a season and back down after it. A dedicated receptionist takes 48 to 72 hours to set up and learn your rules, so it suits cover of a month or more. For a single weekend, a shared message-taking service is usually the simpler choice.</p>"),
       ("How much a 24/7 answering service costs",
        "<p>Shared services usually charge per minute or per call, with surcharges for nights, weekends and holidays. A dedicated receptionist is a flat monthly fee for the hours you choose. Our <a href=\"/guides/answering-service-cost/\">answering service cost guide</a> has typical market prices and worked examples by call volume.</p>"),
       ("What to look for in an answering service",
@@ -1192,7 +1222,12 @@ def answering():
       ("Do you charge per minute?","No. Top Dispatch charges a flat monthly fee based on the hours covered."),
       ("Can I use the service only for overflow?","Yes. Calls your office can't answer roll over to your receptionist."),
       ("How do I get messages?","Through a call summary by email or text, and notes in your CRM."),
-      ("How quickly can it start?","Most clients are live within 48 to 72 hours.")],
+      ("How quickly can it start?","Most clients are live within 48 to 72 hours."),
+      ("Is a 24 hour answering service the same as 24/7?","Usually, yes. Both mean a live person can answer at any hour. Check whether weekends and holidays are included; with Top Dispatch they are part of the hours you choose and covered by the same flat monthly fee."),
+      ("What is a live answering service?","A live answering service means a real person answers your calls instead of voicemail or an automated menu. With Top Dispatch that person is a dedicated receptionist who knows your business, books jobs and follows your emergency rules."),
+      ("Do you offer a temporary answering service?","Yes. Service is month to month with 30 days' notice, so you can add cover for peak season, staff leave or a busy project and stop afterwards. Setup takes 48 to 72 hours."),
+      ("What happens if my on-call tech doesn't answer?","Your receptionist follows your escalation chain, for example a second tech and then the owner, and keeps the customer updated."),
+      ("Can you answer emergency calls for any trade?","We staff HVAC, plumbing, electrical, locksmith, roofing, garage door, construction, security, chimney and other home service trades. Each receptionist is trained on the emergency calls of the trade they support.")],
      "Never Send a Caller to Voicemail Again","A dedicated person answers every call in your name. Month to month, live in 48 to 72 hours.")
 
 
