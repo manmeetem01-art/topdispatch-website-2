@@ -31,7 +31,7 @@ SERVICE_SOURCES = {
 }
 INDUSTRY_SOURCES = {
  "hvac-answering-service": [("Air Conditioning Contractors of America (ACCA)","https://www.acca.org/"),("U.S. Department of Energy: Energy Saver","https://www.energy.gov/energysaver/energy-saver"),CPSC_CO],
- "plumbing-answering-service": [("Plumbing-Heating-Cooling Contractors Association (PHCC)","https://www.phccweb.org/"),("EPA WaterSense","https://www.epa.gov/watersense")],
+ "plumbing-answering-service": [("Plumbing-Heating-Cooling Contractors Association (PHCC)","https://www.phccweb.org/"),("EPA WaterSense","https://www.epa.gov/watersense"),("U.S. Department of Energy: Selecting a new water heater","https://www.energy.gov/energysaver/selecting-new-water-heater")],
  "electrician-answering-service": [("Electrical Safety Foundation (ESFI)","https://www.esfi.org/"),NFPA],
  "locksmith-answering-service": [("Associated Locksmiths of America (ALOA)","https://www.aloa.org/")],
  "roofing-answering-service": [("National Roofing Contractors Association (NRCA)","https://www.nrca.net/"),("National Weather Service","https://www.weather.gov/")],

@@ -461,6 +461,28 @@ IND_MORE = {
   '<tr><td>Water heater leaking onto the floor</td><td>Water heater replacement quote</td></tr>'
   "</tbody></table></div>"
   "<p class=\"mt-s\">For every call that goes out, the caller is first walked to the shutoff valve, hears your after-hours fee and gets a time window. Calls that wait are booked into the first open slot, so nobody has to call back.</p>"),
+ ("What an answering service for plumbers needs to do, by company size",
+  "<p>An answering service for plumbers is not one product. A one-truck owner-operator and a ten-truck shop lose calls for different reasons, so they need different things from the person on the phone.</p>"
+  '<div class="table-wrap"><table style="min-width:560px"><thead><tr><th scope="col">Plumbing company</th><th scope="col">Where calls get lost</th><th scope="col">What the receptionist does</th></tr></thead><tbody>'
+  '<tr><th scope="row">Owner-operator, 1 truck</th><td>Under a sink or in a crawlspace when the phone rings</td><td>Answers live, books into open slots, texts you only for emergencies and big jobs</td></tr>'
+  '<tr><th scope="row">Small shop, 2 to 5 trucks</th><td>Office line busy, nobody covering lunch, evenings and Saturdays</td><td>Front desk plus overflow and after hours, confirmations and estimate follow-up</td></tr>'
+  '<tr><th scope="row">Growing shop, 6+ trucks</th><td>Board changes all day, customers chasing arrival times</td><td>Booking plus dispatch updates, rescheduling and on-call paging at night</td></tr>'
+  '</tbody></table></div>'
+  "<p class=\"mt-s\">Whichever you are, the receptionist should work inside your field-service software and quote only the prices you give them. If you are comparing providers, start with our <a href=\"/guides/answering-service-cost/\">answering service cost guide</a>.</p>"),
+ ("Price questions: diagnostic fees, trip charges and flat rates",
+  "<p>\"How much to unclog a drain?\" is the most common question a plumbing company gets, and the answer decides whether the caller books. Your receptionist never invents a number. They quote exactly what is on your price sheet, which usually means one of three models:</p>"
+  "<ul><li><strong>Service call or trip charge:</strong> a fixed fee to come out and diagnose, often credited against the repair.</li>"
+  "<li><strong>Flat-rate pricing:</strong> set prices for common jobs such as a toilet rebuild or a main-line clear, quoted once the tech confirms the job on site.</li>"
+  "<li><strong>Estimate visits:</strong> free or paid visits for bigger work like repipes, sewer lines and water heater replacements.</li></ul>"
+  "<p>Callers also hear your after-hours and weekend rates before a plumber is sent, so there is no argument at the door.</p>"),
+ ("Water heater, sewer and repipe leads",
+  "<p>The biggest tickets in residential plumbing start as phone calls that sound routine. Your receptionist collects what your plumber or estimator needs to arrive prepared:</p>"
+  "<ul><li><strong>Water heaters:</strong> tank or tankless, gas or electric, rough age and size if the caller can read the label, where it is installed, and whether it is leaking now. The <a href=\"https://www.energy.gov/energysaver/selecting-new-water-heater\" rel=\"noopener\" target=\"_blank\">Department of Energy's water heater guide</a> is a good reference for the replacement conversation.</li>"
+  "<li><strong>Sewer and main lines:</strong> how many fixtures are backing up, whether there are big trees in the yard, the age of the home, and whether the customer wants a camera inspection.</li>"
+  "<li><strong>Repipes and remodels:</strong> pipe material if known, number of bathrooms, whether the home is occupied, and the customer's timeline.</li></ul>"
+  "<p>Every one of these is logged as a lead with its source, so you can see which marketing brings the high-value jobs.</p>"),
+ ("Commercial and property management plumbing calls",
+  "<p>Restaurants, offices and rental properties call differently from homeowners. Your receptionist checks who is authorised to order work for each property, records the work-order or PO number and any not-to-exceed amount, and books around business hours or tenant access. A restaurant with a backed-up floor drain before dinner service gets the priority your rules give it, and the property manager gets an update when the job is booked and when it is done.</p>"),
  ("Plumbing answering service or plumbing dispatcher?",
   "<p>A plumbing answering service answers calls and books jobs. A plumbing dispatcher also runs the board: who goes to which job, which truck has the drain machine or the camera, and when the customer hears the plumber is on the way. Many plumbing companies start with answering and add <a href=\"/services/dispatch/\">outsourced dispatch</a> once they have three or more plumbers on the road. With Top Dispatch both can be the same dedicated person.</p>"),
 ],
