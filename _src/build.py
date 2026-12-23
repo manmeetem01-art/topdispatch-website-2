@@ -1166,7 +1166,7 @@ def emergency_by_trade():
     return ("<p>What counts as an emergency depends on the trade. These are typical first rules, taken from the trade pages; you set your own during onboarding.</p>"
             '<div class="table-wrap"><table style="min-width:620px"><thead><tr><th scope="col">Trade</th><th scope="col">Caller reports</th><th scope="col">Your receptionist</th></tr></thead><tbody>'
             + rows + "</tbody></table></div>"
-            "<p>Calls that can wait, such as quotes, tune-ups and routine bookings, go into the next open slot without waking anyone.</p>")
+            "<p class=\"mt-s\">Calls that can wait, such as quotes, tune-ups and routine bookings, go into the next open slot without waking anyone.</p>")
 
 def answering():
     landing("/answering-service/","Answering Service","phone","Live Answering, 24/7",
