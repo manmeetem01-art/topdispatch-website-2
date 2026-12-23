@@ -135,3 +135,12 @@
 - Keywords: primary 24/7 answering service; secondary emergency answering service, 24 hour answering service, live answering service, 24 hour phone answering service, temporary answering service.
 - Live check OK (200, sections render). Google indexing requested.
 - Next: row 3 (HVAC + plumbing exact-anchor links, after-hours HVAC section) and row 4 (/services/dispatch).
+
+## 2026-12-23: page plan rows 3 + 4 (HVAC, plumbing, dispatch)
+- HVAC page (~1,950 words): new "After-hours HVAC answering service" (target hvac after hours answering service, 350/mo) and "HVAC answering service or HVAC dispatcher?" sections.
+- Plumbing page (~1,760 words): new "After-hours plumbing calls: what goes out tonight and what waits" (table) and "Plumbing answering service or plumbing dispatcher?".
+- Exact-anchor links "HVAC answering service" / "plumbing answering service" added: homepage intro, what-is-an-answering-service guide, best-for-small-business guide, /answering-service emergency table (row 2). City pages and /services/dispatch already had them.
+- links.py LINK_MAP: exact phrases first (HVAC/plumbing/construction/contractor answering service, dispatch answering service, outsourced dispatch) so autolinks use keyword anchors.
+- /services/dispatch (~1,930 words, 11 FAQs): new "Dispatch answering service: phones and board in one seat", "After-hours dispatch service"; H2 renamed "HVAC and plumbing dispatch services: what changes"; 3 FAQs (dispatch answering service, after-hours dispatch, HVAC/plumbing dispatch). Secondary keywords added: dispatch answering service, after hours dispatch service, hvac dispatch service, plumbing dispatch service.
+- Live check OK. Google indexing requested: HVAC, plumbing, /services/dispatch.
+- Next: row 5 (rebuild /guides/answering-service-cost).
