@@ -64,7 +64,7 @@ KW = {
    secondary=["hire a virtual receptionist", "virtual receptionist checklist"]),
  # services
  "/services/virtual-receptionist/": dict(primary="virtual receptionist for small business",
-   secondary=["virtual receptionist", "outsource receptionist", "remote receptionist service"],
+   secondary=["virtual receptionist", "outsource receptionist", "remote receptionist service", "live remote receptionist", "outsourced receptionist"],
    title="Virtual Receptionist for Small Business | Top Dispatch",
    meta="A dedicated virtual receptionist for small home service businesses: answers in your name, quotes your prices, books jobs in your software. Month to month.",
    h1=("Virtual Receptionist", "for Small Business")),
@@ -114,7 +114,7 @@ KW = {
  "/industries/locksmith-answering-service/": dict(primary="locksmith answering service",
    secondary=["answering service for locksmiths", "24/7 locksmith dispatch"]),
  "/industries/roofing-answering-service/": dict(primary="roofing answering service",
-   secondary=["answering service for roofing companies", "roofing call center", "roofer answering service"]),
+   secondary=["answering service for roofing companies", "roofing call center", "roofer answering service", "answering service for roofing contractors", "roofing after hours answering service"]),
  "/industries/garage-door-answering-service/": dict(primary="garage door answering service",
    secondary=["garage door dispatch", "answering service for garage door companies"]),
  "/industries/pest-control-answering-service/": dict(primary="pest control answering service",

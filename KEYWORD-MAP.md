@@ -27,7 +27,7 @@ Sources: Google Search Console (28 Oct - 15 Dec 2026), Ahrefs US volumes (Dec 20
 | `/answering-service/atlanta/` | answering service in atlanta | 24/7 answering service for atlanta, answering service for atlanta contractors |
 | `/guides/ai-receptionist-vs-human-receptionist/` | ai receptionist vs human receptionist | should i hire a receptionist or use ai, ai receptionist |
 | `/guides/how-to-hire-a-virtual-receptionist/` | how to hire a virtual receptionist | hire a virtual receptionist, virtual receptionist checklist |
-| `/services/virtual-receptionist/` | virtual receptionist for small business | virtual receptionist, outsource receptionist, remote receptionist service |
+| `/services/virtual-receptionist/` | virtual receptionist for small business | virtual receptionist, outsource receptionist, remote receptionist service, live remote receptionist, outsourced receptionist |
 | `/services/dispatch/` | outsourced dispatch services | hvac dispatcher, plumbing dispatcher, technician dispatch service, remote dispatcher, dispatch answering service, after hours dispatch service, hvac dispatch service, plumbing dispatch service |
 | `/services/after-hours-answering/` | after hours answering service | after hours dispatch service, after hours call answering, night answering service |
 | `/services/appointment-setting/` | appointment setting services | outbound appointment setting, appointment booking service, estimate follow up |
@@ -39,7 +39,7 @@ Sources: Google Search Console (28 Oct - 15 Dec 2026), Ahrefs US volumes (Dec 20
 | `/industries/plumbing-answering-service/` | plumbing answering service | answering service for plumbers, answering service for plumbing companies, plumbing dispatch service |
 | `/industries/electrician-answering-service/` | electrician answering service | electrical answering service, answering service for electricians |
 | `/industries/locksmith-answering-service/` | locksmith answering service | answering service for locksmiths, 24/7 locksmith dispatch |
-| `/industries/roofing-answering-service/` | roofing answering service | answering service for roofing companies, roofing call center, roofer answering service |
+| `/industries/roofing-answering-service/` | roofing answering service | answering service for roofing companies, roofing call center, roofer answering service, answering service for roofing contractors, roofing after hours answering service |
 | `/industries/garage-door-answering-service/` | garage door answering service | garage door dispatch, answering service for garage door companies |
 | `/industries/pest-control-answering-service/` | pest control answering service | pest control call center, answering service for pest control, pest control dispatching services |
 | `/industries/cleaning-business-answering-service/` | cleaning company answering service | answering service for cleaning companies, cleaning business receptionist |

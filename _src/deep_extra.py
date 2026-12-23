@@ -227,6 +227,17 @@ SVC_EXTRA = {
   "<li><strong>Morning handover:</strong> where the overnight summary goes and by what time.</li></ol>"),
 ],
 "virtual-receptionist": [
+ ("How to outsource your receptionist without losing control",
+  "<p>Owners who outsource receptionist work usually worry about two things: callers noticing, and losing control of the schedule. Done properly, neither happens. Here is how the switch works with Top Dispatch:</p>"
+  "<ol><li><strong>Write down your rules.</strong> Your greeting, service area, prices you allow quoted, emergency rules and who is on call. We turn them into a script you approve.</li>"
+  "<li><strong>Interview your match.</strong> You speak to the receptionist before they start, so you know who is answering your phones.</li>"
+  "<li><strong>Give them their own logins.</strong> They work in your phone system, calendar and field-service software as a user you control, so you can see every booking and remove access at any time.</li>"
+  "<li><strong>Forward the line.</strong> Calls are forwarded from your existing number. Your number, your greeting, your company name.</li>"
+  "<li><strong>Review the first two weeks.</strong> Read the daily call summaries, listen to recordings if your phone system keeps them, and adjust the script.</li></ol>"
+  "<p>You keep the decisions. The receptionist keeps the phone answered and the calendar full.</p>"),
+ ("Remote receptionist service vs. hiring locally",
+  "<p>A live remote receptionist does the phone work of a front-desk hire: answers in your name, books jobs, confirms appointments and updates the CRM. What you skip is recruiting, payroll taxes, benefits, office space and finding cover for sick days. The median US receptionist earned $18.27 an hour in May 2025 (<a href=\"https://www.bls.gov/ooh/office-and-administrative-support/receptionists.htm\" rel=\"noopener\" target=\"_blank\">BLS</a>), before those extra costs.</p>"
+  "<p>A local hire still makes sense if you need someone physically in the office for walk-ins, paperwork or supplier pickups. Many owners do both: a part-time local person for the office and a remote receptionist for the phones, nights and busy seasons. Compare market prices in our <a href=\"/guides/answering-service-cost/\">answering service cost guide</a>.</p>"),
  ("What a virtual receptionist for small business actually does all day",
   "<p>For a small home service company, the receptionist's day splits into three kinds of work. <strong>Live calls</strong> come first: new customers, existing customers, vendors and spam. <strong>Booking and updates</strong> follow every call: the job goes into your software with notes, and the customer gets a confirmation. <strong>Quiet-hour tasks</strong> fill the gaps: confirming tomorrow's jobs, calling back open estimates, cleaning up CRM records and answering the shared inbox.</p>"
   "<p>That mix is why a dedicated virtual receptionist often replaces several things a small business pays for separately: an answering service for overflow, an owner who returns calls at night, and admin that piles up on weekends.</p>"),
@@ -307,6 +318,9 @@ SVC_EXTRA = {
 # Extra long-form sections for the highest-impression industry pages (GSC, Dec 2026).
 IND_MORE = {
 "roofing-answering-service": [
+ ("Residential vs. commercial roofing calls",
+  "<p>An answering service for roofing contractors handles two different kinds of caller. Homeowners call about leaks, storm damage and replacement quotes, often with an insurance claim attached. Commercial callers are property managers, facility managers and general contractors asking about maintenance contracts, roof surveys, leak calls on flat roofs and bid invitations.</p>"
+  "<p>Your receptionist keeps them apart: residential calls get your inspection and claim script, commercial calls get logged with the property, the decision-maker and any bid date, then routed to your commercial estimator. Roofers who also take on remodels can use the same person as a <a href=\"/industries/contractor-answering-service/\">construction answering service</a>.</p>"),
  ("The first 72 hours after a storm",
   "<p>Storm days decide a roofing company's quarter. Calls arrive faster than any office can return them, and homeowners book whoever answers first. Here is how your receptionist handles the surge:</p>"
   "<ol><li><strong>Triage every call in under a minute.</strong> Active leaks into the home go to the top of the list for a tarp or emergency visit under your rules. Everything else is booked as an inspection.</li>"
@@ -350,7 +364,7 @@ IND_MORE = {
   '<tr><th scope="row" style="white-space:normal">Remodelers (kitchen, bath, basement, additions)</th><td>Design enquiries, budget questions, site-visit requests</td><td>Qualifies scope, budget and timeline, then books the design consultation</td></tr>'
   '<tr><th scope="row" style="white-space:normal">Custom home builders</th><td>Lot and plan questions, selections meetings, warranty requests</td><td>Books consultations, schedules selections and logs warranty items for the superintendent</td></tr>'
   '<tr><th scope="row" style="white-space:normal">Commercial and tenant-improvement general contractors</th><td>Bid invitations, RFIs, property manager and tenant calls</td><td>Logs bid dates, routes RFIs and keeps a call log for each project</td></tr>'
-  '<tr><th scope="row" style="white-space:normal">Specialty trade contractors (concrete, framing, drywall, painting, flooring, decks, fencing)</th><td>Scheduling calls from general contractors, homeowner estimates, material deliveries</td><td>Confirms start dates with the GC, books estimates and confirms delivery windows</td></tr>'
+  '<tr><th scope="row" style="white-space:normal">Specialty trade contractors (concrete, framing, drywall, painting, flooring, decks, fencing; roofers see our <a href=\"/industries/roofing-answering-service/\">roofing answering service</a>)</th><td>Scheduling calls from general contractors, homeowner estimates, material deliveries</td><td>Confirms start dates with the GC, books estimates and confirms delivery windows</td></tr>'
   '<tr><th scope="row" style="white-space:normal">Restoration contractors (water, fire, mold)</th><td>Emergency loss calls, insurance adjuster calls</td><td>Triages by your rules, pages the on-call crew and records claim and adjuster details</td></tr>'
   "</tbody></table></div>"),
  ("Why speed to answer wins construction work",

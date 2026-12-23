@@ -67,6 +67,7 @@ LINK_MAP = [
  ("answering service for plumbers", "/industries/plumbing-answering-service/"),
  ("construction answering service", "/industries/contractor-answering-service/"),
  ("contractor answering service", "/industries/contractor-answering-service/"),
+ ("roofing answering service", "/industries/roofing-answering-service/"),
  ("dispatch answering service", "/services/dispatch/"),
  ("outsourced dispatch", "/services/dispatch/"),
  ("24/7 answering service", "/answering-service/"),
