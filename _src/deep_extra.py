@@ -318,7 +318,7 @@ IND_MORE = {
   '<tr><th scope="row">Estimate open</th><td>Follows up on your schedule, answers scheduling questions, flags objections to sales</td></tr>'
   '<tr><th scope="row">Signed</th><td>Coordinates material delivery and crew dates with the homeowner</td></tr>'
   '<tr><th scope="row">Complete</th><td>Check-in call and review request</td></tr></tbody></table></div>'
-  "<p>Because every stage is logged in your CRM, you can see where roofing leads stall and which marketing brings jobs that actually sign.</p>"),
+  "<p>Because every stage is logged in your CRM, you can see where roofing leads stall and which marketing brings jobs that actually sign. Roofers who also take on remodels and additions can use the same receptionist as a <a href=\"/industries/contractor-answering-service/\">construction answering service</a>.</p>"),
 ],
 "contractor-answering-service": [
  ("A simple lead qualification scorecard",
@@ -335,6 +335,29 @@ IND_MORE = {
   "<p>A general contractor answering service is also a scheduling desk. Your coordinator confirms subcontractor start dates the day before, books city or county inspections through the process your jurisdiction uses, chases supplier delivery windows, and tells your project lead immediately when something changes. Everything is written into your project management tool, such as Buildertrend, JobTread or Procore, so the field team sees the same schedule as the office.</p>"),
  ("After-hours calls for contractors",
   "<p>Most remodel enquiries arrive in the evening, when homeowners finally have time to research. Your receptionist answers those calls live, qualifies the project and offers site-visit times for the next few days. Genuine emergencies on active jobs, such as water coming through an open roof or a site left unsecured, go to your on-call project lead by the rules you set. Everything else waits in a short morning summary.</p>"),
+ ("Construction answering service for builders and commercial contractors",
+  "<p>Remodelers mostly hear from homeowners. Builders and commercial contractors get a different mix of calls: bid invitations from owners and general contractors, RFIs and submittal questions from architects, supplier and delivery calls, inspection scheduling, and property managers on tenant-improvement jobs. Your receptionist logs every bid invitation with the bid date, the plans link and the sender, routes RFIs to the project manager you name, and keeps vendor calls away from your estimators.</p>"
+  "<p>That is the difference between a message-taking answering service and a construction call center that knows what a bid date is. Technical questions about plans and specifications always go to your team; the receptionist makes sure they reach the right person the same day.</p>"),
+ ("Which contractors use it",
+  "<p>The same service adapts to the way each kind of contractor gets work. These are the most common setups:</p>"
+  '<div class="table-wrap"><table style="min-width:620px"><thead><tr><th scope="col">Contractor type</th><th scope="col">Typical calls</th><th scope="col">What your receptionist does</th></tr></thead><tbody>'
+  '<tr><th scope="row" style="white-space:normal">Remodelers (kitchen, bath, basement, additions)</th><td>Design enquiries, budget questions, site-visit requests</td><td>Qualifies scope, budget and timeline, then books the design consultation</td></tr>'
+  '<tr><th scope="row" style="white-space:normal">Custom home builders</th><td>Lot and plan questions, selections meetings, warranty requests</td><td>Books consultations, schedules selections and logs warranty items for the superintendent</td></tr>'
+  '<tr><th scope="row" style="white-space:normal">Commercial and tenant-improvement general contractors</th><td>Bid invitations, RFIs, property manager and tenant calls</td><td>Logs bid dates, routes RFIs and keeps a call log for each project</td></tr>'
+  '<tr><th scope="row" style="white-space:normal">Specialty trade contractors (concrete, framing, drywall, painting, flooring, decks, fencing)</th><td>Scheduling calls from general contractors, homeowner estimates, material deliveries</td><td>Confirms start dates with the GC, books estimates and confirms delivery windows</td></tr>'
+  '<tr><th scope="row" style="white-space:normal">Restoration contractors (water, fire, mold)</th><td>Emergency loss calls, insurance adjuster calls</td><td>Triages by your rules, pages the on-call crew and records claim and adjuster details</td></tr>'
+  "</tbody></table></div>"),
+ ("Why speed to answer wins construction work",
+  "<p>Most homeowners contact more than one contractor, and the first one to call back with a real appointment time usually gets the site visit. Research on online sales leads published in <a href=\"https://hbr.org/2011/03/the-short-life-of-online-sales-leads\" rel=\"noopener\" target=\"_blank\">Harvard Business Review</a> found that most companies respond far too slowly, and that leads contacted within the first hour were far more likely to be qualified than leads contacted later.</p>"
+  "<p>The market is not growing fast enough to cover slow follow-up. Harvard's Joint Center for Housing Studies <a href=\"https://www.jchs.harvard.edu/press-releases/remodeling-growth-slow-sharply-early-2027\" rel=\"noopener\" target=\"_blank\">projects US remodeling spending of about $521 to $523 billion a year</a>, with growth slowing to 0.5% by early 2027. For most remodelers, more work means winning a bigger share of the calls already coming in, and a live answer is the cheapest way to do that.</p>"),
+ ("Answering service, call center or office manager?",
+  "<p>Contractors usually compare three options. Here is how they differ for a construction business:</p>"
+  '<div class="table-wrap"><table style="min-width:620px"><thead><tr><th scope="col">Option</th><th scope="col">How it works</th><th scope="col">Fits best when</th></tr></thead><tbody>'
+  '<tr><th scope="row" style="white-space:normal">Shared answering service</th><td>Agents answer many companies\' lines from a script and take messages, usually billed per minute or per call</td><td>You only need overflow messages and will call every lead back yourself</td></tr>'
+  '<tr><th scope="row" style="white-space:normal">In-house office manager</th><td>A local hire answers calls, schedules and handles admin. The median US receptionist wage was $18.27 an hour, about $38,010 a year, in May 2025 (<a href="https://www.bls.gov/ooh/office-and-administrative-support/receptionists.htm" rel="noopener" target="_blank">BLS</a>), before payroll taxes, benefits and cover</td><td>You need someone in the office for walk-ins, paperwork and supplier pickups</td></tr>'
+  '<tr><th scope="row" style="white-space:normal">Dedicated remote receptionist (Top Dispatch)</th><td>One trained person answers in your company name, qualifies leads and books into your project software, for a flat monthly fee</td><td>You want every call answered and booked, without adding office payroll</td></tr>'
+  "</tbody></table></div>"
+  "<p>See typical market prices in our <a href=\"/guides/answering-service-cost/\">answering service cost guide</a>, or how the setup works on our <a href=\"/answering-service/\">24/7 answering service</a> page.</p>"),
 ],
 "pest-control-answering-service": [
  ("Selling recurring plans on the phone, without pressure",

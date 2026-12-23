@@ -44,7 +44,7 @@ Sources: Google Search Console (28 Oct - 15 Dec 2026), Ahrefs US volumes (Dec 20
 | `/industries/pest-control-answering-service/` | pest control answering service | pest control call center, answering service for pest control, pest control dispatching services |
 | `/industries/cleaning-business-answering-service/` | cleaning company answering service | answering service for cleaning companies, cleaning business receptionist |
 | `/industries/landscaping-answering-service/` | landscaping answering service | answering service for landscapers, lawn care answering service |
-| `/industries/contractor-answering-service/` | contractor answering service | construction answering service, answering service for contractors, general contractor answering service |
+| `/industries/contractor-answering-service/` | contractor answering service | construction answering service, answering service for contractors, general contractor answering service, answering service for construction companies, call center for construction |
 | `/industries/security-alarm-answering-service/` | security answering service | alarm company answering service, security company call center |
 | `/industries/chimney-answering-service/` | chimney sweep answering service | chimney company answering service, chimney service scheduling |
 | `/industries/air-duct-cleaning-answering-service/` | air duct cleaning answering service | duct cleaning answering service, dryer vent cleaning scheduling |
