@@ -151,3 +151,8 @@
 - New: price-band table, per-call worked examples, interactive cost calculator (main.js [data-costcalc]: per-minute, per-call, cost per booked job), peak-season (heat wave) section, how to lower your answering service cost; 3 FAQs (average cost, AI answering cost, how to lower cost).
 - Live check OK (calculator works). Google indexing requested: cost guide, /pricing.
 - Page plan rows 1-5 done today. Next: row 6 (roofing FAQs + links), row 7 (/services/virtual-receptionist "outsource receptionist").
+
+## 2026-12-23: page plan rows 6 + 7 (roofing, virtual receptionist)
+- Roofing (~2,020 words, 13 FAQs): new "Residential vs. commercial roofing calls" section; 4 FAQs (answering service for roofing companies, roofing call center after hail, after-hours for roofers, roofers who also do siding/remodels). Secondary keywords + "answering service for roofing contractors", "roofing after hours answering service". Links in: contractor page table, LINK_MAP phrase "roofing answering service".
+- Virtual receptionist (~2,300 words, 12 FAQs): "How to outsource your receptionist without losing control" (5 steps), "Remote receptionist service vs. hiring locally" (BLS); 3 FAQs (should I outsource, how to outsource, live remote receptionist). Secondary + "live remote receptionist", "outsourced receptionist".
+- Live check OK. Google indexing: quota exceeded after 9 requests today; roofing + /services/virtual-receptionist still to request (scheduled task was blocked by auto mode, needs owner OK or next session).
