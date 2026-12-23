@@ -172,3 +172,8 @@
 - New sections: where to hire (shared service vs freelancer vs managed dedicated, table), skills to look for, interview questions + 3 role-plays (emergency, complaint, price question), copy-ready job description, data access & security checklist (FTC guide), hiring from the Philippines (UTC+8, no DST, night shift; EF EPI, IBPAP), day-by-day week-one plan.
 - Keywords: primary how to hire a virtual receptionist; secondary hire a virtual receptionist, virtual receptionist checklist, virtual receptionist interview questions, virtual receptionist job description.
 - Sources: OnceHub, BLS, FTC, EF EPI, IBPAP. Internal links in: /services/virtual-receptionist (new); already linked from 5 guides + hub.
+
+## 2026-12-23: security alarm + garage door pages (under 1,500 words in audit)
+- GSC: "security answering service" pos 29.2 (51 impr; US 40/mo), "garage door answering service" 88 impr pos 72.4.
+- Security alarm page: 1,242 -> ~1,760 words, 9 -> 12 FAQs. New: calls we handle vs central station (table: signals, accidental alarms, trouble codes, quotes, moves/cancellations), false alarms and verification (TMA standards), commercial accounts + fire alarm inspections (NFPA 72), protecting RMR with a retention script. FAQs: what is a security answering service, reducing false alarms, fire alarm inspections. Source + NFPA 72.
+- Garage door page: 1,345 -> ~1,825 words, 9 -> 12 FAQs. New: caller safety rules (springs, off-track doors), entrapment protection under 16 CFR 1211 (photo-eye check), same-day capacity booking, install quote intake (size, insulation, opener, wind-rated doors in hurricane areas), commercial overhead doors. FAQs: broken spring advice, same-day repairs, new door quotes. Source + eCFR 16 CFR 1211.

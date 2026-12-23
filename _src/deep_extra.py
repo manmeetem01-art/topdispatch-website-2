@@ -389,6 +389,34 @@ IND_MORE = {
  ("Calls you don't take",
   "<p>Not every pest call fits every company. If you don't handle wildlife removal, bed bugs or commercial food facilities, your receptionist says so politely, refers the caller to a partner if you have one, and logs the request. Over a season those logs show which services your area is asking for, which helps you decide what to add next.</p>"),
 ],
+"security-alarm-answering-service": [
+ ("Calls a security answering service handles (and what stays with the central station)",
+  "<p>Alarm dealers often worry that an answering service will blur the line with monitoring. It should not. Signal handling, alarm verification and police or fire dispatch stay with your licensed central station. Your receptionist handles everything around it: new install enquiries, service calls, trouble codes, password and contact changes after verification, billing questions, moves and transfers, renewals and cancellations.</p>"
+  "<div class=\"table-wrap\"><table style=\"min-width:480px\"><thead><tr><th scope=\"col\">Call</th><th scope=\"col\">Who handles it</th></tr></thead><tbody>"
+  "<tr><td>Alarm signal, intrusion, fire or panic</td><td>Central station; caller is told to call 911 if in danger</td></tr>"
+  "<tr><td>Accidental alarm, customer wants to cancel dispatch</td><td>Warm transfer to the central station with the account number ready</td></tr>"
+  "<tr><td>Trouble beep, low battery, communication failure</td><td>Receptionist walks through your approved steps or books service</td></tr>"
+  "<tr><td>New system, cameras, access control quote</td><td>Receptionist qualifies and books a site survey</td></tr>"
+  "<tr><td>Moving, transfer, cancellation</td><td>Receptionist follows your retention script and logs the outcome</td></tr>"
+  "</tbody></table></div>"),
+ ("False alarms, verification and why the phone matters",
+  "<p>False alarms cost dealers money and goodwill: many US cities fine repeat false alarms or require some form of verification before police respond. A lot of that problem starts with customers who don't know how to use their system, forgot their passcode or have a failing sensor. A receptionist who books the service call for a repeat trouble zone, resends the user guide and updates call lists after verification reduces the calls that turn into dispatches. The <a href=\"https://tma.us/\" rel=\"noopener\" target=\"_blank\">Monitoring Association</a> publishes the industry's alarm validation and false-alarm reduction standards if you want to align your scripts with them.</p>"),
+ ("Commercial accounts and fire alarm inspections",
+  "<p>Commercial customers bring steadier revenue and more scheduling: access control changes when staff leave, camera service, and periodic fire alarm inspection and testing under <a href=\"https://www.nfpa.org/codes-and-standards/nfpa-72-standard-development/72\" rel=\"noopener\" target=\"_blank\">NFPA 72</a> where your company provides it. Your receptionist keeps an authorised-contact list per site, books inspections around business hours, confirms access with the property manager the day before and sends reminders when the next inspection is due.</p>"),
+ ("Protecting recurring monthly revenue",
+  "<p>For an alarm company, the most valuable call is often the one from a customer who wants to cancel. Your receptionist asks why, offers what you allow (a service visit, an equipment upgrade, a plan change or a move transfer), and books the follow-up before the customer hangs up. Every cancellation request is logged with its reason, so you can see whether the problem is price, service or moves, and fix the right thing.</p>"),
+],
+"garage-door-answering-service": [
+ ("Safety rules your receptionist gives on every repair call",
+  "<p>Garage door springs and cables are under high tension, and a door that is off track can fall. Before booking, your receptionist tells the caller not to try to release or adjust springs, not to operate a door that is hanging or off track, and to keep children and pets away. If a car is trapped, they explain how your company handles it rather than suggesting a DIY release on a broken spring.</p>"
+  "<p>Automatic residential openers sold in the US must have entrapment protection, such as photo-eye sensors, under <a href=\"https://www.ecfr.gov/current/title-16/chapter-II/subchapter-B/part-1211\" rel=\"noopener\" target=\"_blank\">16 CFR Part 1211</a>. When a caller says the door reverses or won't close, your receptionist asks about the sensors first, which often turns a service call into a two-minute fix or a better-prepared visit.</p>"),
+ ("Booking same-day repairs without overbooking",
+  "<p>Garage door calls are won on speed: the first company that offers a time today usually gets the job. Your receptionist works from your daily capacity rules: how many same-day slots each tech can take, which zip codes they cover and which jobs (broken spring, car trapped, door stuck open) jump the queue. When today is full, the caller is offered the first slot tomorrow and an honest arrival window instead of a promise your techs cannot keep.</p>"),
+ ("Turning install enquiries into quotes",
+  "<p>New doors and openers are where the margin is, and they need more than a callback. Your receptionist collects what your salesperson needs to quote on the first visit: door width and height, single or double, material and style, insulation and window preferences, opener type, smart-home or battery backup needs, and photos by text. In hurricane-prone areas they ask whether the home needs a wind-rated door, since local building codes may require one. Quotes that are not signed get a follow-up call on the schedule you set.</p>"),
+ ("Commercial overhead doors",
+  "<p>Commercial customers call about roll-up doors, dock doors, fire doors and gate operators, and a stuck dock door can stop a business. Your receptionist checks who is authorised for each site, records the door type and location, and follows your commercial priority rules, including after-hours dispatch for doors that leave a building unsecured.</p>"),
+],
 "locksmith-answering-service": [
  ("Clear prices on the phone",
   "<p>Locksmith customers are wary of quotes that change on arrival, and the <a href=\"https://consumer.ftc.gov/articles/hiring-locksmith\" rel=\"noopener\" target=\"_blank\">FTC advises consumers</a> to ask for a price up front. Your receptionist quotes your service call, lockout, mileage and after-hours charges from your price list, explains what could change the final price, and texts the quote so the customer has it in writing. Transparent quoting wins the job and prevents disputes at the door.</p>"),
