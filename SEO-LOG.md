@@ -197,3 +197,8 @@
 - Cleaning (1,294 -> ~1,730 words, 12 FAQs): quoting on the first call (pricing model table), one-time to recurring, commercial/janitorial leads, short-term rental turnovers.
 - Landscaping (1,230 -> ~1,620, 12 FAQs): seasonal contracts by phone, rain days and route changes, design/install leads, lawn care + irrigation + snow (lawn care answering service).
 - Med spa (1,230 -> ~1,640, 12 FAQs): what a med spa receptionist does (med spa virtual receptionist), consultations/packages/memberships, clinical questions + privacy (HHS HIPAA Privacy Rule, BAA where required), no-shows and late cancellations. Source + HHS.
+
+## 2026-12-23 (evening): city page internal links (audit: Phoenix had 2 inbound links)
+- Footer: new "Cities" list (Atlanta, Dallas, Phoenix answering service) on every page.
+- All 14 industry pages: new row "<Trade> Answering Service by City" linking each city page with trade + city anchors (e.g. "HVAC answering service in Atlanta, GA").
+- Each city page now has ~46 internal links in (was 2-6). New cities added to _src/cities.py get these links automatically.
