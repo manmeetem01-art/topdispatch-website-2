@@ -61,7 +61,7 @@ KW = {
  "/guides/ai-receptionist-vs-human-receptionist/": dict(primary="ai receptionist vs human receptionist",
    secondary=["should i hire a receptionist or use ai", "ai vs human receptionist", "ai receptionist cost"]),
  "/guides/how-to-hire-a-virtual-receptionist/": dict(primary="how to hire a virtual receptionist",
-   secondary=["hire a virtual receptionist", "virtual receptionist checklist"]),
+   secondary=["hire a virtual receptionist", "virtual receptionist checklist", "virtual receptionist interview questions", "virtual receptionist job description"]),
  # services
  "/services/virtual-receptionist/": dict(primary="virtual receptionist for small business",
    secondary=["virtual receptionist", "outsource receptionist", "remote receptionist service", "live remote receptionist", "outsourced receptionist"],

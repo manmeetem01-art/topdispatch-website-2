@@ -166,3 +166,9 @@
 - Internal links in: /services/virtual-receptionist (new in-text link); already linked from home, pricing and 5 guides.
 - Next: how-to-hire guide (~930 words, 0 FAQs) is the last thin guide; then garage door (1,345) and security alarm (1,242, pos 29 for "security answering service").
 - Live check OK (200, title, 13 H2 sections, 1 H1). Page already indexed; Request indexing: quota exceeded today (retry tomorrow with roofing + /services/virtual-receptionist).
+
+## 2026-12-23: how-to-hire guide (last thin guide from audit)
+- /guides/how-to-hire-a-virtual-receptionist: ~930 -> ~2,210 words, 0 -> 8 FAQs (FAQPage schema), updated 23 Dec. Title "How to Hire a Virtual Receptionist: Steps, Questions & Cost" (was 64 chars), new meta.
+- New sections: where to hire (shared service vs freelancer vs managed dedicated, table), skills to look for, interview questions + 3 role-plays (emergency, complaint, price question), copy-ready job description, data access & security checklist (FTC guide), hiring from the Philippines (UTC+8, no DST, night shift; EF EPI, IBPAP), day-by-day week-one plan.
+- Keywords: primary how to hire a virtual receptionist; secondary hire a virtual receptionist, virtual receptionist checklist, virtual receptionist interview questions, virtual receptionist job description.
+- Sources: OnceHub, BLS, FTC, EF EPI, IBPAP. Internal links in: /services/virtual-receptionist (new); already linked from 5 guides + hub.
