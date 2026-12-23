@@ -112,3 +112,11 @@
 - Dallas live check OK. Bing: Dallas + Atlanta submitted. Google: one-shot scheduled task 2026-12-22 14:37 IST.
 - NEW city page: /answering-service/phoenix (1,630 words). Primary "answering service in phoenix" (target "answering service phoenix", US 150/mo, KD 0); secondary "24/7 answering service for phoenix", "answering service for phoenix contractors". Local detail, sourced: 602/480/623 split 1999 -> Valley-wide overlay Sept 2023 (ACC), Arizona MST all year except Navajo Nation, 31 straight days >=110F (Jun 30-Jul 30 2023) + 16 nights >=90F, NWS monsoon Jun 15-Sep 30, Arizona ROC licensing (residential/commercial/dual). Linked to Dallas + Atlanta.
 - Phoenix live check OK. Bing submitted. Google: one-shot scheduled task 2026-12-22 14:52 IST.
+
+## 2026-12-23: full audit
+- Report: Claude Doc "Top Dispatch SEO audit - December 2026" (https://claude.ai/artifact/UDegJAeN9Gje36c8VqaGVF). No site changes.
+- GSC (3 months to 22 Dec): 17 clicks, 9.23k impressions, avg pos 73.6; 41 indexed, 1 crawled-not-indexed. Cost guide 3,267 impr at pos 80. Near page 2: security answering service 29.2, hvac dispatcher 30.8, 24/7 answering service 42.6.
+- PageSpeed mobile (home): Perf 99, A11y 94, BP 100, SEO 100. CWV field data: not enough traffic.
+- Ahrefs: DR 0; referring domains all nofollow .xyz/.shop spam (Oct 31-Nov 7).
+- Found: flat URLs (e.g. /industries-hvac-answering-service) return 200 next to clean URLs (canonical OK, 301 better); /404 returns 200 + index; city pages weakly linked (Phoenix 2 inbound); 2 thin guides (ai-receptionist-vs-human, how-to-hire, ~860 words, no FAQs); 7 industry pages under 1,500 words; testimonials/stats on /reviews need owner verification (FTC 16 CFR 465).
+- Top actions: real listings + reviews + list inclusions; verify testimonials; rebuild cost guide; sameAs; 301 flat URLs + noindex /404.
