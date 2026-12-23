@@ -43,7 +43,7 @@ INDUSTRY_SOURCES = {
  "security-alarm-answering-service": [("The Monitoring Association (TMA)","https://tma.us/"), ("NFPA 72: National Fire Alarm and Signaling Code","https://www.nfpa.org/codes-and-standards/nfpa-72-standard-development/72")],
  "chimney-answering-service": [("Chimney Safety Institute of America (CSIA)","https://www.csia.org/"),NFPA],
  "air-duct-cleaning-answering-service": [("National Air Duct Cleaners Association (NADCA)","https://nadca.com/"),("EPA: Indoor air quality","https://www.epa.gov/indoor-air-quality-iaq")],
- "medical-spa-answering-service": [("American Med Spa Association (AmSpa)","https://americanmedspa.org/")],
+ "medical-spa-answering-service": [("American Med Spa Association (AmSpa)","https://americanmedspa.org/"),("HHS: Summary of the HIPAA Privacy Rule","https://www.hhs.gov/hipaa/for-professionals/privacy/index.html")],
 }
 PAGE_SOURCES = {
  "/call-center-services/": [BLS_CSR, IBPAP, EF_EPI],

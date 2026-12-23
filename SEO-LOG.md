@@ -191,3 +191,9 @@
 - Ahrefs US: answering service for plumbers 250/mo, KD 2; best answering service for plumbers 80/mo. GSC: plumbing page 208 impr, pos 77.3; head terms near 0 impressions.
 - /industries/plumbing-answering-service: 1,782 -> ~2,450 words, 9 -> 12 FAQs. New: what an answering service for plumbers needs to do by company size (table: owner-operator, 2-5 trucks, 6+), price questions (trip charge, flat rate, estimate visits), water heater / sewer / repipe lead intake (DOE water heater guide), commercial and property management calls (work orders, NTE). FAQs: best answering service for plumbers, quoting prices, water heater and sewer leads. Source + DOE.
 - Exact-anchor link "answering service for plumbers" added on /answering-service/atlanta (frozen pipes paragraph).
+
+## 2026-12-23: cleaning, landscaping, med spa pages (under 1,500 words in audit)
+- Ahrefs US: med spa receptionist 200/mo (KD 0), landscaping answering service 90, answering service for cleaning companies 70, lawn care answering service 40, med spa answering service 40. Air duct and chimney ~0, left as is.
+- Cleaning (1,294 -> ~1,730 words, 12 FAQs): quoting on the first call (pricing model table), one-time to recurring, commercial/janitorial leads, short-term rental turnovers.
+- Landscaping (1,230 -> ~1,620, 12 FAQs): seasonal contracts by phone, rain days and route changes, design/install leads, lawn care + irrigation + snow (lawn care answering service).
+- Med spa (1,230 -> ~1,640, 12 FAQs): what a med spa receptionist does (med spa virtual receptionist), consultations/packages/memberships, clinical questions + privacy (HHS HIPAA Privacy Rule, BAA where required), no-shows and late cancellations. Source + HHS.

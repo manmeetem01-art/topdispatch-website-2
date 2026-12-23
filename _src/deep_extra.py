@@ -443,6 +443,44 @@ IND_MORE = {
  ("Commercial overhead doors",
   "<p>Commercial customers call about roll-up doors, dock doors, fire doors and gate operators, and a stuck dock door can stop a business. Your receptionist checks who is authorised for each site, records the door type and location, and follows your commercial priority rules, including after-hours dispatch for doors that leave a building unsecured.</p>"),
 ],
+"cleaning-business-answering-service": [
+ ("Quoting cleaning jobs on the first call",
+  "<p>Cleaning customers want a price before they commit, and the company that gives a clear one first usually wins. Your receptionist quotes from your own pricing, whichever model you use:</p>"
+  '<div class="table-wrap"><table style="min-width:520px"><thead><tr><th scope="col">Pricing model</th><th scope="col">What the receptionist asks</th><th scope="col">What the caller gets</th></tr></thead><tbody>'
+  '<tr><th scope="row">By bedrooms and bathrooms</th><td>Beds, baths, pets, frequency</td><td>A price on the call, recurring discount explained</td></tr>'
+  '<tr><th scope="row">By square footage</th><td>Approximate size, level of build-up, frequency</td><td>A price range, firmed up after the first clean</td></tr>'
+  '<tr><th scope="row">Hourly with crew size</th><td>Rooms and tasks, crew size you set</td><td>Estimated hours and total</td></tr>'
+  '<tr><th scope="row">Walk-through first</th><td>Address, scope, access</td><td>A booked walk-through, used for commercial and post-construction work</td></tr>'
+  '</tbody></table></div>'
+  "<p class=\"mt-s\">Anything outside your price sheet, such as heavy build-up, hoarding situations or biohazard, is booked as a walk-through or referred on, never guessed.</p>"),
+ ("Turning one-time cleans into recurring clients",
+  "<p>A recurring client is worth many times a one-off deep clean. After every one-time or move-out booking, your receptionist uses your approved wording to offer a recurring plan: the frequencies you sell, the discount for each, and how the first clean sets the baseline. They follow up after the first clean, when the client is happiest, and log who said yes, no or not yet so your marketing can see which offers work.</p>"),
+ ("Commercial and janitorial enquiries",
+  "<p>Offices, medical suites, gyms and retail units buy cleaning differently from homeowners. They want a walk-through, a written proposal, proof of insurance and a schedule that works around opening hours. Your receptionist qualifies the lead (type of facility, approximate size, how often, current provider, decision-maker and timeline), books the walk-through with your estimator and follows up on the proposal on the schedule you set.</p>"),
+ ("Short-term rental turnovers",
+  "<p>Vacation rental hosts need cleans timed to checkout and check-in, often same-day, often on weekends. Your receptionist books turnovers against the host's calendar, records lockbox or code details and linen instructions, and tells crews about back-to-back stays. When a guest checks out late or a booking changes, they rearrange the crew and let the host know.</p>"),
+],
+"landscaping-answering-service": [
+ ("Selling seasonal maintenance contracts by phone",
+  "<p>Landscaping revenue is steadiest when customers sign up for the whole season, not one mow at a time. Your receptionist explains your maintenance programs in your words: what is included each visit, how often crews come, what the season runs from and to, and how billing works. They offer add-ons you sell, such as fertilisation, aeration, mulching and leaf cleanup, and book the start date before the call ends.</p>"),
+ ("Rain days and route changes",
+  "<p>One rainy Tuesday can push a whole week of routes. Your receptionist follows your rain-day rules: which routes slide a day, which customers get skipped until next week, and what message goes out. Customers are called or texted before they wonder where the crew is, and the board in your software is updated so crews start the next day with the right list.</p>"),
+ ("Design and install leads",
+  "<p>Patios, retaining walls, lighting and full landscape designs are where the margin is, and they need qualifying before your designer spends an afternoon on site. Your receptionist asks about the project, the property, the rough budget, the timeline and whether there are HOA approvals to get, then books a consultation and sends any information you want the client to see first. Proposals that are not signed get a follow-up call on the schedule you set.</p>"),
+ ("Lawn care, irrigation and snow",
+  "<p>A lawn care answering service handles treatment programs and the calls that come with them: when the next visit is, what was applied and when it is safe for pets, using only the wording you provide. Irrigation customers get start-ups booked in spring and winterisations in fall. If you plow in winter, your receptionist signs up snow contracts before the first storm and, on storm days, keeps customers updated on when their lot or driveway will be cleared.</p>"),
+],
+"medical-spa-answering-service": [
+ ("What a med spa receptionist does on the phone",
+  "<p>A med spa receptionist is part concierge, part scheduler. On a typical day they book consultations and treatments, explain prices and packages from your menu, send intake and consent forms through your booking system, confirm appointments and pre-treatment instructions, fill cancellations from a waitlist and call clients when their next session in a series is due. A med spa virtual receptionist does the same remotely, inside your booking software.</p>"),
+ ("Consultations, packages and memberships",
+  "<p>Most med spa revenue comes from clients who return: treatment series, memberships and maintenance visits. Your receptionist books the first consultation, makes sure the client knows what happens at it and how long it takes, and offers packages or memberships using your approved wording. After a treatment, they book the next session in the series before the client forgets, and follow up with clients who had a consultation but did not book.</p>"),
+ ("Clinical questions and privacy",
+  "<p>Your receptionist does not give medical advice. Questions about whether a treatment is suitable, side effects, medications or results go to your licensed providers, using the protocol you set. Post-treatment concerns are passed to your on-call clinical contact straight away.</p>"
+  "<p>Client details are handled with care. If your practice is covered by HIPAA, your receptionist works under your policies and a business associate agreement where required. The <a href=\"https://www.hhs.gov/hipaa/for-professionals/privacy/index.html\" rel=\"noopener\" target=\"_blank\">HHS HIPAA Privacy Rule overview</a> explains the basics. Deposits are taken through your secure payment link, never by reading card numbers over the phone.</p>"),
+ ("Reducing no-shows and late cancellations",
+  "<p>An empty treatment room is lost revenue you cannot get back. Your receptionist confirms appointments ahead of time, explains your cancellation and deposit policy when booking, and keeps a waitlist so a late cancellation becomes a filled slot. Clients who no-show get a polite rebooking call that applies your policy consistently.</p>"),
+],
 "locksmith-answering-service": [
  ("Clear prices on the phone",
   "<p>Locksmith customers are wary of quotes that change on arrival, and the <a href=\"https://consumer.ftc.gov/articles/hiring-locksmith\" rel=\"noopener\" target=\"_blank\">FTC advises consumers</a> to ask for a price up front. Your receptionist quotes your service call, lockout, mileage and after-hours charges from your price list, explains what could change the final price, and texts the quote so the customer has it in writing. Transparent quoting wins the job and prevents disputes at the door.</p>"),
