@@ -144,3 +144,10 @@
 - /services/dispatch (~1,930 words, 11 FAQs): new "Dispatch answering service: phones and board in one seat", "After-hours dispatch service"; H2 renamed "HVAC and plumbing dispatch services: what changes"; 3 FAQs (dispatch answering service, after-hours dispatch, HVAC/plumbing dispatch). Secondary keywords added: dispatch answering service, after hours dispatch service, hvac dispatch service, plumbing dispatch service.
 - Live check OK. Google indexing requested: HVAC, plumbing, /services/dispatch.
 - Next: row 5 (rebuild /guides/answering-service-cost).
+
+## 2026-12-23: page plan row 5 (cost guide rebuild)
+- /guides/answering-service-cost: ~2,590 words, 11 FAQs, updated 23 Dec. Title "Answering Service Cost in 2026: Per Month, Minute & Call".
+- Prices re-sourced to OnceHub (checked Dec 2026): live $99-$395/mo for 50-100 min, $350-$720/200 min, $975-$1,725/500 min, ~$1.95-$5.00/min in bundle, overage $1.49-$5.40/min, $8.50-$11.50/call; VR $130-$350 entry, $400-$1,200+ at 100-200 calls; AI $25-$300/mo, $0.07-$0.29/min, $0.70-$3.00/call. Old "$50-$300" and "$0.70-$2.00/min" claims were not supported by the cited sources and are replaced site-wide (MARKET_TABLE on /pricing + 2 guides, best-for-small-business, what-is-an-answering-service, virtual receptionist guide).
+- New: price-band table, per-call worked examples, interactive cost calculator (main.js [data-costcalc]: per-minute, per-call, cost per booked job), peak-season (heat wave) section, how to lower your answering service cost; 3 FAQs (average cost, AI answering cost, how to lower cost).
+- Live check OK (calculator works). Google indexing requested: cost guide, /pricing.
+- Page plan rows 1-5 done today. Next: row 6 (roofing FAQs + links), row 7 (/services/virtual-receptionist "outsource receptionist").
