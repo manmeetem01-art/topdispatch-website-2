@@ -1045,6 +1045,7 @@ def editorial():
 def not_found():
     body=f'<section class="hero" style="padding:120px 0"><div class="wrap"><span class="badge">404</span><h1 style="font-size:clamp(2.4rem,5vw,3.6rem)">This page isn\'t on the schedule</h1><p class="lead">The link may be old or mistyped. Try one of these instead.</p><div class="links mt-m"><a href="/">Home</a><a href="/services/">Services</a><a href="/industries/">Industries</a><a href="/pricing/">Pricing</a><a href="/contact/">Leave details</a></div></div></section>'
     page("/404/","Page not found | Top Dispatch","The page you were looking for could not be found.",body)
+    _f=OUT+"/404/index.html"; _t=open(_f).read(); open(_f,"w").write(_t.replace('<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">','<meta name="robots" content="noindex,follow">'))
     os.replace(OUT+"/404/index.html", OUT+"/404.html"); os.rmdir(OUT+"/404"); SITEMAP.remove("/404/")
 
 def extras():

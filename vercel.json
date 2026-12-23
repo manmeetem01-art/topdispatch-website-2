@@ -168,6 +168,161 @@
    "source": "/ContactPage",
    "destination": "/contact",
    "permanent": true
+  },
+  {
+   "source": "/industries-electrician-answering-service",
+   "destination": "/industries/electrician-answering-service",
+   "permanent": true
+  },
+  {
+   "source": "/industries-air-duct-cleaning-answering-service",
+   "destination": "/industries/air-duct-cleaning-answering-service",
+   "permanent": true
+  },
+  {
+   "source": "/industries-pest-control-answering-service",
+   "destination": "/industries/pest-control-answering-service",
+   "permanent": true
+  },
+  {
+   "source": "/industries-hvac-answering-service",
+   "destination": "/industries/hvac-answering-service",
+   "permanent": true
+  },
+  {
+   "source": "/industries-chimney-answering-service",
+   "destination": "/industries/chimney-answering-service",
+   "permanent": true
+  },
+  {
+   "source": "/industries-security-alarm-answering-service",
+   "destination": "/industries/security-alarm-answering-service",
+   "permanent": true
+  },
+  {
+   "source": "/industries-locksmith-answering-service",
+   "destination": "/industries/locksmith-answering-service",
+   "permanent": true
+  },
+  {
+   "source": "/industries-roofing-answering-service",
+   "destination": "/industries/roofing-answering-service",
+   "permanent": true
+  },
+  {
+   "source": "/industries-landscaping-answering-service",
+   "destination": "/industries/landscaping-answering-service",
+   "permanent": true
+  },
+  {
+   "source": "/industries-cleaning-business-answering-service",
+   "destination": "/industries/cleaning-business-answering-service",
+   "permanent": true
+  },
+  {
+   "source": "/industries-medical-spa-answering-service",
+   "destination": "/industries/medical-spa-answering-service",
+   "permanent": true
+  },
+  {
+   "source": "/industries-garage-door-answering-service",
+   "destination": "/industries/garage-door-answering-service",
+   "permanent": true
+  },
+  {
+   "source": "/industries-contractor-answering-service",
+   "destination": "/industries/contractor-answering-service",
+   "permanent": true
+  },
+  {
+   "source": "/industries-plumbing-answering-service",
+   "destination": "/industries/plumbing-answering-service",
+   "permanent": true
+  },
+  {
+   "source": "/services-appointment-setting",
+   "destination": "/services/appointment-setting",
+   "permanent": true
+  },
+  {
+   "source": "/services-after-hours-answering",
+   "destination": "/services/after-hours-answering",
+   "permanent": true
+  },
+  {
+   "source": "/services-customer-support",
+   "destination": "/services/customer-support",
+   "permanent": true
+  },
+  {
+   "source": "/services-dispatch",
+   "destination": "/services/dispatch",
+   "permanent": true
+  },
+  {
+   "source": "/services-back-office-support",
+   "destination": "/services/back-office-support",
+   "permanent": true
+  },
+  {
+   "source": "/services-reporting-analytics",
+   "destination": "/services/reporting-analytics",
+   "permanent": true
+  },
+  {
+   "source": "/services-virtual-receptionist",
+   "destination": "/services/virtual-receptionist",
+   "permanent": true
+  },
+  {
+   "source": "/services-cold-calling",
+   "destination": "/services/cold-calling",
+   "permanent": true
+  },
+  {
+   "source": "/guides-what-is-a-virtual-receptionist",
+   "destination": "/guides/what-is-a-virtual-receptionist",
+   "permanent": true
+  },
+  {
+   "source": "/guides-answering-service-cost",
+   "destination": "/guides/answering-service-cost",
+   "permanent": true
+  },
+  {
+   "source": "/guides-how-to-hire-a-virtual-receptionist",
+   "destination": "/guides/how-to-hire-a-virtual-receptionist",
+   "permanent": true
+  },
+  {
+   "source": "/guides-best-answering-service-for-small-business",
+   "destination": "/guides/best-answering-service-for-small-business",
+   "permanent": true
+  },
+  {
+   "source": "/guides-ai-receptionist-vs-human-receptionist",
+   "destination": "/guides/ai-receptionist-vs-human-receptionist",
+   "permanent": true
+  },
+  {
+   "source": "/guides-what-is-an-answering-service",
+   "destination": "/guides/what-is-an-answering-service",
+   "permanent": true
+  },
+  {
+   "source": "/answering-service-dallas",
+   "destination": "/answering-service/dallas",
+   "permanent": true
+  },
+  {
+   "source": "/answering-service-phoenix",
+   "destination": "/answering-service/phoenix",
+   "permanent": true
+  },
+  {
+   "source": "/answering-service-atlanta",
+   "destination": "/answering-service/atlanta",
+   "permanent": true
   }
  ],
  "headers": [
