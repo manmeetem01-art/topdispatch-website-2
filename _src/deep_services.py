@@ -46,7 +46,10 @@ SD = {
   ("No rules for emergencies","Without written rules, urgent calls are handled inconsistently. Your dispatcher works from the rules you approve."),
   ("Silent customers","Customers who aren't told about a delay leave the worst reviews. Your dispatcher keeps them informed."),
   ("Unfinished close-outs","Missing notes delay invoices. Your dispatcher chases them the same day.")]),
- extra_faqs=[("How does a remote dispatcher talk to my techs?","By phone, text and your field-service app, exactly as an in-office dispatcher would."),("Can the dispatcher see where my techs are?","If your software or fleet tracking shows locations, your dispatcher uses it to route jobs."),("What size business needs a dispatcher?","Usually once you have two or more techs and the owner is spending part of every day rearranging the schedule."),("Can you dispatch subcontractors?","Yes, as long as they can receive job details by phone, text or your software.")]),
+ extra_faqs=[("How does a remote dispatcher talk to my techs?","By phone, text and your field-service app, exactly as an in-office dispatcher would."),("Can the dispatcher see where my techs are?","If your software or fleet tracking shows locations, your dispatcher uses it to route jobs."),("What size business needs a dispatcher?","Usually once you have two or more techs and the owner is spending part of every day rearranging the schedule."),("Can you dispatch subcontractors?","Yes, as long as they can receive job details by phone, text or your software."),
+ ("What is a dispatch answering service?","A dispatch answering service answers your calls and also dispatches the work: it books the job, assigns the right technician and updates the customer, instead of only taking a message."),
+ ("Do you offer after-hours dispatch?","Yes. Your dispatcher follows your on-call rotation at night and on weekends, pages the technician, confirms an ETA and tells the customer."),
+ ("Do you provide HVAC and plumbing dispatch services?","Yes. We place dispatchers who have worked in HVAC or plumbing, so they know which calls jump the queue and which technician or truck each job needs.")]),
 
 "after-hours-answering": dict(
  why=("Why after-hours calls are your most valuable calls", [

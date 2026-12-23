@@ -241,7 +241,13 @@ SVC_EXTRA = {
   '<p>See what this costs on our <a href="/pricing/">virtual receptionist pricing</a> page. New to the idea? Read <a href="/guides/what-is-a-virtual-receptionist/">what a virtual receptionist is and how it works</a>.</p>'),
 ],
 "dispatch": [
- ("HVAC dispatcher vs. plumbing dispatcher: what changes",
+ ("Dispatch answering service: phones and board in one seat",
+  "<p>A dispatch answering service combines two jobs most small companies split: answering the phone and running the dispatch board. The same person who takes the call checks which technician is closest and free, books the job into your software, and tells the customer when to expect the tech. Nothing is lost in a handoff between an answering service and your office.</p>"
+  "<p>It suits companies with two or more technicians where the owner is still the dispatcher. If you only need calls answered and booked, start with a <a href=\"/services/virtual-receptionist/\">virtual receptionist</a> and add dispatch later.</p>"),
+ ("After-hours dispatch service",
+  "<p>After-hours dispatch follows your on-call rotation. Your dispatcher confirms the caller's emergency against your rules, pages the on-call technician with the address, the problem and the fee quoted, waits for an ETA and texts it to the customer. If the tech doesn't confirm within the time you set, the next person on your escalation list is called.</p>"
+  "<p>The job is logged in your field-service software so the morning team sees what happened overnight. For calls that can wait, see <a href=\"/services/after-hours-answering/\">after-hours answering</a>.</p>"),
+ ("HVAC and plumbing dispatch services: what changes",
   "<p>The job is the same loop, but each trade sets different priorities.</p>"
   "<p><strong>An HVAC dispatcher</strong> works around seasonal surges. In a cold snap or heat wave, no-heat and no-cool calls with vulnerable occupants jump the queue, tune-ups move to shoulder days, and techs with refrigerant or heat-pump experience get the matching jobs. See our <a href=\"/industries/hvac-answering-service/\">HVAC answering service</a> page for intake questions.</p>"
   "<p><strong>A plumbing dispatcher</strong> works around water damage. Active leaks and sewer backups go first, the right truck matters (drain machine and camera versus a water heater install), and customers are told what to do about the water before the plumber arrives. See our <a href=\"/industries/plumbing-answering-service/\">plumbing answering service</a> page for emergency rules.</p>"
@@ -377,7 +383,25 @@ IND_MORE = {
  ("Commercial and property management accounts",
   "<p>Commercial work is steadier than lockouts: rekeys after staff changes, master key systems, access control and scheduled maintenance. Your receptionist manages these accounts separately, checks who is authorised to request work for each property, and books jobs around business hours. Property managers get one consistent contact who knows their buildings.</p>"),
 ],
+"plumbing-answering-service": [
+ ("After-hours plumbing calls: what goes out tonight and what waits",
+  "<p>Night calls are where a plumbing company makes or loses money. Your receptionist sorts them with your rules, usually like this:</p>"
+  '<div class="table-wrap"><table style="min-width:560px"><thead><tr><th scope="col">Goes out tonight</th><th scope="col">Booked for the morning</th></tr></thead><tbody>'
+  '<tr><td>Active leak or burst pipe the caller cannot stop</td><td>Dripping tap or running toilet</td></tr>'
+  '<tr><td>Sewage backing up into the home</td><td>Slow drain in one fixture</td></tr>'
+  '<tr><td>No water to the whole property</td><td>Low pressure at one tap</td></tr>'
+  '<tr><td>Water heater leaking onto the floor</td><td>Water heater replacement quote</td></tr>'
+  "</tbody></table></div>"
+  "<p class=\"mt-s\">For every call that goes out, the caller is first walked to the shutoff valve, hears your after-hours fee and gets a time window. Calls that wait are booked into the first open slot, so nobody has to call back.</p>"),
+ ("Plumbing answering service or plumbing dispatcher?",
+  "<p>A plumbing answering service answers calls and books jobs. A plumbing dispatcher also runs the board: who goes to which job, which truck has the drain machine or the camera, and when the customer hears the plumber is on the way. Many plumbing companies start with answering and add <a href=\"/services/dispatch/\">outsourced dispatch</a> once they have three or more plumbers on the road. With Top Dispatch both can be the same dedicated person.</p>"),
+],
 "hvac-answering-service": [
+ ("After-hours HVAC answering service",
+  "<p>An after-hours HVAC answering service picks up when the office is closed and decides, by your rules, which calls go to the on-call technician tonight. Most HVAC companies send out no-heat calls below a set indoor temperature, no-cool calls with an elderly or unwell occupant during a heat wave, and water leaking from an indoor unit. Gas smells follow a safety script first: leave the home and call the gas utility or 911.</p>"
+  "<p>Everything else, from tune-ups to replacement quotes, is booked into the next open slot with a confirmation text. You get one summary in the morning, and your on-call tech is woken only for calls that need them. See how nights run on our <a href=\"/services/after-hours-answering/\">after-hours answering</a> page.</p>"),
+ ("HVAC answering service or HVAC dispatcher?",
+  "<p>An HVAC answering service answers and books calls. An HVAC dispatcher also assigns jobs to technicians, matches skills to equipment (heat pumps, boilers, commercial rooftop units) and reshuffles the day when a job runs long. Growing HVAC companies often add <a href=\"/services/dispatch/\">outsourced dispatch</a> once the owner spends part of every day rearranging the schedule.</p>"),
  ("Maintenance agreements: booking and renewals",
   "<p>Maintenance agreements smooth out HVAC revenue between heat waves and cold snaps. Your receptionist books members' spring cooling and fall heating tune-ups, offers the agreement on every repair call using your approved wording, and calls members whose agreement is about to lapse. Members are flagged in your software so they get the priority service your agreement promises.</p>"),
  ("Peak-season surge plan",

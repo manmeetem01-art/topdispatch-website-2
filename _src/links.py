@@ -61,6 +61,14 @@ PAGE_SOURCES = {
 # phrase -> target. Longer / more specific phrases first. Matched case-insensitively, whole words,
 # first occurrence only, never inside headings or existing links, never to the current page.
 LINK_MAP = [
+ ("HVAC answering service", "/industries/hvac-answering-service/"),
+ ("answering service for HVAC", "/industries/hvac-answering-service/"),
+ ("plumbing answering service", "/industries/plumbing-answering-service/"),
+ ("answering service for plumbers", "/industries/plumbing-answering-service/"),
+ ("construction answering service", "/industries/contractor-answering-service/"),
+ ("contractor answering service", "/industries/contractor-answering-service/"),
+ ("dispatch answering service", "/services/dispatch/"),
+ ("outsourced dispatch", "/services/dispatch/"),
  ("24/7 answering service", "/answering-service/"),
  ("answering service", "/answering-service/"),
  ("outsourced call center", "/call-center-services/"),

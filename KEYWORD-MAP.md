@@ -28,7 +28,7 @@ Sources: Google Search Console (28 Oct - 15 Dec 2026), Ahrefs US volumes (Dec 20
 | `/guides/ai-receptionist-vs-human-receptionist/` | ai receptionist vs human receptionist | should i hire a receptionist or use ai, ai receptionist |
 | `/guides/how-to-hire-a-virtual-receptionist/` | how to hire a virtual receptionist | hire a virtual receptionist, virtual receptionist checklist |
 | `/services/virtual-receptionist/` | virtual receptionist for small business | virtual receptionist, outsource receptionist, remote receptionist service |
-| `/services/dispatch/` | outsourced dispatch services | hvac dispatcher, plumbing dispatcher, technician dispatch service, remote dispatcher |
+| `/services/dispatch/` | outsourced dispatch services | hvac dispatcher, plumbing dispatcher, technician dispatch service, remote dispatcher, dispatch answering service, after hours dispatch service, hvac dispatch service, plumbing dispatch service |
 | `/services/after-hours-answering/` | after hours answering service | after hours dispatch service, after hours call answering, night answering service |
 | `/services/appointment-setting/` | appointment setting services | outbound appointment setting, appointment booking service, estimate follow up |
 | `/services/cold-calling/` | cold calling services | outbound calling services, lead generation calls, customer reactivation calls |
