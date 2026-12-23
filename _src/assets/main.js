@@ -24,6 +24,24 @@
     run();
   }
 
+  // Answering service cost calculator
+  var cc = document.querySelector('[data-costcalc]');
+  if (cc) {
+    var g = function (n) { return Number(cc.querySelector('[name="' + n + '"]').value) || 0; };
+    var usd = function (v) { return '$' + Math.round(v).toLocaleString('en-US'); };
+    var runCost = function () {
+      var perMin = g('calls') * g('mins') * g('ppm');
+      var perCall = g('calls') * g('ppc');
+      var jobs = g('jobs');
+      cc.querySelector('[data-ppm-out]').textContent = usd(perMin);
+      cc.querySelector('[data-ppc-out]').textContent = usd(perCall);
+      cc.querySelector('[data-cpj-out]').textContent = jobs ? usd(perMin / jobs) : '-';
+      cc.querySelector('[data-cpj2-out]').textContent = jobs ? usd(perCall / jobs) : '-';
+    };
+    cc.addEventListener('input', runCost);
+    runCost();
+  }
+
   // Analytics: count phone-number taps as call leads (Vercel Web Analytics custom event).
   document.addEventListener('click', function (e) {
     var a = e.target.closest && e.target.closest('a[href^="tel:"]');
