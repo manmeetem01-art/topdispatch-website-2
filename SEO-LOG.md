@@ -128,3 +128,10 @@
 - Internal links in: "Construction answering service" anchor on all 13 other industry pages (Other Trades row) + in-text link on roofing page.
 - Live check OK (200, title, new sections render). Google indexing requested.
 - Next: page plan row 2 (/answering-service: 24/7 + emergency).
+
+## 2026-12-23: page plan row 2 (/answering-service)
+- /answering-service now ~2,200 words, 15 FAQs. New sections: "Emergency calls by trade" (table built from deep_industries emerg rules, 9 trades, each linked with "<Trade> answering service" anchor, incl. HVAC + plumbing for row 3), "A night on a 24 hour answering service" (6pm handover to 7am summary, escalation ladder), "Temporary, seasonal and overflow answering" (month to month, 48-72h setup, honest note that a single weekend suits a shared service).
+- 5 new FAQs from GSC wording: 24 hour vs 24/7, live answering service, temporary answering service, on-call tech no answer, emergency calls by trade.
+- Keywords: primary 24/7 answering service; secondary emergency answering service, 24 hour answering service, live answering service, 24 hour phone answering service, temporary answering service.
+- Live check OK (200, sections render). Google indexing requested.
+- Next: row 3 (HVAC + plumbing exact-anchor links, after-hours HVAC section) and row 4 (/services/dispatch).
