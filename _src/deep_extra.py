@@ -217,6 +217,32 @@ SVC_EXTRA = {
   '<tr><th scope="row">Cost model</th><td>Free, but lost jobs</td><td>Your sleep</td><td>Per minute or call, plus surcharges</td><td class="us">Flat monthly fee</td></tr>'
   '</tbody></table></div>'
   '<p>For prices across the market, see our <a href="/guides/answering-service-cost/">answering service cost guide</a>.</p>'),
+ ("How much does an after hours answering service cost?",
+  "<p>Most shared answering services sell minute or call bundles and add charges for the hours you need most. Published 2026 list prices put live answering at about $99 to $395 a month for 50 to 100 minutes and $8.50 to $11.50 per call, with overage commonly $1.49 to $5.40 a minute (<a href=\"https://www.oncehub.com/blog/answering-service-cost\" rel=\"noopener\" target=\"_blank\">OnceHub, December 2026</a>). Night, weekend and holiday surcharges are common on top, so ask for them in writing.</p>"
+  "<p>A dedicated after hours receptionist is priced differently: a flat monthly fee for the hours you choose, with no per-minute meter. The way to compare the two is cost per booked night job. As a worked example: if you get 60 after-hours calls a month and 15 of them are real jobs, a plan that costs $600 is $40 per booked job. One emergency repair usually covers that several times over. Run your own numbers in our <a href=\"/guides/answering-service-cost/\">answering service cost guide</a>, which has a calculator.</p>"),
+ ("Choosing your coverage window: evenings, overnight, weekends and holidays",
+  "<p>After hours means different things to different businesses. Pick the windows where you are actually losing calls:</p>"
+  '<div class="table-wrap"><table style="min-width:520px"><thead><tr><th scope="col">Window</th><th scope="col">Typical calls</th><th scope="col">Who usually needs it</th></tr></thead><tbody>'
+  '<tr><th scope="row">Evenings (close to about 10 p.m.)</th><td>Homeowners calling after work, quote requests, next-day bookings</td><td>Almost every home service business</td></tr>'
+  '<tr><th scope="row">Overnight</th><td>Leaks, no heat, lockouts, alarms, doors stuck open</td><td>Emergency trades: plumbing, HVAC, locksmith, restoration, garage door</td></tr>'
+  '<tr><th scope="row">Weekends</th><td>A mix of emergencies and people planning projects</td><td>Trades with weekend on-call, and remodelers and roofers who get estimate requests</td></tr>'
+  '<tr><th scope="row">Public holidays</th><td>Holiday-load failures: heating, drains, garbage disposals</td><td>Plumbers and HVAC above all</td></tr>'
+  '<tr><th scope="row">Storm and peak-season surges</th><td>Many calls at once, mostly urgent</td><td>Roofing, HVAC in heat waves, restoration</td></tr>'
+  '</tbody></table></div>'
+  "<p class=\"mt-s\">Many owners start with evenings and weekends, then add overnight once they see how many night emergencies were going to voicemail. If you want every hour covered, see our <a href=\"/answering-service/\">24/7 answering service</a>.</p>"),
+ ("How to forward your calls after hours",
+  "<p>You keep your business number. Calls reach your after hours receptionist in one of three ways, and we help you test whichever you use:</p>"
+  "<ul><li><strong>Scheduled forwarding in your phone system.</strong> Most business VoIP systems let you set office hours, and calls outside them ring the after hours line automatically. This is the cleanest setup.</li>"
+  "<li><strong>No-answer or busy forwarding.</strong> Calls ring your office first and roll over if nobody picks up within a set number of rings. Good for overflow during the day as well as at night.</li>"
+  "<li><strong>Manual forwarding.</strong> You switch forwarding on when you leave and off in the morning. It works, but it is the one most often forgotten, so we only recommend it as a stopgap.</li></ul>"
+  "<p>Whichever you choose, make three test calls before your first live night: one emergency, one routine request and one caller outside your area.</p>"),
+ ("What your morning report looks like",
+  "<p>The value of an after hours answering service shows up at 7 a.m. Instead of a pile of voicemails, you get one summary. A sample, with invented names:</p>"
+  "<ul><li><strong>9:42 p.m.</strong> Water heater leaking into garage, Oak Street. Emergency fee quoted and accepted. On-call tech paged 9:45, called customer 9:51. Job in software.</li>"
+  "<li><strong>11:15 p.m.</strong> Quote request for a new furnace. Booked estimate for Thursday 10 a.m.</li>"
+  "<li><strong>2:08 a.m.</strong> No heat, house at 58°F, no vulnerable occupants. Customer chose first slot in the morning over the emergency fee. Booked 8 a.m.</li>"
+  "<li><strong>6:30 a.m.</strong> Caller outside service area. Declined politely, logged.</li></ul>"
+  "<p>Each entry is also a job or note in your own software, so nothing depends on someone reading an email.</p>"),
  ("Template: write your after hours rules in ten minutes",
   "<p>Your after hours answering service is only as good as the rules it follows. Fill in these lines and send them to us during onboarding:</p>"
   "<ol><li><strong>Always an emergency:</strong> e.g. active leak, no heat below 55°F with someone vulnerable at home, no power to the whole home, child locked in a car.</li>"

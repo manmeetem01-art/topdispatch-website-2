@@ -181,3 +181,8 @@
 ## 2026-12-23: technical fixes from audit
 - 301 redirects from every flat file URL to its clean URL (e.g. /industries-hvac-answering-service -> /industries/hvac-answering-service), 31 redirects generated in flatten.py from the rewrite list. Clean URLs still served via rewrites (redirects only match the incoming URL).
 - 404 page: robots noindex,follow (was index).
+
+## 2026-12-23: /services/after-hours-answering (biggest untapped keyword)
+- Ahrefs US: "after hours answering service" 2,300/mo, KD 7 (largest volume of any keyword we target), but the page was not in GSC's top pages. Other volumes checked: answering service for small business 1,400 (KD 20), answering service for plumbers 250 (KD 2), dispatch software for small business 250 (KD 15).
+- Page deepened 1,647 -> ~2,400 words, 8 -> 12 FAQs. New sections: after hours answering service cost (OnceHub Dec 2026 ranges, surcharges, cost-per-booked-night-job worked example), coverage windows table (evenings, overnight, weekends, holidays, storm surges), how to forward calls after hours (scheduled, no-answer/busy, manual), sample morning report. FAQs: cost, what counts as after hours, keep your number, worth it for a small business. Source + OnceHub.
+- Exact-anchor links "after hours answering service": all 14 industry pages, /answering-service, AI vs human guide; LINK_MAP now prefers the full phrase. 19 pages carry the exact anchor.

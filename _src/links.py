@@ -22,7 +22,7 @@ JOBBER = ("Jobber", "https://www.getjobber.com/")
 SERVICE_SOURCES = {
  "virtual-receptionist": [BLS_RECEP, HCP, ST],
  "dispatch": [ST, HCP, JOBBER],
- "after-hours-answering": [CPSC_CO, NFPA, BLS_RECEP],
+ "after-hours-answering": [CPSC_CO, NFPA, BLS_RECEP, ("OnceHub: Answering service cost in 2026 (prices checked December 2026)","https://www.oncehub.com/blog/answering-service-cost")],
  "appointment-setting": [JOBBER, HCP, ST],
  "cold-calling": [FTC_TSR, DNC, FCC_CALLS],
  "back-office-support": [SBA_FIN, IRS_SB],
@@ -75,6 +75,8 @@ LINK_MAP = [
  ("outsourced call center", "/call-center-services/"),
  ("call center", "/call-center-services/"),
  ("virtual receptionist", "/services/virtual-receptionist/"),
+ ("after hours answering service", "/services/after-hours-answering/"),
+ ("after-hours answering service", "/services/after-hours-answering/"),
  ("after-hours", "/services/after-hours-answering/"),
  ("after hours", "/services/after-hours-answering/"),
  ("on-call", "/services/after-hours-answering/"),
