@@ -165,3 +165,4 @@
 - Sources: OnceHub, BLS, FCC 24-17 declaratory ruling (AI voices under TCPA), FCC robocalls guide.
 - Internal links in: /services/virtual-receptionist (new in-text link); already linked from home, pricing and 5 guides.
 - Next: how-to-hire guide (~930 words, 0 FAQs) is the last thin guide; then garage door (1,345) and security alarm (1,242, pos 29 for "security answering service").
+- Live check OK (200, title, 13 H2 sections, 1 H1). Page already indexed; Request indexing: quota exceeded today (retry tomorrow with roofing + /services/virtual-receptionist).
