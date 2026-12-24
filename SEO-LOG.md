@@ -210,3 +210,11 @@
 - NEW /answering-service/orlando (1,580 words): 407/689 (2019)/321, Orange/Seminole/Osceola/Lake, property managers + short-term rental owners as callers, storms (Ian/Nicole 2022, Milton 2024, afternoon thunderstorms), new subdivisions + builder warranty calls, DBPR licensing.
 - Keywords: primary "answering service in tampa/orlando"; secondary "24/7 answering service for <city>", "answering service for <city> contractors". Tampa <-> Orlando cross-linked; footer Cities + industry-page city rows pick them up automatically (48 inbound each).
 - Live check OK (Tampa + Orlando 200, title, H1, byline, form). Bing URL Submission: 18 URLs (Tampa, Orlando + pages updated 23 Dec). Google: Tampa + Orlando one-shot scheduled task 2026-12-25 14:07 IST (24 Dec quota goes to the 10 pages updated 23 Dec).
+
+## 2026-12-24 (2) — Denver + Austin city pages
+- New: /answering-service/denver/ (primary "answering service in denver", Ahrefs US 150/mo) and /answering-service/austin/ (primary "answering service in austin", 150/mo). Secondaries: "24/7 answering service for <city>", "answering service for <city> contractors".
+- Denver local detail: 303/720/983 overlay (983 live June 17, 2022), Front Range hail season mid-April to mid-August, winter no-heat/frozen pipes, Colorado licensing split (DORA for plumbers/electricians; HVAC, roofing, GC licensed locally, Denver CPD).
+- Austin local detail: 512/737 (737 overlay July 2013), "Flash Flood Alley" spring storms, Jan–Feb 2023 ice storm (Austin Energy restored 373,000+ customers), Feb 2021 storm, summer AC triage, TDLR/TSBPE, sample call script.
+- Sources cited on page (denvergov.org, DORA, Denver7, NWS, austintexas.gov, TDLR, TSBPE). Auto-linked from /answering-service, footer Cities and all 14 industry pages (50 inbound each).
+- Indexing: Bing submitted; Google scheduled for Dec 26 (Dec 24/25 quota already used by other scheduled tasks).
+- Next: Los Angeles / Chicago / Las Vegas / Houston city pages, or a "how to choose an answering service" guide (150/mo).

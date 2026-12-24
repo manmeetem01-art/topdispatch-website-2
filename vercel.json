@@ -123,8 +123,16 @@
    "destination": "/answering-service-phoenix"
   },
   {
+   "source": "/answering-service/denver",
+   "destination": "/answering-service-denver"
+  },
+  {
    "source": "/answering-service/tampa",
    "destination": "/answering-service-tampa"
+  },
+  {
+   "source": "/answering-service/austin",
+   "destination": "/answering-service-austin"
   },
   {
    "source": "/answering-service/atlanta",
@@ -328,8 +336,18 @@
    "permanent": true
   },
   {
+   "source": "/answering-service-denver",
+   "destination": "/answering-service/denver",
+   "permanent": true
+  },
+  {
    "source": "/answering-service-tampa",
    "destination": "/answering-service/tampa",
+   "permanent": true
+  },
+  {
+   "source": "/answering-service-austin",
+   "destination": "/answering-service/austin",
    "permanent": true
   },
   {

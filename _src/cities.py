@@ -282,4 +282,118 @@ CITIES = [
            ("Florida Climate Center (FSU): hurricanes and season peak","https://climatecenter.fsu.edu/topics/hurricanes"),
            ("Spectrum News 13: Helene and Milton recovery in Central Florida","https://spectrumlocalnews.com/orlando/news/2025/03/26/helene-and-milton-path-to-recovery"),
            ("WUSF: 689 overlay for 407 and 321","https://www.wusf.org/news/2019-11-05/an-additional-area-code-for-tampa-it-could-be-coming")]),
+ dict(slug="denver", city="Denver", state="CO", state_name="Colorado",
+  title="Answering Service Denver CO for Home Services | Top Dispatch",
+  meta="A live answering service for Denver metro home service businesses: 303, 720 and 983 calls answered in your name, jobs booked, hail and cold-snap surges handled.",
+  lead="Live answering and dispatch for HVAC, plumbing, electrical, roofing and other home service companies across Denver, Aurora, Lakewood, Boulder and the rest of the Front Range.",
+  answer="Top Dispatch is a live answering service for Denver home service businesses. A dedicated receptionist answers your Denver number in your company name on Mountain time, checks the caller is in your metro service area, books the job in your software and follows your rules for hailstorms, no-heat calls and frozen pipes.",
+  blurb="Need an answering service in Denver? Top Dispatch gives Denver HVAC, plumbing, electrical and roofing companies a dedicated receptionist who answers every call live. As a 24/7 answering service for Denver, we plan for hail season and winter cold snaps, and we work as an answering service for Denver contractors that need storm leads and no-heat calls handled, not left on voicemail.",
+  sections=[
+   ("Why Denver home service companies miss calls",
+    "<p>The Denver metro stretches from Boulder and Longmont in the north to Castle Rock in the south and Aurora in the east, with foothill communities to the west. A single company can spend half its day on I-25, I-70 and C-470 between jobs, and techs in attics and crawl spaces can't take calls.</p>"
+    "<p>When a homeowner's furnace quits on a cold night, or hail has just shredded their roof, they call the first company that answers. A live answering service makes that your company: someone picks up, confirms you cover their area and books the visit before they move on.</p>"),
+   ("303, 720 and 983: one metro market",
+    "<p>Denver-area numbers start with <strong>303</strong>, <strong>720</strong> or <strong>983</strong>. 720 was added as an overlay in 1998, and 983 was activated on June 17, 2022, for the same area, covering cities such as Aurora, Boulder, Lakewood, Littleton, Thornton, Westminster and Castle Rock. Ten-digit dialing is standard.</p>"
+    "<p>You keep every number you already have and forward them to your receptionist, who answers in your company name whichever number the customer dialed.</p>"),
+   ("Checking the metro service area",
+    "<p>Denver callers give a city or neighborhood: Highlands Ranch, Arvada, Parker, Broomfield, Wheat Ridge, Englewood. Your receptionist works from your own list of cities, ZIP codes and counties (Denver, Arapahoe, Jefferson, Adams, Douglas, Boulder, Broomfield) so out-of-area callers get a polite answer and in-area callers get a booking.</p>"
+    "<p>If you charge more for mountain or far-suburb jobs, or skip certain areas in winter, that goes in the script.</p>"),
+   ("Hail season and your phone lines",
+    "<p>The Front Range sits in what meteorologists call hail alley. A typical hail season runs from mid-April to mid-August, and the Denver metro has a long history of costly hailstorms.</p>"
+    "<ul><li><strong>The morning after:</strong> roofing companies get a flood of inspection requests. Your receptionist books inspections by area so estimators aren't crossing town, and records insurance claim details.</li>"
+    "<li><strong>HVAC and solar calls:</strong> hail damages condenser fins, rooftop units and panels. Callers are asked what they can see so the right tech goes out.</li>"
+    "<li><strong>Storm-chaser worries:</strong> homeowners are cautious after big storms. Your receptionist gives your company details, license information and a clear next step, which builds trust on the first call.</li></ul>"),
+   ("Winter cold snaps",
+    "<p>Denver winters bring snow and sharp cold snaps. A furnace failure in freezing weather is an emergency, especially for elderly residents or families with young children, and burst pipes follow quickly when heat is lost.</p>"
+    "<p>Your receptionist asks about indoor temperature, vulnerable occupants and any water leaks, tells callers how to shut off water at the main if a pipe has burst, and pages your on-call tech under your rules. Many Denver clients add overnight cover through our <a href=\"/services/after-hours-answering/\">after hours answering service</a> for the winter months.</p>"),
+   ("Colorado licensing questions on the phone",
+    "<p>Colorado is unusual. The state licenses plumbers and electricians through the Department of Regulatory Agencies (DORA), but general contractors, roofers and HVAC contractors are licensed by cities and counties instead. In Denver, contractor licensing runs through the city's Community Planning and Development department.</p>"
+    "<p>Your receptionist gives the state or city license details you provide and doesn't make claims about licensing, insurance or permits beyond what you've approved.</p>"),
+   ("Which Denver trades we answer for",
+    "<ul><li><a href=\"/industries/roofing-answering-service/\">Roofing answering service</a>: hail inspections booked by area, insurance claim details.</li>"
+    "<li><a href=\"/industries/hvac-answering-service/\">HVAC answering service</a>: no-heat triage, hail-damaged condensers, maintenance agreements.</li>"
+    "<li><a href=\"/industries/plumbing-answering-service/\">Plumbing answering service</a>: frozen and burst pipes, water heaters, shutoff guidance.</li>"
+    "<li><a href=\"/industries/electrician-answering-service/\">Electrician answering service</a>: outages, panels, EV chargers.</li>"
+    "<li><a href=\"/industries/garage-door-answering-service/\">Garage door</a>, <a href=\"/industries/landscaping-answering-service/\">landscaping and snow removal</a>, <a href=\"/industries/contractor-answering-service/\">contractors</a> and <a href=\"/industries/\">more</a>.</li></ul>"),
+   ("How it works for a Denver business",
+    "<ol><li><strong>Tell us your hours, trades and metro service area.</strong></li>"
+    "<li><strong>Meet your receptionist</strong> and interview them before you commit.</li>"
+    "<li><strong>We write your script together</strong>, including hail-season and cold-snap rules.</li>"
+    "<li><strong>Forward your 303, 720 or 983 numbers.</strong> Most clients are live in 48 to 72 hours.</li>"
+    "<li><strong>Review the first week</strong> using daily call summaries.</li></ol>"
+    "<p>Pricing is a flat monthly fee. See <a href=\"/pricing/\">pricing</a> or our <a href=\"/guides/answering-service-cost/\">answering service cost guide</a>. Other cities: <a href=\"/answering-service/phoenix/\">Phoenix</a> and <a href=\"/answering-service/dallas/\">Dallas</a>.</p>"),
+  ],
+  faqs=[
+   ("Do you have an answering service in Denver?","Yes. Top Dispatch answers calls for Denver metro home service businesses. Your receptionist works remotely, answers your existing number in your company name and works on Mountain time."),
+   ("Can I keep my 303 or 720 number?","Yes. You keep every number you have, whether 303, 720 or 983, and forward calls to your receptionist. Customers keep dialing the same local number."),
+   ("Can you handle hailstorm call surges?","Yes. We agree a plan in advance: how inspections are booked by area, what details to record for insurance claims, and when to start a waitlist so every caller gets a clear next step."),
+   ("How do you handle no-heat calls in winter?","Your receptionist asks about indoor temperature, vulnerable occupants and leaks, gives shutoff guidance for burst pipes and pages your on-call tech under your rules."),
+   ("Is the receptionist based in Denver?","No. Top Dispatch receptionists are based in the Philippines and work your Mountain-time hours. They're trained on your trade, prices and Denver service area before going live."),
+   ("Can you answer questions about Colorado and Denver licenses?","Your receptionist can share the DORA or city license details you provide. They don't make claims you haven't approved."),
+   ("How much does an answering service cost in Denver?","Top Dispatch charges a flat monthly fee for a dedicated receptionist on the hours you need, with no per-minute charges or setup fee. Market prices are in our answering service cost guide."),
+   ("What trades do you support in Denver?","Roofing, HVAC, plumbing, electrical, garage door, landscaping and snow removal, contractors and more, each with its own intake script."),
+  ],
+  sources=[("City and County of Denver: Contractor Licensing","https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Community-Planning-and-Development/Contractor-Licensing"),
+           ("Colorado DORA: new 983 area code for the 303/720 region","https://dora.colorado.gov/press-release/new-983-area-code-is-coming-to-the-303/720-region-in-the-greater-denver-area"),
+           ("Denver7: Colorado hail season, what you need to know","https://www.denver7.com/news/local-news/colorado-hail-season-what-you-need-to-know"),
+           ("NWS Boulder: Front Range hail events","https://www.weather.gov/pub/2018_SummerHailStorms")]),
+ dict(slug="austin", city="Austin", state="TX", state_name="Texas",
+  title="Answering Service Austin TX for Home Services | Top Dispatch",
+  meta="A live answering service for Austin and Central Texas home service businesses: 512 and 737 calls answered in your name, jobs booked, storm and outage surges handled.",
+  lead="Live answering and dispatch for HVAC, plumbing, electrical, roofing and other home service companies across Austin, Round Rock, Cedar Park, Georgetown, Kyle and San Marcos.",
+  answer="Top Dispatch is a live answering service for Austin home service businesses. A dedicated receptionist answers your Austin number in your company name on Central time, checks the caller is in your Central Texas service area, books the job in your software and follows your storm plan for flash floods, hail, heat and ice.",
+  blurb="Searching for an answering service in Austin? Top Dispatch gives Austin HVAC, plumbing, electrical and roofing companies a dedicated receptionist who answers every call live. As a 24/7 answering service for Austin, we're ready for summer heat, spring storms and winter ice, and we work as an answering service for Austin contractors that need emergencies triaged and jobs booked across a fast-growing metro.",
+  sections=[
+   ("Why Austin home service companies miss calls",
+    "<p>Austin has grown fast in every direction: Round Rock, Georgetown and Leander to the north, Pflugerville and Manor to the east, Kyle, Buda and San Marcos down I-35. Techs lose hours to traffic on I-35, MoPac and SH 130, and owners are often on jobs themselves when the phone rings.</p>"
+    "<p>New residents also search for every service from scratch, so a missed call goes to the next company in the results. A live answering service picks up, checks the area, quotes your service fee and books the visit.</p>"),
+   ("512 and 737: who's calling",
+    "<p>Austin-area numbers start with <strong>512</strong> or <strong>737</strong>. 737 was introduced as an overlay of 512 in July 2013, covering the same counties, including Travis, Williamson, Hays, Bastrop, Caldwell and Burnet. Ten-digit dialing is standard.</p>"
+    "<p>You keep every number you have and forward them to your receptionist, who answers in your company name.</p>"),
+   ("Flash Flood Alley and spring storms",
+    "<p>The City of Austin describes Central Texas as Flash Flood Alley. Spring brings thunderstorms, hail, straight-line winds and the risk of tornadoes, and flash flooding can follow heavy rain quickly. For home service companies that means roof leaks, water in homes and garages, tree damage and power problems, often all on the same evening.</p>"
+    "<p>Your script covers what to tell callers about safety, which calls go to the on-call tech now, which go on a priority list for the morning, and what details to record for insurance claims.</p>"),
+   ("Ice storms and outages",
+    "<p>Austin winters are usually mild, but ice can be severe when it comes. The ice storm that began at the end of January 2023 brought down trees and power lines across the city, and Austin Energy restored power to more than 373,000 customers in what it called the largest restoration operation in its history. Two years earlier, the February 2021 winter storm left millions of Texans without power.</p>"
+    "<p>Events like these bring no-heat calls, frozen and burst pipes, tree damage to roofs and generator questions all at once. Your receptionist follows your rules for who gets seen first and what to tell everyone else.</p>"),
+   ("Summer heat",
+    "<p>Long Central Texas summers put heavy load on AC systems. Your receptionist asks about indoor temperature, elderly residents, babies, medical needs and pets, and flags those calls for priority dispatch. In spring, they run maintenance-agreement and tune-up bookings so systems are checked before the heat arrives.</p>"),
+   ("Texas licensing questions on the phone",
+    "<p>In Texas, air conditioning and refrigeration contractors and electricians are licensed by the Texas Department of Licensing and Regulation (TDLR), and plumbers by the Texas State Board of Plumbing Examiners (TSBPE). Your receptionist gives the license details you provide and can point callers to the state license lookups, without making claims you haven't approved.</p>"),
+   ("What a booked Austin call sounds like",
+    "<p>Here is a typical evening call for an Austin HVAC company, using the script you approve:</p>"
+    "<ol><li><strong>Greeting:</strong> \"Thanks for calling [Your Company], this is Ana. How can I help?\"</li>"
+    "<li><strong>Problem and urgency:</strong> the AC is blowing warm air and the house is at 86 degrees. Ana asks whether anyone at home is elderly, very young or unwell.</li>"
+    "<li><strong>Service area:</strong> the caller is in Pflugerville, which is on your list, so Ana moves on.</li>"
+    "<li><strong>Details:</strong> name, address, best callback number, system age if known, and whether the breaker has tripped.</li>"
+    "<li><strong>Booking:</strong> Ana quotes your after-hours fee, books the first slot or pages the on-call tech under your rules, and confirms by text if your software supports it.</li></ol>"
+    "<p>The call is logged in your field service software, and the summary lands in your inbox before your tech calls back.</p>"),
+   ("Which Austin trades we answer for",
+    "<ul><li><a href=\"/industries/hvac-answering-service/\">HVAC answering service</a>: no-cool triage, maintenance agreements, ice-storm no-heat calls.</li>"
+    "<li><a href=\"/industries/plumbing-answering-service/\">Plumbing answering service</a>: burst pipes, water heaters, slab leaks, shutoff guidance.</li>"
+    "<li><a href=\"/industries/roofing-answering-service/\">Roofing answering service</a>: hail and storm inspections, insurance claim details.</li>"
+    "<li><a href=\"/industries/electrician-answering-service/\">Electrician answering service</a>: outages, generators, panels and EV chargers.</li>"
+    "<li><a href=\"/industries/pest-control-answering-service/\">Pest control</a>, <a href=\"/industries/landscaping-answering-service/\">landscaping</a>, <a href=\"/industries/contractor-answering-service/\">contractors</a> and <a href=\"/industries/\">more</a>.</li></ul>"),
+   ("How it works for an Austin business",
+    "<ol><li><strong>Tell us your hours, trades and Central Texas service area.</strong></li>"
+    "<li><strong>Meet your receptionist</strong> and interview them before you commit.</li>"
+    "<li><strong>We write your script together</strong>, including storm, heat and ice rules.</li>"
+    "<li><strong>Forward your 512 or 737 numbers.</strong> Most clients are live in 48 to 72 hours.</li>"
+    "<li><strong>Review the first week</strong> using daily call summaries.</li></ol>"
+    "<p>Pricing is a flat monthly fee. See <a href=\"/pricing/\">pricing</a> or our <a href=\"/guides/answering-service-cost/\">answering service cost guide</a>. Also in Texas: <a href=\"/answering-service/dallas/\">Dallas answering service</a>.</p>"),
+  ],
+  faqs=[
+   ("Do you have an answering service in Austin?","Yes. Top Dispatch answers calls for Austin and Central Texas home service businesses. Your receptionist works remotely, answers your existing number in your company name and works on Central time."),
+   ("Can I keep my 512 number?","Yes. You keep every number you have, whether 512 or 737, and forward calls to your receptionist. Customers keep dialing the same local number."),
+   ("How do you handle flash flood and storm nights?","We agree a storm plan with you in advance: safety advice for callers, which calls go to the on-call tech, which go on a morning priority list, and what to record for insurance claims."),
+   ("What about ice storms and power outages?","Your receptionist follows your rules for no-heat, burst-pipe and storm-damage calls, gives shutoff guidance and runs a priority list when calls outnumber crews."),
+   ("Do you cover the whole Austin metro?","We follow your service area. Give us your cities, ZIP codes or counties, and your receptionist books only jobs inside them."),
+   ("Is the receptionist based in Austin?","No. Top Dispatch receptionists are based in the Philippines and work your Central-time hours. They're trained on your trade, prices and Austin service area before going live."),
+   ("Can you answer questions about Texas licenses?","Your receptionist can share the license details you provide and point callers to the TDLR or TSBPE license lookups. They don't make claims you haven't approved."),
+   ("How much does an answering service cost in Austin?","Top Dispatch charges a flat monthly fee for a dedicated receptionist on the hours you need, with no per-minute charges or setup fee. Market prices are in our answering service cost guide."),
+  ],
+  sources=[("City of Austin: Central Texas vulnerable to severe weather and flooding","https://www.austintexas.gov/news/central-texas-vulnerable-severe-weather-flooding"),
+           ("City of Austin: Austin Energy restores power after 2023 ice storm","https://austintexas.gov/node/88578"),
+           ("TDLR: Air Conditioning and Refrigeration contractor licensing","https://www.tdlr.texas.gov/acr/contractor-apply.htm"),
+           ("Texas State Board of Plumbing Examiners","https://tsbpe.texas.gov/")]),
 ]
