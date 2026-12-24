@@ -203,3 +203,9 @@
 - All 14 industry pages: new row "<Trade> Answering Service by City" linking each city page with trade + city anchors (e.g. "HVAC answering service in Atlanta, GA").
 - Each city page now has ~46 internal links in (was 2-6). New cities added to _src/cities.py get these links automatically.
 - Live check OK (city row + footer Cities). Google indexing for the 10 pages updated 23 Dec (after-hours, roofing, VR, AI guide, how-to-hire, security, garage door, cleaning, landscaping, med spa): one-shot scheduled task 2026-12-24 14:07 IST.
+
+## 2026-12-24: city pages Tampa + Orlando
+- Ahrefs US (24 Dec): answering service tampa 200, orlando 200, denver 150, austin 150, los angeles 100, chicago 90, las vegas 90, houston 90 (KD 31); trade+city terms (e.g. hvac answering service atlanta) = 0, so no trade+city pages. "answering service vs call center" 200/KD 0 already covered in best-for-small-business guide.
+- NEW /answering-service/tampa (1,620 words): 813 + 656 overlay (Feb 2022), 727 Pinellas, Hillsborough/Pinellas/Pasco service-area check, hurricane season Jun 1-Nov 30 (peak mid-Aug to late Oct), Helene + Milton 2024, long AC season, DBPR CILB certified vs registered + Electrical Contractors' Licensing Board.
+- NEW /answering-service/orlando (1,580 words): 407/689 (2019)/321, Orange/Seminole/Osceola/Lake, property managers + short-term rental owners as callers, storms (Ian/Nicole 2022, Milton 2024, afternoon thunderstorms), new subdivisions + builder warranty calls, DBPR licensing.
+- Keywords: primary "answering service in tampa/orlando"; secondary "24/7 answering service for <city>", "answering service for <city> contractors". Tampa <-> Orlando cross-linked; footer Cities + industry-page city rows pick them up automatically (48 inbound each).

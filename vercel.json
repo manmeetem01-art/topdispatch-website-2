@@ -123,8 +123,16 @@
    "destination": "/answering-service-phoenix"
   },
   {
+   "source": "/answering-service/tampa",
+   "destination": "/answering-service-tampa"
+  },
+  {
    "source": "/answering-service/atlanta",
    "destination": "/answering-service-atlanta"
+  },
+  {
+   "source": "/answering-service/orlando",
+   "destination": "/answering-service-orlando"
   }
  ],
  "redirects": [
@@ -320,8 +328,18 @@
    "permanent": true
   },
   {
+   "source": "/answering-service-tampa",
+   "destination": "/answering-service/tampa",
+   "permanent": true
+  },
+  {
    "source": "/answering-service-atlanta",
    "destination": "/answering-service/atlanta",
+   "permanent": true
+  },
+  {
+   "source": "/answering-service-orlando",
+   "destination": "/answering-service/orlando",
    "permanent": true
   }
  ],

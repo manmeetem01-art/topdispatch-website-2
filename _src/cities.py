@@ -172,4 +172,114 @@ CITIES = [
            ("NWS Phoenix: 2023 monsoon season review","https://www.weather.gov/psr/2023MonsoonSeasonReview"),
            ("NPR: Phoenix ends 31-day streak of highs at or above 110 degrees","https://www.npr.org/2023/08/01/1191238086/phoenix-ends-31-day-streak-of-highs-at-or-above-110-degrees-by-reaching-108"),
            ("Arizona Corporation Commission: 480, 602 and 623 area codes","https://azcc.gov/utilities/telephone/all-about-area-codes")]),
+ dict(slug="tampa", city="Tampa", state="FL", state_name="Florida",
+  title="Answering Service Tampa FL for Home Services | Top Dispatch",
+  meta="A live answering service for Tampa Bay home service businesses: 813, 656 and 727 calls answered in your name, AC jobs booked, hurricane-season surges handled.",
+  lead="Live answering and dispatch for HVAC, plumbing, electrical, roofing and other home service companies across Tampa, Hillsborough, Pinellas and Pasco.",
+  answer="Top Dispatch is a live answering service for Tampa home service businesses. A dedicated receptionist answers your Tampa Bay number in your company name on Eastern time, checks the caller is in your service area, books the job in your software and follows your storm plan when a hurricane or tropical storm brings a wave of roof, water and power calls.",
+  blurb="Need an answering service in Tampa? Top Dispatch gives Tampa Bay HVAC, plumbing, electrical and roofing companies a dedicated receptionist who answers every call live. As a 24/7 answering service for Tampa, we're built for long AC seasons and hurricane season, and we work as an answering service for Tampa contractors that need storm calls triaged and jobs booked, not messages taken.",
+  sections=[
+   ("Why Tampa Bay home service companies miss calls",
+    "<p>Tampa Bay is several markets in one. A single company might cover Tampa, Brandon and Riverview in Hillsborough, run jobs across the bridges in Clearwater and St. Petersburg, and head north into Wesley Chapel and New Port Richey. Bridge traffic and long drives mean techs are on the road a lot, and the owner is usually on a job too.</p>"
+    "<p>When a Tampa homeowner's AC quits in August, they don't wait for a callback. A live answering service picks up, confirms you cover their side of the bay, quotes your service fee and books the visit before they call the next company.</p>"),
+   ("813, 656 and 727: who's calling",
+    "<p>Hillsborough County numbers use <strong>813</strong>, and since February 2022 new numbers there can also be issued with <strong>656</strong>, an overlay on the same area. Most of Pinellas County, including Clearwater and St. Petersburg, uses <strong>727</strong>. Ten-digit dialing is standard across the region.</p>"
+    "<p>Most Tampa Bay companies have customers on more than one code. You keep every number you have and forward them to your receptionist, who answers in your company name whichever number the customer dialed.</p>"),
+   ("Checking your service area across the bay",
+    "<p>Callers usually give a city or neighborhood: South Tampa, Westchase, Brandon, Largo, Dunedin, Land O' Lakes. Your receptionist works from your own list of cities, ZIP codes and counties (Hillsborough, Pinellas, Pasco, and Manatee or Polk if you go that far), so out-of-area callers get a polite answer and in-area callers get a booking.</p>"
+    "<p>If you charge more to cross a bridge or only take certain jobs in Pinellas, that goes in the script.</p>"),
+   ("Hurricane season and your phone lines",
+    "<p>The Atlantic hurricane season runs from June 1 to November 30, with its peak from mid-August to late October. Tampa Bay knows how quickly it can turn: in 2024 Hurricane Helene brought storm surge to the coast in late September, and two weeks later Hurricane Milton made landfall south of Tampa as a Category 3 storm, with widespread damage across the Bay area.</p>"
+    "<ul><li><strong>Before a storm:</strong> callers want generator checks, roof inspections and AC appointments moved. Your receptionist books what you can do and sets expectations for the rest.</li>"
+    "<li><strong>Right after:</strong> roof leaks, water intrusion, downed lines, flooded equipment and no-power calls all arrive at once. Your script says which calls go to the on-call tech now, which go on a priority list, and what safety advice to give, such as staying away from downed lines and shutting off water at the main.</li>"
+    "<li><strong>The weeks after:</strong> insurance-related inspections and repair estimates. Your receptionist records claim details and books estimators by area.</li></ul>"
+    "<p>We agree the storm plan with you before hurricane season, so nobody is writing rules in the middle of a surge.</p>"),
+   ("Long AC season",
+    "<p>In Tampa the cooling season runs most of the year. That means steady no-cool calls, maintenance agreements that matter, and a lot of humidity and drainage questions. Your receptionist asks about indoor temperature, vulnerable occupants and water leaking from the air handler, and books maintenance visits so systems are checked before the hottest months.</p>"),
+   ("Florida licensing questions on the phone",
+    "<p>In Florida, the Construction Industry Licensing Board within the Department of Business and Professional Regulation (DBPR) licenses contractors such as air-conditioning, plumbing, roofing and general contractors, and the Electrical Contractors' Licensing Board licenses electrical contractors. Contractors are either certified, which allows work statewide, or registered, which limits work to the local jurisdictions where they hold a competency license.</p>"
+    "<p>After a hurricane, Florida homeowners are often told to check a contractor's license before hiring. Your receptionist gives the license details you provide and can point callers to DBPR's license search, without making claims you haven't approved.</p>"),
+   ("Which Tampa trades we answer for",
+    "<ul><li><a href=\"/industries/hvac-answering-service/\">HVAC answering service</a>: no-cool triage, maintenance agreements, post-storm equipment checks.</li>"
+    "<li><a href=\"/industries/roofing-answering-service/\">Roofing answering service</a>: storm inspections, tarping requests, insurance claim details.</li>"
+    "<li><a href=\"/industries/plumbing-answering-service/\">Plumbing answering service</a>: leaks, water heaters, shutoff guidance.</li>"
+    "<li><a href=\"/industries/electrician-answering-service/\">Electrician answering service</a>: outages, generator hookups, panel and storm damage.</li>"
+    "<li><a href=\"/industries/pest-control-answering-service/\">Pest control</a>, <a href=\"/industries/landscaping-answering-service/\">landscaping</a>, <a href=\"/industries/contractor-answering-service/\">contractors</a> and <a href=\"/industries/\">more</a>.</li></ul>"),
+   ("How it works for a Tampa business",
+    "<ol><li><strong>Tell us your hours, trades and service area</strong>, including which side of the bay you cover.</li>"
+    "<li><strong>Meet your receptionist</strong> and interview them before you commit.</li>"
+    "<li><strong>We write your script and storm plan together.</strong></li>"
+    "<li><strong>Forward your 813, 656 or 727 numbers.</strong> Most clients are live in 48 to 72 hours.</li>"
+    "<li><strong>Review the first week</strong> using daily call summaries.</li></ol>"
+    "<p>Pricing is a flat monthly fee. See <a href=\"/pricing/\">pricing</a> or our <a href=\"/guides/answering-service-cost/\">answering service cost guide</a>. Also in Florida: <a href=\"/answering-service/orlando/\">Orlando answering service</a>.</p>"),
+  ],
+  faqs=[
+   ("Do you have an answering service in Tampa?","Yes. Top Dispatch answers calls for Tampa Bay home service businesses. Your receptionist works remotely, answers your existing number in your company name and works on Eastern time."),
+   ("Can I keep my 813 or 727 number?","Yes. You keep every number you have, whether 813, 656 or 727, and forward calls to your receptionist. Customers keep dialing the same local number."),
+   ("How do you handle hurricane season?","We agree a storm plan with you before the season: which calls are emergencies, who's on call, what safety advice to give, and how to run a priority list when calls outnumber crews."),
+   ("Do you cover both sides of the bay?","We follow your service area. Give us your cities, ZIP codes or counties in Hillsborough, Pinellas, Pasco or beyond, and your receptionist books only jobs inside them."),
+   ("Is the receptionist based in Tampa?","No. Top Dispatch receptionists are based in the Philippines and work your Eastern-time hours. They're trained on your trade, prices and Tampa Bay service area before going live."),
+   ("Can you answer questions about Florida contractor licenses?","Your receptionist can share the DBPR license details you provide and point callers to the state license search. They don't make claims you haven't approved."),
+   ("How much does an answering service cost in Tampa?","Top Dispatch charges a flat monthly fee for a dedicated receptionist on the hours you need, with no per-minute charges or setup fee. Market prices are in our answering service cost guide."),
+   ("What trades do you support in Tampa?","HVAC, roofing, plumbing, electrical, pest control, landscaping, garage door, cleaning, contractors and more, each with its own intake script."),
+  ],
+  sources=[("Florida DBPR: Construction Industry Licensing Board","https://www2.myfloridalicense.com/dbpr/construction-industry/"),
+           ("Florida Climate Center (FSU): hurricanes and season peak","https://climatecenter.fsu.edu/topics/hurricanes"),
+           ("WUSF: 2024 Atlantic hurricane season, Helene and Milton in Tampa Bay","https://www.wusf.org/weather/2024-11-28/2024-atlantic-hurricane-season-is-coming-to-a-close-debby-helene-milton"),
+           ("NANPA Planning Letter 541: 656 overlay for 813","https://nanpa.com/sites/default/files/planning_letters/PL-541.pdf")]),
+ dict(slug="orlando", city="Orlando", state="FL", state_name="Florida",
+  title="Answering Service Orlando FL for Home Services | Top Dispatch",
+  meta="A live answering service for Orlando and Central Florida home service businesses: 407, 689 and 321 calls answered in your name, jobs booked, storm surges handled.",
+  lead="Live answering and dispatch for HVAC, plumbing, electrical, roofing and other home service companies across Orlando, Kissimmee, Sanford and the rest of Central Florida.",
+  answer="Top Dispatch is a live answering service for Orlando home service businesses. A dedicated receptionist answers your Orlando number in your company name on Eastern time, checks the caller is in your Central Florida service area, books the job in your software and follows your storm plan during hurricane season.",
+  blurb="Looking for an answering service in Orlando? Top Dispatch gives Orlando HVAC, plumbing, electrical and roofing companies a dedicated receptionist who answers every call live. As a 24/7 answering service for Orlando, we're ready for summer storms and hurricane season, and we work as an answering service for Orlando contractors that need calls from homeowners and property managers booked, not just logged.",
+  sections=[
+   ("Why Orlando home service companies miss calls",
+    "<p>Central Florida is spread across several counties and growing fast at the edges. A single company might cover Orlando and Winter Park, Kissimmee and St. Cloud in Osceola, Sanford and Oviedo in Seminole, and Clermont out in Lake County. Techs spend a lot of time on I-4, SR 417 and the toll roads, and the owner is often on a job too.</p>"
+    "<p>A missed call goes to the next company on the list. A live answering service picks up, confirms you cover the caller's area, quotes your service fee and books the visit while they're still on the phone.</p>"),
+   ("407, 689 and 321: who's calling",
+    "<p>Orlando-area numbers start with <strong>407</strong>, <strong>689</strong> or <strong>321</strong>. 689 was added in 2019 as an overlay on 407 for Orange, Seminole and Osceola counties and parts of Lake and Volusia, and many Orlando businesses and residents still have 321 numbers. Ten-digit dialing is standard.</p>"
+    "<p>You keep every number you already have and forward them to your receptionist, who answers in your company name whichever one the customer dialed.</p>"),
+   ("Homeowners, property managers and rental homes",
+    "<p>Orlando has a lot of calls that don't come from the person who lives in the home: property managers, landlords, HOAs and owners of short-term rental homes around the attractions. These callers need different questions: who authorizes the work, who pays, how the tech gets in, and who to call when the job is done.</p>"
+    "<p>Your receptionist follows your rules for third-party callers, records access details and the approving contact, and keeps owner and tenant information separate so the right person gets the invoice and the update.</p>"),
+   ("Storm season and your phone lines",
+    "<p>The Atlantic hurricane season runs from June 1 to November 30, and inland Central Florida isn't spared. Hurricanes Ian and Nicole in 2022 and Milton in 2024 all caused damage across the region, with flooding, roof damage and long power outages. On top of that, summer brings near-daily afternoon thunderstorms with lightning, wind and heavy rain.</p>"
+    "<ul><li><strong>Before a storm:</strong> generator checks, roof and gutter work, AC appointments rescheduled. Your receptionist books what you can do and sets honest expectations for the rest.</li>"
+    "<li><strong>After a storm:</strong> roof leaks, flooded equipment, no-power and no-cool calls arrive together. Your script says which go to the on-call tech, which go on a priority list, and what safety advice to give.</li>"
+    "<li><strong>Afternoon storms:</strong> outages and surge-damaged equipment calls often land in the late afternoon and evening, which is why many Orlando clients add <a href=\"/services/after-hours-answering/\">after-hours answering</a>.</li></ul>"),
+   ("New homes, builder warranties and growing suburbs",
+    "<p>Much of Central Florida's growth is in newer subdivisions, from Lake Nona and Horizon West to the suburbs around Clermont and St. Cloud. Owners of newer homes often aren't sure whether a problem is covered by their builder's warranty or the equipment manufacturer's warranty, or whether they should call a contractor at all.</p>"
+    "<p>Your receptionist asks how old the home and equipment are, whether a builder warranty is still in place, and books the visit under the rules you set, such as a diagnostic fee that applies either way. That avoids wasted trips and awkward conversations at the door.</p>"),
+   ("Florida licensing questions on the phone",
+    "<p>In Florida, the Construction Industry Licensing Board within DBPR licenses contractors such as air-conditioning, plumbing, roofing and general contractors, and the Electrical Contractors' Licensing Board licenses electrical contractors. Certified contractors can work statewide, while registered contractors work only where they hold a local competency license.</p>"
+    "<p>Your receptionist gives the license details you provide and can point callers to DBPR's license search, without making claims you haven't approved.</p>"),
+   ("Which Orlando trades we answer for",
+    "<ul><li><a href=\"/industries/hvac-answering-service/\">HVAC answering service</a>: no-cool triage, maintenance agreements, rental-home calls.</li>"
+    "<li><a href=\"/industries/plumbing-answering-service/\">Plumbing answering service</a>: leaks, water heaters, tenant and property manager calls.</li>"
+    "<li><a href=\"/industries/roofing-answering-service/\">Roofing answering service</a>: storm inspections and insurance claim details.</li>"
+    "<li><a href=\"/industries/electrician-answering-service/\">Electrician answering service</a>: outages, surge damage, generator hookups.</li>"
+    "<li><a href=\"/industries/pest-control-answering-service/\">Pest control</a>, <a href=\"/industries/cleaning-business-answering-service/\">cleaning</a>, <a href=\"/industries/landscaping-answering-service/\">landscaping</a> and <a href=\"/industries/\">more</a>.</li></ul>"),
+   ("How it works for an Orlando business",
+    "<ol><li><strong>Tell us your hours, trades and Central Florida service area.</strong></li>"
+    "<li><strong>Meet your receptionist</strong> and interview them before you commit.</li>"
+    "<li><strong>We write your script together</strong>, including third-party caller rules and your storm plan.</li>"
+    "<li><strong>Forward your 407, 689 or 321 numbers.</strong> Most clients are live in 48 to 72 hours.</li>"
+    "<li><strong>Review the first week</strong> using daily call summaries.</li></ol>"
+    "<p>Pricing is a flat monthly fee. See <a href=\"/pricing/\">pricing</a> or our <a href=\"/guides/answering-service-cost/\">answering service cost guide</a>. Also in Florida: <a href=\"/answering-service/tampa/\">Tampa answering service</a>.</p>"),
+  ],
+  faqs=[
+   ("Do you have an answering service in Orlando?","Yes. Top Dispatch answers calls for Orlando and Central Florida home service businesses. Your receptionist works remotely, answers your existing number in your company name and works on Eastern time."),
+   ("Can I keep my 407 or 321 number?","Yes. You keep every number you have, whether 407, 689 or 321, and forward calls to your receptionist. Customers keep dialing the same local number."),
+   ("Can you handle calls from property managers and rental owners?","Yes. Your receptionist follows your rules for third-party callers: who can approve work, who pays, access details and who gets updates."),
+   ("How do you handle hurricane season and summer storms?","We agree a storm plan with you in advance: which calls are emergencies, who's on call, what safety advice to give and how to run a priority list when calls outnumber crews."),
+   ("Do you cover all of Central Florida?","We follow your service area. Give us your cities, ZIP codes or counties, and your receptionist books only jobs inside them."),
+   ("Is the receptionist based in Orlando?","No. Top Dispatch receptionists are based in the Philippines and work your Eastern-time hours. They're trained on your trade, prices and Central Florida service area before going live."),
+   ("Can you answer questions about Florida contractor licenses?","Your receptionist can share the DBPR license details you provide and point callers to the state license search. They don't make claims you haven't approved."),
+   ("How much does an answering service cost in Orlando?","Top Dispatch charges a flat monthly fee for a dedicated receptionist on the hours you need, with no per-minute charges or setup fee. Market prices are in our answering service cost guide."),
+  ],
+  sources=[("Florida DBPR: Construction Industry Licensing Board","https://www2.myfloridalicense.com/dbpr/construction-industry/"),
+           ("Florida Climate Center (FSU): hurricanes and season peak","https://climatecenter.fsu.edu/topics/hurricanes"),
+           ("Spectrum News 13: Helene and Milton recovery in Central Florida","https://spectrumlocalnews.com/orlando/news/2025/03/26/helene-and-milton-path-to-recovery"),
+           ("WUSF: 689 overlay for 407 and 321","https://www.wusf.org/news/2019-11-05/an-additional-area-code-for-tampa-it-could-be-coming")]),
 ]
