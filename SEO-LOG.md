@@ -202,3 +202,4 @@
 - Footer: new "Cities" list (Atlanta, Dallas, Phoenix answering service) on every page.
 - All 14 industry pages: new row "<Trade> Answering Service by City" linking each city page with trade + city anchors (e.g. "HVAC answering service in Atlanta, GA").
 - Each city page now has ~46 internal links in (was 2-6). New cities added to _src/cities.py get these links automatically.
+- Live check OK (city row + footer Cities). Google indexing for the 10 pages updated 23 Dec (after-hours, roofing, VR, AI guide, how-to-hire, security, garage door, cleaning, landscaping, med spa): one-shot scheduled task 2026-12-24 14:07 IST.
