@@ -218,3 +218,10 @@
 - Sources cited on page (denvergov.org, DORA, Denver7, NWS, austintexas.gov, TDLR, TSBPE). Auto-linked from /answering-service, footer Cities and all 14 industry pages (50 inbound each).
 - Indexing: Bing submitted; Google scheduled for Dec 26 (Dec 24/25 quota already used by other scheduled tasks).
 - Next: Los Angeles / Chicago / Las Vegas / Houston city pages, or a "how to choose an answering service" guide (150/mo).
+
+## 2026-12-28: pest control + locksmith pages (high impressions, not deepened in the 23 Dec round)
+- GSC (3 months to 26 Dec): site 11.9k impr, 20 clicks, avg pos 70.9. Pest control page 514 impr pos 77.1 ("answering service for pest control" 248/87.4, "pest control answering service" 146/74.4). Locksmith page 346 impr pos 73.5 ("locksmith answering service" 167/68.4, "answering service for locksmiths" 139/83.5). Biggest pages (cost guide 3,631, /answering-service 1,575, roofing 1,048, contractor 713, HVAC 651) were all deepened on 23 Dec, so left alone.
+- Pest control: 1,678 -> ~2,200 words, 9 -> 12 FAQs. New: busy-season call handling (spring rush, fall rodents/renewals, priority order), pesticide safety questions + applicator certification (EPA, state lead agencies, NPIC), commercial accounts (food areas, audits, authorised contacts). FAQs: what is a pest control answering service, cost, pesticide safety questions.
+- Locksmith: 1,656 -> ~2,150 words, 9 -> 12 FAQs. New: answer speed + arrival windows by zone, automotive lockouts and key programming intake (key types, VIN, proof of ownership), licensing (ALOA: 13 states as of Jan 2025) + Google Advanced Verification for locksmiths. FAQs: what is a locksmith answering service, answer speed, car key/transponder calls.
+- Sources added: EPA applicator certification, NPIC, ALOA legislation, Google Advanced Verification policies. Byline review date 28 Dec on both pages.
+- Next: call-center-services (364 impr, pos 53) and "24/7 answering service" (273 impr, pos 42) / "emergency answering service" (207, pos 53) — check which page ranks and strengthen it.
