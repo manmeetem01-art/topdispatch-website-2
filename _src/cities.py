@@ -396,4 +396,113 @@ CITIES = [
            ("City of Austin: Austin Energy restores power after 2023 ice storm","https://austintexas.gov/node/88578"),
            ("TDLR: Air Conditioning and Refrigeration contractor licensing","https://www.tdlr.texas.gov/acr/contractor-apply.htm"),
            ("Texas State Board of Plumbing Examiners","https://tsbpe.texas.gov/")]),
+ dict(slug="los-angeles", city="Los Angeles", state="CA", state_name="California",
+  title="Answering Service Los Angeles CA for Home Services | Top Dispatch",
+  meta="A live answering service for Los Angeles home service businesses: 213, 310, 818 and every LA County number answered in your name, jobs booked and dispatched.",
+  lead="Live answering and dispatch for HVAC, plumbing, electrical, roofing and other home service companies across Los Angeles, the San Fernando Valley, the Westside, the South Bay and the San Gabriel Valley.",
+  answer="Top Dispatch is a live answering service for Los Angeles home service businesses. A dedicated receptionist answers your LA number in your company name on Pacific time, checks the caller is inside your service area, books the job in your software and follows your rules for heat waves, wildfire-season calls and after-hours emergencies.",
+  blurb="Looking for an answering service in Los Angeles? Top Dispatch gives LA HVAC, plumbing, electrical and roofing companies a dedicated receptionist who answers every call live. As a 24/7 answering service for Los Angeles, we work your Pacific-time hours and beyond, and we act as an answering service for Los Angeles contractors that lose jobs while their crews are stuck on the freeway.",
+  sections=[
+   ("Why Los Angeles home service companies miss calls",
+    "<p>Los Angeles County is huge, and drive time eats the day. A technician in Santa Monica with a next job in Pasadena can spend an hour or more on the 10 and the 110. Owners who run the phones from the truck end up choosing between driving safely and answering a new customer.</p>"
+    "<p>LA homeowners also compare quickly. They search, call two or three companies and book whoever answers with a clear time and price. A live answering service makes sure your company is the one that picks up.</p>"),
+   ("Nine area codes, one metro",
+    "<p>Los Angeles callers come from many area codes. Central LA uses <strong>213</strong> and <strong>323</strong>, which became one overlay region in 2017, plus <strong>738</strong>, approved by the California Public Utilities Commission in 2023 as a further overlay. The Westside and South Bay use <strong>310</strong> and <strong>424</strong>, the San Fernando Valley uses <strong>818</strong> and <strong>747</strong>, the San Gabriel Valley uses <strong>626</strong>, and Long Beach and southeast LA County use <strong>562</strong>.</p>"
+    "<p>You keep every number you have and forward them to your receptionist, who answers in your company name whichever one the customer dialed.</p>"),
+   ("Checking the service area across LA County",
+    "<p>A Los Angeles service area is rarely a neat circle. Many companies cover the Valley but not the Westside, or the South Bay but not the San Gabriel Valley, because of drive times. Your receptionist works from your own list of cities, neighborhoods and ZIP codes, so a caller in Burbank, Torrance, Glendale or Whittier gets a straight answer in the first minute.</p>"
+    "<p>If you charge a travel fee for outer areas, or only take certain jobs in some cities, that goes into the script too.</p>"),
+   ("Wildfire season, rebuilding and smoke",
+    "<p>Wildfire is a real part of doing business in Los Angeles. The Palisades and Eaton fires started on January 7, 2025, and Cal Fire counted more than 16,000 structures destroyed across the two. Fires and red flag warnings bring calls about smoke-damaged HVAC systems and filters, electrical inspections, roof and gutter work, and rebuild estimates.</p>"
+    "<p>Your receptionist follows your rules for these calls: what information to collect, which jobs need a site visit first, whether insurance details are needed, and what to say about timelines when demand is high. They never give safety advice beyond the wording you approve, and they always point callers to official evacuation orders when a fire is active.</p>"),
+   ("Heat waves and AC calls",
+    "<p>Inland areas such as the San Fernando and San Gabriel valleys get much hotter than the coast, and heat waves bring a spike in no-cool calls. Your receptionist asks about indoor temperature, elderly residents, babies, medical needs and pets, and flags those calls for priority dispatch. In spring, they book tune-ups and maintenance agreements so systems are checked before the heat arrives.</p>"),
+   ("California licensing questions on the phone",
+    "<p>California contractors are licensed by the Contractors State License Board (CSLB). HVAC, plumbing, electrical and roofing each have their own classification, such as C-20 for HVAC, C-36 for plumbing, C-10 for electrical and C-39 for roofing. According to CSLB, a license is not needed only for small jobs that need no building permit, use no employee labor and total less than $1,000 in labor and materials.</p>"
+    "<p>Your receptionist gives your CSLB license number when callers ask and can point them to the CSLB license lookup, without making claims about licensing, bonds or permits that you haven't approved.</p>"),
+   ("Which Los Angeles trades we answer for",
+    "<ul><li><a href=\"/industries/hvac-answering-service/\">HVAC answering service</a>: no-cool triage, heat-wave priority, smoke and filter calls, maintenance agreements.</li>"
+    "<li><a href=\"/industries/plumbing-answering-service/\">Plumbing answering service</a>: leaks, water heaters, sewer lines and shutoff guidance.</li>"
+    "<li><a href=\"/industries/electrician-answering-service/\">Electrician answering service</a>: panels, EV chargers, outages and post-fire inspections.</li>"
+    "<li><a href=\"/industries/roofing-answering-service/\">Roofing answering service</a>: inspections, rebuild estimates and insurance details.</li>"
+    "<li><a href=\"/industries/locksmith-answering-service/\">Locksmith</a>, <a href=\"/industries/garage-door-answering-service/\">garage door</a>, <a href=\"/industries/contractor-answering-service/\">contractors</a> and <a href=\"/industries/\">more</a>.</li></ul>"),
+   ("How it works for a Los Angeles business",
+    "<ol><li><strong>Tell us your hours, trades and LA service area.</strong></li>"
+    "<li><strong>Meet your receptionist</strong> and interview them before you commit.</li>"
+    "<li><strong>We write your script together</strong>, including heat-wave and wildfire-season rules.</li>"
+    "<li><strong>Forward your numbers.</strong> Most clients are live in 48 to 72 hours.</li>"
+    "<li><strong>Review the first week</strong> using daily call summaries.</li></ol>"
+    "<p>Pricing is a flat monthly fee. See <a href=\"/pricing/\">pricing</a> or our <a href=\"/guides/answering-service-cost/\">answering service cost guide</a>. Other western cities: <a href=\"/answering-service/phoenix/\">Phoenix</a> and <a href=\"/answering-service/denver/\">Denver</a>.</p>"),
+  ],
+  faqs=[
+   ("Do you have an answering service in Los Angeles?","Yes. Top Dispatch answers calls for Los Angeles home service businesses. Your receptionist works remotely, answers your existing number in your company name and works on Pacific time."),
+   ("Can I keep my 213, 310 or 818 number?","Yes. You keep every number you have, in any LA County area code, and forward calls to your receptionist. Customers keep dialing the same local number."),
+   ("Can you cover only part of LA County?","Yes. Give us your cities, neighborhoods or ZIP codes, and your receptionist books only jobs inside them and politely turns away the rest."),
+   ("How do you handle heat-wave call spikes?","Your receptionist triages no-cool calls by indoor temperature and vulnerable occupants, flags priority jobs and keeps a callback list when calls outnumber technicians."),
+   ("Can you take wildfire-related calls?","Yes. We follow your rules for smoke, electrical, roof and rebuild calls, collect insurance details where you need them and point callers to official evacuation orders when a fire is active."),
+   ("Is the receptionist based in Los Angeles?","No. Top Dispatch receptionists are based in the Philippines and work your Pacific-time hours. They're trained on your trade, prices and LA service area before going live."),
+   ("Can you answer questions about California licenses?","Your receptionist can share the CSLB license number you provide and point callers to the CSLB license lookup. They don't make claims you haven't approved."),
+   ("How much does an answering service cost in Los Angeles?","Top Dispatch charges a flat monthly fee for a dedicated receptionist on the hours you need, with no per-minute charges or setup fee. Market prices are in our answering service cost guide."),
+  ],
+  sources=[("CSLB: before applying for a license (who must be licensed)","https://cslb.ca.gov/contractors/applicants/Contractors_License/No_Exam_Application/Before_Applying_For_License.aspx"),
+           ("CSLB: licensing classifications","https://www.cslb.ca.gov/About_us/Library/Licensing_Classifications/"),
+           ("CPUC: 213/323/738 area codes","https://www.cpuc.ca.gov/213_323_areacodes"),
+           ("LA County: Eaton and Palisades fires fact sheet","https://file.lacounty.gov/SDSInter/lac/1199046_Eaton_Palisades_Fires_Anniversary_Fact_Sheet.pdf")]),
+ dict(slug="chicago", city="Chicago", state="IL", state_name="Illinois",
+  title="Answering Service Chicago IL for Home Services | Top Dispatch",
+  meta="A live answering service for Chicago home service businesses: 312, 773 and 872 calls answered in your name, jobs booked, and no-heat and frozen-pipe calls handled.",
+  lead="Live answering and dispatch for HVAC, plumbing, electrical, roofing and other home service companies across Chicago and the suburbs, from Evanston and Oak Park to Naperville and Schaumburg.",
+  answer="Top Dispatch is a live answering service for Chicago home service businesses. A dedicated receptionist answers your Chicago number in your company name on Central time, checks the caller is in your service area, books the job in your software and follows your rules for no-heat calls, frozen pipes and summer storms.",
+  blurb="Need an answering service in Chicago? Top Dispatch gives Chicago HVAC, plumbing, electrical and roofing companies a dedicated receptionist who answers every call live. As a 24/7 answering service for Chicago, we plan for deep-freeze nights and summer storms, and we work as an answering service for Chicago contractors whose busiest days are the coldest ones.",
+  sections=[
+   ("Why Chicago home service companies miss calls",
+    "<p>Chicago's busiest days for home service companies are often its worst weather days. When temperatures drop below zero, furnace and boiler calls, frozen pipes and no-heat complaints all arrive at once, just as technicians are already out and driving slowly on icy roads. Summer brings the reverse: heat, humidity and storms push AC and flooding calls.</p>"
+    "<p>A live answering service keeps those calls from going to voicemail. Callers reach a person, get a realistic arrival window and stay with your company instead of calling the next one.</p>"),
+   ("312, 773 and 872: city and suburbs",
+    "<p>Chicago numbers start with <strong>312</strong>, <strong>773</strong> or <strong>872</strong>, and suburban callers dial in from codes such as 708, 847, 630 and 224. You keep every number you already have and forward them to your receptionist, who answers in your company name whichever number the customer dialed.</p>"),
+   ("Checking city vs suburban service areas",
+    "<p>Many Chicago companies treat the city and the suburbs differently: different travel fees, different permit rules, sometimes different crews. Your receptionist works from your own list of neighborhoods, suburbs and ZIP codes, so a caller in Lincoln Park, Cicero, Skokie or Downers Grove gets the right answer and the right price in the first minute.</p>"),
+   ("Deep freezes, no-heat calls and frozen pipes",
+    "<p>Chicago cold is serious. During the January 2019 polar vortex, the National Weather Service recorded -23°F in Chicago on January 30, the city's coldest temperature in 34 years. Nights like that bring a wave of no-heat and frozen-pipe calls.</p>"
+    "<p>Your receptionist asks about indoor temperature, elderly residents, young children and medical needs, tells callers with a burst pipe how to shut off water at the main, and pages your on-call technician under your rules. Landlords and property managers also call about tenant heat complaints, because the City of Chicago's Heat Ordinance applies to both homes and workspaces. Those calls are logged with the building address, unit and tenant contact so your technician can go straight to the problem.</p>"),
+   ("Summer storms and basement flooding",
+    "<p>Heavy summer storms can overwhelm sewers and send water into basements across the city and inner suburbs. Plumbing and restoration companies get flooded with calls about backups, sump pumps and standing water. Your receptionist collects the address, how much water there is, whether it is clean or sewage, and whether power is on in the basement, then follows your priority order for dispatch and callbacks.</p>"),
+   ("Chicago and Illinois licensing questions",
+    "<p>Licensing in Chicago works at two levels. The City of Chicago Department of Buildings issues general contractor and electrical contractor licenses, and a plumbing contractor licensed by the State of Illinois must also hold a City of Chicago plumbing contractor license to work inside the city. Outside the city, suburbs set many of their own rules.</p>"
+    "<p>Your receptionist gives the license details you provide and doesn't make claims about licensing, insurance or permits that you haven't approved.</p>"),
+   ("What a booked Chicago no-heat call sounds like",
+    "<p>Here is a typical winter night call for a Chicago HVAC company, using the script you approve:</p>"
+    "<ol><li><strong>Greeting:</strong> \"Thanks for calling [Your Company], this is Joy. How can I help?\"</li>"
+    "<li><strong>Problem and urgency:</strong> the boiler in a two-flat has stopped and the upstairs unit is at 52 degrees. Joy asks whether anyone in the building is elderly, very young or unwell, and whether any pipes are leaking.</li>"
+    "<li><strong>Who is calling:</strong> the caller is the owner, who lives downstairs, so Joy records both units and the tenant's phone number.</li>"
+    "<li><strong>Service area:</strong> the address is in Logan Square, which is on your list.</li>"
+    "<li><strong>Booking:</strong> Joy quotes your after-hours fee, pages the on-call technician under your no-heat rule and confirms the arrival window by text if your software supports it.</li></ol>"
+    "<p>The call is logged in your field service software, so your technician arrives knowing the equipment, the building and who to call when they get there.</p>"),
+   ("Which Chicago trades we answer for",
+    "<ul><li><a href=\"/industries/hvac-answering-service/\">HVAC answering service</a>: furnace and boiler no-heat triage, AC in summer, maintenance agreements.</li>"
+    "<li><a href=\"/industries/plumbing-answering-service/\">Plumbing answering service</a>: frozen and burst pipes, sump pumps, basement backups.</li>"
+    "<li><a href=\"/industries/electrician-answering-service/\">Electrician answering service</a>: outages, panels, EV chargers.</li>"
+    "<li><a href=\"/industries/roofing-answering-service/\">Roofing answering service</a>: storm and ice-dam leaks, inspections and insurance details.</li>"
+    "<li><a href=\"/industries/pest-control-answering-service/\">Pest control</a>, <a href=\"/industries/contractor-answering-service/\">contractors</a> and <a href=\"/industries/\">more</a>.</li></ul>"),
+   ("How it works for a Chicago business",
+    "<ol><li><strong>Tell us your hours, trades and Chicago service area.</strong></li>"
+    "<li><strong>Meet your receptionist</strong> and interview them before you commit.</li>"
+    "<li><strong>We write your script together</strong>, including deep-freeze and storm rules.</li>"
+    "<li><strong>Forward your 312, 773 or 872 numbers.</strong> Most clients are live in 48 to 72 hours.</li>"
+    "<li><strong>Review the first week</strong> using daily call summaries.</li></ol>"
+    "<p>Pricing is a flat monthly fee. See <a href=\"/pricing/\">pricing</a> or our <a href=\"/guides/answering-service-cost/\">answering service cost guide</a>. Other cities with real winters: <a href=\"/answering-service/denver/\">Denver</a> and <a href=\"/answering-service/atlanta/\">Atlanta</a>.</p>"),
+  ],
+  faqs=[
+   ("Do you have an answering service in Chicago?","Yes. Top Dispatch answers calls for Chicago home service businesses. Your receptionist works remotely, answers your existing number in your company name and works on Central time."),
+   ("Can I keep my 312 or 773 number?","Yes. You keep every number you have, including 312, 773, 872 and suburban codes, and forward calls to your receptionist."),
+   ("How do you handle no-heat calls during a deep freeze?","Your receptionist asks about indoor temperature and vulnerable occupants, gives shutoff guidance for burst pipes and pages your on-call technician under your rules."),
+   ("Can you take calls from landlords and property managers?","Yes. Your receptionist logs the building, unit and tenant contact, checks who is authorised to approve work and follows your priority rules for tenant heat complaints."),
+   ("Do you cover the suburbs too?","We follow your service area. Give us your neighborhoods, suburbs or ZIP codes, and your receptionist books only jobs inside them."),
+   ("Is the receptionist based in Chicago?","No. Top Dispatch receptionists are based in the Philippines and work your Central-time hours. They're trained on your trade, prices and Chicago service area before going live."),
+   ("Can you answer questions about Chicago licenses?","Your receptionist can share the city or state license details you provide. They don't make claims you haven't approved."),
+   ("How much does an answering service cost in Chicago?","Top Dispatch charges a flat monthly fee for a dedicated receptionist on the hours you need, with no per-minute charges or setup fee. Market prices are in our answering service cost guide."),
+  ],
+  sources=[("City of Chicago: Trade License Information Center","https://chicago.gov/city/en/depts/bldgs/provdrs/gen_contract/svcs/applyrenewlicense.html"),
+           ("City of Chicago: inspections and Heat Ordinance information","https://www.chicago.gov/city/en/progs/inspectionspermitting/supp_info.html"),
+           ("NWS Chicago: record cold, January 2019","https://www.weather.gov/lot/RecordColdJan2019")]),
 ]

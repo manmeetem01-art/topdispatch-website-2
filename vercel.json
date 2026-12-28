@@ -115,6 +115,10 @@
    "destination": "/guides-what-is-an-answering-service"
   },
   {
+   "source": "/answering-service/chicago",
+   "destination": "/answering-service-chicago"
+  },
+  {
    "source": "/answering-service/dallas",
    "destination": "/answering-service-dallas"
   },
@@ -125,6 +129,10 @@
   {
    "source": "/answering-service/denver",
    "destination": "/answering-service-denver"
+  },
+  {
+   "source": "/answering-service/los-angeles",
+   "destination": "/answering-service-los-angeles"
   },
   {
    "source": "/answering-service/tampa",
@@ -326,6 +334,11 @@
    "permanent": true
   },
   {
+   "source": "/answering-service-chicago",
+   "destination": "/answering-service/chicago",
+   "permanent": true
+  },
+  {
    "source": "/answering-service-dallas",
    "destination": "/answering-service/dallas",
    "permanent": true
@@ -338,6 +351,11 @@
   {
    "source": "/answering-service-denver",
    "destination": "/answering-service/denver",
+   "permanent": true
+  },
+  {
+   "source": "/answering-service-los-angeles",
+   "destination": "/answering-service/los-angeles",
    "permanent": true
   },
   {

@@ -24,6 +24,8 @@ Sources: Google Search Console (28 Oct - 15 Dec 2026), Ahrefs US volumes (Dec 20
 | `/guides/what-is-a-virtual-receptionist/` | what is a virtual receptionist | what does a virtual receptionist do, virtual receptionist vs answering service, shared vs dedicated virtual receptionist, how much does a virtual receptionist cost |
 | `/answering-service/denver/` | answering service in denver | 24/7 answering service for denver, answering service for denver contractors |
 | `/answering-service/austin/` | answering service in austin | 24/7 answering service for austin, answering service for austin contractors |
+| `/answering-service/los-angeles/` | answering service in los angeles | 24/7 answering service for los angeles, answering service for los angeles contractors |
+| `/answering-service/chicago/` | answering service in chicago | 24/7 answering service for chicago, answering service for chicago contractors |
 | `/answering-service/tampa/` | answering service in tampa | 24/7 answering service for tampa, answering service for tampa contractors |
 | `/answering-service/orlando/` | answering service in orlando | 24/7 answering service for orlando, answering service for orlando contractors |
 | `/answering-service/phoenix/` | answering service in phoenix | 24/7 answering service for phoenix, answering service for phoenix contractors |
