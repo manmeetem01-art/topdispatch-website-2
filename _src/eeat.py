@@ -19,7 +19,8 @@ BYLINE_PAGES = {"/pricing/", "/answering-service/", "/call-center-services/", "/
 
 
 # New pages with their own publish/review date.
-NEW_PAGE_DATES = {"/industries/pest-control-answering-service/": ("2026-12-28", "December 28, 2026"),
+NEW_PAGE_DATES = {"/call-center-services/": ("2026-12-28", "December 28, 2026"),
+                  "/industries/pest-control-answering-service/": ("2026-12-28", "December 28, 2026"),
                   "/industries/locksmith-answering-service/": ("2026-12-28", "December 28, 2026"),
                   "/answering-service/atlanta/": ("2026-12-22", "December 22, 2026"),
                   "/answering-service/dallas/": ("2026-12-22", "December 22, 2026"),

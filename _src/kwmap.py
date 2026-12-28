@@ -41,7 +41,7 @@ KW = {
    h1=("Virtual Receptionists from", "the Philippines")),
  "/guides/": dict(primary="guides", secondary=[]),
  "/call-center-services/": dict(primary="outsourced call center",
-   secondary=["call center services for small business", "outsourced call center services", "home service call center"]),
+   secondary=["call center services for small business", "outsourced call center services", "home service call center", "high volume call center outsourcing", "hire a call center"]),
  "/answering-service/": dict(primary="24/7 answering service",
    secondary=["emergency answering service", "24 hour answering service", "live answering service", "24 hour phone answering service", "temporary answering service"]),
  "/guides/answering-service-cost/": dict(primary="answering service cost",
