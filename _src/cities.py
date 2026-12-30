@@ -505,4 +505,114 @@ CITIES = [
   sources=[("City of Chicago: Trade License Information Center","https://chicago.gov/city/en/depts/bldgs/provdrs/gen_contract/svcs/applyrenewlicense.html"),
            ("City of Chicago: inspections and Heat Ordinance information","https://www.chicago.gov/city/en/progs/inspectionspermitting/supp_info.html"),
            ("NWS Chicago: record cold, January 2019","https://www.weather.gov/lot/RecordColdJan2019")]),
+ dict(slug="houston", city="Houston", state="TX", state_name="Texas",
+  title="Answering Service Houston TX for Home Services | Top Dispatch",
+  meta="A live answering service for Houston home service businesses: 713, 281, 832, 346 and 621 calls answered in your name, jobs booked, storm and outage surges handled.",
+  lead="Live answering and dispatch for HVAC, plumbing, electrical, roofing and other home service companies across Houston, Katy, Sugar Land, The Woodlands, Pearland and Pasadena.",
+  answer="Top Dispatch is a live answering service for Houston home service businesses. A dedicated receptionist answers your Houston number in your company name on Central time, checks the caller is inside your service area, books the job in your software and follows your rules for hurricanes, power outages, flooding and summer AC emergencies.",
+  blurb="Want an answering service in Houston? Top Dispatch gives Houston HVAC, plumbing, electrical and roofing companies a dedicated receptionist who answers every call live. As a 24/7 answering service for Houston, we plan for hurricane season and long AC summers, and we work as an answering service for Houston contractors that can't afford to miss a call when the whole city needs help at once.",
+  sections=[
+   ("Why Houston home service companies miss calls",
+    "<p>Greater Houston sprawls across Harris, Fort Bend, Montgomery and Galveston counties, and a single company may cover Katy to Baytown or The Woodlands to League City. Technicians lose hours on I-10, I-45, 610 and Beltway 8, and owners often answer the phone from a job site or a truck.</p>"
+    "<p>Houston calls also arrive in waves. After a storm or during a heat wave, every homeowner calls at once, and the first company to answer usually gets the job. A live answering service keeps your company in that first group.</p>"),
+   ("Five area codes, one metro",
+    "<p>Houston has more area codes than almost any US metro. <strong>713</strong>, <strong>281</strong>, <strong>832</strong> and <strong>346</strong> all cover the same region, and <strong>621</strong> joined them on January 23, 2025 as another overlay for Houston and surrounding counties. Ten-digit dialing is standard, and the area code tells you nothing about where the caller lives.</p>"
+    "<p>You keep every number you have and forward them to your receptionist, who answers in your company name whichever number the customer dialed.</p>"),
+   ("Checking the service area across Greater Houston",
+    "<p>Because area codes don't tell you where a caller is, your receptionist asks for the address or ZIP code early and checks it against your own list. A caller in Cypress, Humble, Friendswood, Spring or Missouri City gets a clear yes or no in the first minute, plus any travel fee you charge for outer areas.</p>"),
+   ("Hurricane season, derechos and long power outages",
+    "<p>Houston has seen how fast a storm can overwhelm a city. In May 2024 a derecho with winds over 100 mph caused more than a million power outages in the Houston area. Two months later, Hurricane Beryl made landfall on July 8, 2024, and about 2.26 million CenterPoint Energy customers lost power.</p>"
+    "<p>Events like these bring a flood of calls about fallen trees on roofs, water intrusion, generator hookups, electrical damage and AC systems that won't restart. Your receptionist works from a storm plan you agree in advance: safety wording for callers, which jobs go to the on-call technician immediately, which go on a priority list, what details to record for insurance claims, and how to keep a waitlist when calls outnumber crews.</p>"),
+   ("Heat, humidity and AC calls",
+    "<p>Houston's long, humid summers keep AC companies busy from spring to fall. A system that fails in July is an emergency for elderly residents, families with babies and anyone with a medical condition. Your receptionist asks about indoor temperature and vulnerable occupants, flags priority calls, and books maintenance visits in spring so systems are checked before the heat arrives.</p>"),
+   ("Flooding and water calls",
+    "<p>Heavy rain can flood streets, garages and homes quickly in Houston's flat terrain. Plumbing, restoration and electrical companies get calls about water in the house, sewer backups and wet electrical equipment. Your receptionist records the address, how much water there is, whether it is clean or sewage, and whether power is on in the affected area, then follows your dispatch priority.</p>"),
+   ("Texas licensing questions on the phone",
+    "<p>In Texas, air conditioning and refrigeration contractors and electricians are licensed by the Texas Department of Licensing and Regulation (TDLR), and plumbers by the Texas State Board of Plumbing Examiners (TSBPE). Your receptionist gives the license details you provide and can point callers to the state license lookups, without making claims you haven't approved.</p>"),
+   ("Which Houston trades we answer for",
+    "<ul><li><a href=\"/industries/hvac-answering-service/\">HVAC answering service</a>: no-cool triage, maintenance agreements, post-storm restarts.</li>"
+    "<li><a href=\"/industries/plumbing-answering-service/\">Plumbing answering service</a>: leaks, slab leaks, water heaters, flooding and sewer backups.</li>"
+    "<li><a href=\"/industries/electrician-answering-service/\">Electrician answering service</a>: outages, storm damage, generators and panels.</li>"
+    "<li><a href=\"/industries/roofing-answering-service/\">Roofing answering service</a>: storm inspections, tarping requests and insurance details.</li>"
+    "<li><a href=\"/industries/pest-control-answering-service/\">Pest control</a>, <a href=\"/industries/landscaping-answering-service/\">landscaping and tree work</a>, <a href=\"/industries/contractor-answering-service/\">contractors</a> and <a href=\"/industries/\">more</a>.</li></ul>"),
+   ("How it works for a Houston business",
+    "<ol><li><strong>Tell us your hours, trades and Houston service area.</strong></li>"
+    "<li><strong>Meet your receptionist</strong> and interview them before you commit.</li>"
+    "<li><strong>We write your script together</strong>, including hurricane, outage and heat rules.</li>"
+    "<li><strong>Forward your numbers.</strong> Most clients are live in 48 to 72 hours.</li>"
+    "<li><strong>Review the first week</strong> using daily call summaries.</li></ol>"
+    "<p>Pricing is a flat monthly fee. See <a href=\"/pricing/\">pricing</a> or our <a href=\"/guides/answering-service-cost/\">answering service cost guide</a>. Also in Texas: <a href=\"/answering-service/dallas/\">Dallas</a> and <a href=\"/answering-service/austin/\">Austin</a>.</p>"),
+  ],
+  faqs=[
+   ("Do you have an answering service in Houston?","Yes. Top Dispatch answers calls for Houston home service businesses. Your receptionist works remotely, answers your existing number in your company name and works on Central time."),
+   ("Can I keep my 713 or 281 number?","Yes. You keep every number you have, whether 713, 281, 832, 346 or 621, and forward calls to your receptionist. Customers keep dialing the same local number."),
+   ("How do you handle hurricane and outage call surges?","We agree a storm plan with you in advance: safety wording, which calls go to the on-call technician, which go on a priority list, what to record for insurance claims and how to run a waitlist."),
+   ("Do you cover the whole Houston metro?","We follow your service area. Give us your cities, ZIP codes or counties, and your receptionist books only jobs inside them."),
+   ("How do you prioritise AC calls in summer?","Your receptionist asks about indoor temperature, elderly residents, babies and medical needs, and flags those calls for priority dispatch under your rules."),
+   ("Is the receptionist based in Houston?","No. Top Dispatch receptionists are based in the Philippines and work your Central-time hours. They're trained on your trade, prices and Houston service area before going live."),
+   ("Can you answer questions about Texas licenses?","Your receptionist can share the license details you provide and point callers to the TDLR or TSBPE license lookups. They don't make claims you haven't approved."),
+   ("How much does an answering service cost in Houston?","Top Dispatch charges a flat monthly fee for a dedicated receptionist on the hours you need, with no per-minute charges or setup fee. Market prices are in our answering service cost guide."),
+  ],
+  sources=[("NANPA: 621 area code press release (Houston overlay)","https://www.nanpa.com/sites/default/files/2025-01/TX_621AreaCodePressRelease_01.15.2025.pdf"),
+           ("Public Utility Commission of Texas: May 2024 derecho and Hurricane Beryl investigation","https://interchange.puc.texas.gov/Documents/56822_198_1444252.PDF"),
+           ("TDLR: Air Conditioning and Refrigeration contractor licensing","https://www.tdlr.texas.gov/acr/contractor-apply.htm"),
+           ("Texas State Board of Plumbing Examiners","https://tsbpe.texas.gov/")]),
+ dict(slug="las-vegas", city="Las Vegas", state="NV", state_name="Nevada",
+  title="Answering Service Las Vegas NV for Home Services | Top Dispatch",
+  meta="A live answering service for Las Vegas home service businesses: 702 and 725 calls answered in your name, AC emergencies triaged and jobs booked around the clock.",
+  lead="Live answering and dispatch for HVAC, plumbing, electrical, pool and other home service companies across Las Vegas, Henderson, North Las Vegas, Summerlin and the rest of the valley.",
+  answer="Top Dispatch is a live answering service for Las Vegas home service businesses. A dedicated receptionist answers your Las Vegas number in your company name on Pacific time, checks the caller is in your valley service area, books the job in your software and follows your rules for extreme-heat AC failures and after-hours emergencies.",
+  blurb="Searching for an answering service in Las Vegas? Top Dispatch gives Las Vegas HVAC, plumbing, electrical and pool companies a dedicated receptionist who answers every call live. As a 24/7 answering service for Las Vegas, we're built for a city that never sleeps and summers that never let up, and we work as an answering service for Las Vegas contractors that can't let a no-cool call reach voicemail.",
+  sections=[
+   ("Why Las Vegas home service companies miss calls",
+    "<p>Las Vegas summers push AC systems to their limit, and when one fails the homeowner calls immediately. During peak season your technicians are booked solid, your office line rings constantly, and a missed call usually means the customer has already booked someone else by the time you call back.</p>"
+    "<p>The valley also runs around the clock. Shift workers in hospitality and gaming call at hours that most offices are closed. A live answering service picks up whenever they call.</p>"),
+   ("702 and 725",
+    "<p>Las Vegas numbers start with <strong>702</strong> or <strong>725</strong>, which cover the same area. You keep every number you already have and forward them to your receptionist, who answers in your company name whichever number the customer dialed.</p>"),
+   ("Checking the valley service area",
+    "<p>Your receptionist works from your own list of cities, neighborhoods and ZIP codes across the valley: Henderson, North Las Vegas, Summerlin, Spring Valley, Enterprise, Paradise and beyond. If you charge more for outlying areas such as Boulder City or Mesquite, or don't serve them at all, that goes in the script.</p>"),
+   ("Extreme heat and AC emergencies",
+    "<p>Las Vegas heat keeps setting records. On July 7, 2024 the city hit 120°F, its hottest temperature on record, during a heat wave that brought seven straight days at or above 115°F. When it is that hot, an AC failure in a home with elderly residents, babies, pets or anyone with a medical condition is a real emergency.</p>"
+    "<p>Your receptionist asks about indoor temperature, who is in the home and whether anyone is unwell, flags those calls for priority dispatch and tells the caller what to expect. Calls that can wait are booked into the next available slot, and nobody is left without a clear next step. In spring, your receptionist books tune-ups and maintenance agreements so systems are checked before the heat arrives.</p>"),
+   ("Monsoon storms and water calls",
+    "<p>Summer monsoon storms can bring sudden heavy rain, wind and flash flooding to the valley. Roofers, plumbers and electricians get calls about leaks, water intrusion and storm damage. Your receptionist records the address, what was damaged and whether power is affected, and follows your dispatch priority.</p>"),
+   ("Pools, water heaters and hard water",
+    "<p>Pool service, water heater replacement and water treatment are big parts of the Las Vegas home service market. Your receptionist books pool repairs and weekly service, records the equipment the caller has, and explains your service plans and pricing the way you approve.</p>"),
+   ("Nevada licensing questions on the phone",
+    "<p>In Nevada, contractors are licensed by the Nevada State Contractors Board. Plumbing and heating work falls under classification C-1, electrical work under C-2, and refrigeration and air conditioning under C-21. Your receptionist gives your license number and classification when callers ask, without making claims about licensing, bonds or permits you haven't approved.</p>"),
+   ("What a booked Las Vegas AC call sounds like",
+    "<p>Here is a typical summer evening call for a Las Vegas HVAC company, using the script you approve:</p>"
+    "<ol><li><strong>Greeting:</strong> \"Thanks for calling [Your Company], this is Mae. How can I help?\"</li>"
+    "<li><strong>Problem and urgency:</strong> the AC is running but blowing warm air, and the house in Henderson is already at 90 degrees. Mae asks whether anyone at home is elderly, very young, unwell, or whether there are pets.</li>"
+    "<li><strong>Quick checks:</strong> Mae asks the caller to confirm the thermostat setting and whether the outdoor unit is running, using only the checks you approve.</li>"
+    "<li><strong>Booking:</strong> the caller's mother, who is in her 80s, lives with them, so Mae flags the call as priority, quotes your after-hours fee and pages the on-call technician under your heat rule.</li>"
+    "<li><strong>Confirmation:</strong> the caller gets the arrival window and a text confirmation if your software supports it.</li></ol>"
+    "<p>The call is logged in your field service software with the system details, so your technician arrives prepared.</p>"),
+   ("Which Las Vegas trades we answer for",
+    "<ul><li><a href=\"/industries/hvac-answering-service/\">HVAC answering service</a>: extreme-heat triage, maintenance agreements, new system quotes.</li>"
+    "<li><a href=\"/industries/plumbing-answering-service/\">Plumbing answering service</a>: water heaters, leaks, slab leaks and water treatment.</li>"
+    "<li><a href=\"/industries/electrician-answering-service/\">Electrician answering service</a>: panels, outages, EV chargers and solar-related calls.</li>"
+    "<li><a href=\"/industries/roofing-answering-service/\">Roofing answering service</a>: monsoon leaks, inspections and insurance details.</li>"
+    "<li><a href=\"/industries/pest-control-answering-service/\">Pest control</a>, <a href=\"/industries/garage-door-answering-service/\">garage door</a>, <a href=\"/industries/contractor-answering-service/\">contractors</a> and <a href=\"/industries/\">more</a>.</li></ul>"),
+   ("How it works for a Las Vegas business",
+    "<ol><li><strong>Tell us your hours, trades and valley service area.</strong></li>"
+    "<li><strong>Meet your receptionist</strong> and interview them before you commit.</li>"
+    "<li><strong>We write your script together</strong>, including extreme-heat and monsoon rules.</li>"
+    "<li><strong>Forward your 702 or 725 numbers.</strong> Most clients are live in 48 to 72 hours.</li>"
+    "<li><strong>Review the first week</strong> using daily call summaries.</li></ol>"
+    "<p>Pricing is a flat monthly fee. See <a href=\"/pricing/\">pricing</a> or our <a href=\"/guides/answering-service-cost/\">answering service cost guide</a>. Other desert and western cities: <a href=\"/answering-service/phoenix/\">Phoenix</a> and <a href=\"/answering-service/los-angeles/\">Los Angeles</a>.</p>"),
+  ],
+  faqs=[
+   ("Do you have an answering service in Las Vegas?","Yes. Top Dispatch answers calls for Las Vegas home service businesses. Your receptionist works remotely, answers your existing number in your company name and works on Pacific time."),
+   ("Can I keep my 702 number?","Yes. You keep every number you have, whether 702 or 725, and forward calls to your receptionist. Customers keep dialing the same local number."),
+   ("How do you handle AC emergencies in extreme heat?","Your receptionist asks about indoor temperature, vulnerable occupants and medical needs, flags priority calls for dispatch and books the rest into the next available slot."),
+   ("Can you answer calls overnight?","Yes. You choose the hours. Many Las Vegas clients add overnight cover through our after hours answering service, especially in summer."),
+   ("Do you cover Henderson and North Las Vegas?","We follow your service area. Give us your cities and ZIP codes, and your receptionist books only jobs inside them."),
+   ("Is the receptionist based in Las Vegas?","No. Top Dispatch receptionists are based in the Philippines and work your Pacific-time hours. They're trained on your trade, prices and valley service area before going live."),
+   ("Can you answer questions about Nevada licenses?","Your receptionist can share the Nevada State Contractors Board license number and classification you provide. They don't make claims you haven't approved."),
+   ("How much does an answering service cost in Las Vegas?","Top Dispatch charges a flat monthly fee for a dedicated receptionist on the hours you need, with no per-minute charges or setup fee. Market prices are in our answering service cost guide."),
+  ],
+  sources=[("Las Vegas Review-Journal: Las Vegas hits all-time record high of 120 degrees","https://www.reviewjournal.com/local/weather/las-vegas-blisters-all-time-record-high-hits-120-degrees-3081651/"),
+           ("Nevada Administrative Code chapter 624 (contractor classifications)","https://www.leg.state.nv.us/NAC/NAC-624.html"),
+           ("Nevada State Contractors Board","https://www.nvcontractorsboard.com/")]),
 ]

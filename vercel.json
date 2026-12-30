@@ -119,6 +119,10 @@
    "destination": "/answering-service-chicago"
   },
   {
+   "source": "/answering-service/las-vegas",
+   "destination": "/answering-service-las-vegas"
+  },
+  {
    "source": "/answering-service/dallas",
    "destination": "/answering-service-dallas"
   },
@@ -141,6 +145,10 @@
   {
    "source": "/answering-service/austin",
    "destination": "/answering-service-austin"
+  },
+  {
+   "source": "/answering-service/houston",
+   "destination": "/answering-service-houston"
   },
   {
    "source": "/answering-service/atlanta",
@@ -339,6 +347,11 @@
    "permanent": true
   },
   {
+   "source": "/answering-service-las-vegas",
+   "destination": "/answering-service/las-vegas",
+   "permanent": true
+  },
+  {
    "source": "/answering-service-dallas",
    "destination": "/answering-service/dallas",
    "permanent": true
@@ -366,6 +379,11 @@
   {
    "source": "/answering-service-austin",
    "destination": "/answering-service/austin",
+   "permanent": true
+  },
+  {
+   "source": "/answering-service-houston",
+   "destination": "/answering-service/houston",
    "permanent": true
   },
   {
