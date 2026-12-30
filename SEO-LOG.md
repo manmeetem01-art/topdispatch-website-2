@@ -244,7 +244,9 @@
 - Next: Houston + Las Vegas city pages (90/mo each), or strengthen /guides/best-answering-service-for-small-business around "how to choose an answering service" (7 impr, pos 83).
 
 ## 2026-12-30: city pages Houston + Las Vegas
-- 29 Dec Google indexing scheduled task (LA, Chicago, HVAC, plumbing, roofing) finished in ~20s, so the requests probably didn't go in; re-checked and re-requested today.
+- Index check (URL Inspection, canonical no-slash URLs): Tampa, Denver, Austin, Los Angeles and Chicago are all "URL is on Google". Earlier requests used trailing-slash URLs, which redirect (vercel.json trailingSlash:false); Google followed the redirect, but always use the canonical form without a trailing slash from now on.
 - NEW /answering-service/houston (~1,560 words, Ahrefs US 90/mo, KD 31): 713/281/832/346 + 621 (live Jan 23, 2025, NANPA); service-area checks by address since area codes overlay; May 2024 derecho (1M+ outages) and Hurricane Beryl (July 8, 2024; ~2.26M CenterPoint customers lost power, PUCT); humid summers; flooding; TDLR/TSBPE.
 - NEW /answering-service/las-vegas (~1,620 words, 90/mo): 702/725; valley service area; record 120F on July 7, 2024 and 7 straight days at 115F+; monsoon storms; pools/water heaters; Nevada State Contractors Board classes C-1 plumbing and heating, C-2 electrical, C-21 refrigeration and AC; sample AC call.
 - Keywords: primary "answering service in houston/las vegas"; secondaries "24/7 answering service for <city>", "answering service for <city> contractors". 54 inbound links each.
+- Live check OK (Houston + Las Vegas 200, canonical no-slash). Google quota already used today at 10:45 IST; one-shot scheduled task 2026-12-30 14:07 IST for Houston + Las Vegas (canonical URLs). Bing: Houston, Las Vegas + LA, Chicago, Denver, Austin resubmitted with canonical no-slash URLs.
+- Next: strengthen /guides/best-answering-service-for-small-business around "how to choose an answering service", or more city pages (Miami 60/mo, San Antonio 30/mo are low; check Ahrefs for other metros first).

@@ -20,6 +20,9 @@ answering service or receptionist. Every page must be SEO, AEO and GEO optimised
 - Lead form: FormSubmit -> manmeetsingh0177@gmail.com (activated 2026-12-02). Don't change the endpoint without re-activating.
 - Phone (833) 505-4136 · support@topdispatchcrm.com · Beverly Hills, CA 90212
 
+## URLs
+- Canonical URLs have NO trailing slash (e.g. https://www.topdispatchusa.com/answering-service/denver). vercel.json has trailingSlash:false, so /denver/ redirects. Use the no-slash form for Search Console inspection, Request indexing and Bing URL Submission.
+
 ## Golden rules
 1. Never ask the owner to download or upload files. Edit here, commit, push to `main`.
 2. Never edit the root `*.html` files by hand. They are generated. Edit `_src/`, then run `_src/build.sh`.
